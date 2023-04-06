@@ -1,3 +1,6 @@
+
+![Saayam-for-all-logo](https://user-images.githubusercontent.com/127868170/230510977-b4daa7f9-fd47-4150-9721-98a154e7e564.jpeg)
+
 Welcome to the Saayam for All wiki!
 
 When we are able to request for a car on Uber/Lyft app and order food on a Doordash app, why can't we request for help on an application? This is the main driver for this Saayam project. 
