@@ -65,47 +65,47 @@ Inform the requester about the volunteer info and create a separate workflow for
 * Finally the volunteer closes the case when the issue is resolved. 
 * We need to collect the feedback from the requestor and also ask the requestor to rate this volunteer.
 ## 4. Transitioning an user to a volunteer
-A verified user needs to click on the button to become a volunteer. This is a multi step process
-Need to submit a proof - Driver license,passport, Aadhar card etc.
-Need to go through a training session and pass that test. 
-Need to provide profile information. One volunteer can have multiple profiles. For e.g. an educator can also be a hiker or gardener. We need to collect profile specific questions, languages he/she can speak etc. 
-A local volunteer - who has completed this process earlier needs to talk to this  person for manual screening and also verifying the document that was submitted earlier. 
-Once all these formalities are completed, this certifying volunteer will promote this user to a volunteer. 
-Our system needs to record who certified what user etc. for our records.
-Case Handling
-A simple request can be handled by a single volunteer himself/herself. The mode of operation would be a phone call. 
-If the requester agrees to meet the volunteer, then this volunteer can go to the requestor if it is close by.  
-For any reason, if this request cannot be handled by a single volunteer, this volunteer can escalate this request. This escalation can be done from the request details page.
-Escalation process needs to identify how many more volunteers are needed to handle this case, This will trigger one or more match making requests. As a team, these volunteers need to resolve this case. Request details page needs to show all the names of the other volunteers that are working on this request.
-If the volunteer decides that this requestor needs to be taken to a volunteer organization, then this volunteer needs to find the matching volunteer organization. This option will be available from the Request Details page. This volunteer is responsible until the volunteer org takes full responsibility of this requestor. 
-If we cannot find a volunteer org also, then we should ask the requestor to go to a local authority or hospital.
-Finding a Volunteer Organization
-From the Request Details page, the volunteer needs to click a button to show various options for the organizations.
-Based on the type of the request and request details, our system tries to find all matching organizations and shows them in a table
-Name of the organization
-Address
-Contact details - phone and/or email, 
-URL 
-The Volunteer can pick an organization in consultation with the requestor, contact this org and work with them to handle this case further.
-Request Details Page
-This page contains all the details of a specific request
-Who created this request - self/for somebody else
-Type of request
-When it was created
-What is its current status
-A button for Escalation flow - shown to volunteers/case owners only. Basic users cannot see this button.
-A button for searching for Volunteer organizations. Visible to only volunteers/case owners.
-Administrative Information
-We need a few views/pages to look at
-Currently registered users
-Users that are transitioning to volunteers
-Currently available volunteers
-Pending requests that need to be resolved
-Closed requests
-TBD - who will get this administrative privilege to see above information.
-Donations
-This is an independent operation from the top menu bar.
-A non-registered user also can donate.
-By clicking on the Donate button, we can bring up a page that contains information that is required by our integrator. If an already logged in user clicks this Donate button, if we can pre populate the user info in the Donate page, that would be helpful. Otherwise, the new user needs to enter all required info.
-We should allow a one time donation and also recurring donation using all popular methods - credit card, ACH, PayPal etc.
-Need to send confirmation/acknowledgment after the transaction. 
+* A verified user needs to click on the button to become a volunteer. This is a multi step process
+   * Need to submit a proof - Driver license, passport, Aadhar card etc.
+   * Need to go through a training session and pass that test. 
+   * Need to provide profile information. One volunteer can have multiple profiles. For e.g. an educator can also be a hiker or gardener. We need to collect profile specific questions, languages he/she can speak etc. 
+* A local volunteer - who has completed this process earlier needs to talk to this  person for manual screening and also verifying the document that was submitted earlier. 
+* Once all these formalities are completed, this certifying volunteer will promote this user to a volunteer. 
+* Our system needs to record who certified what user etc. for our records.
+## 5. Case Handling
+* A simple request can be handled by a single volunteer himself/herself. The mode of operation would be a phone call. 
+* If the requester agrees to meet the volunteer, then this volunteer can go to the requestor if it is close by.  
+* For any reason, if this request cannot be handled by a single volunteer, this volunteer can escalate this request. This escalation can be done from the request details page.
+* Escalation process needs to identify how many more volunteers are needed to handle this case, This will trigger one or more match making requests. As a team, these volunteers need to resolve this case. Request details page needs to show all the names of the other volunteers that are working on this request.
+* If the volunteer decides that this requestor needs to be taken to a volunteer organization, then this volunteer needs to find the matching volunteer organization. This option will be available from the Request Details page. This volunteer is responsible until the volunteer org takes full responsibility of this requestor. 
+* If we cannot find a volunteer org also, then we should ask the requestor to go to a local authority or hospital.
+## 6. Finding a Volunteer Organization
+* From the Request Details page, the volunteer needs to click a button to show various options for the organizations.
+* Based on the type of the request and request details, our system tries to find all matching organizations and shows them in a table
+    * Name of the organization
+    * Address
+    * Contact details - phone and/or email, 
+    * URL 
+* The Volunteer can pick an organization in consultation with the requestor, contact this org and work with them to handle this case further.
+## 7. Request Details Page
+* This page contains all the details of a specific request
+    * Who created this request - self/for somebody else
+    * Type of request
+    * When it was created
+    * What is its current status
+* A button for Escalation flow - shown to volunteers/case owners only. Basic users cannot see this button.
+* A button for searching for Volunteer organizations. Visible to only volunteers/case owners.
+## 8. Administrative Information
+* We need a few views/pages to look at
+    * Currently registered users
+    * Users that are transitioning to volunteers
+    * Currently available volunteers
+    * Pending requests that need to be resolved
+    * Closed requests
+* TBD - who will get this administrative privilege to see above information.
+## 9. Donations
+* This is an independent operation from the top menu bar.
+* A non-registered user also can donate.
+* By clicking on the Donate button, we can bring up a page that contains information that is required by our integrator. If an already logged in user clicks this Donate button, if we can pre populate the user info in the Donate page, that would be helpful. Otherwise, the new user needs to enter all required info.
+* We should allow a one time donation and also recurring donation using all popular methods - credit card, ACH, PayPal etc.
+* Need to send confirmation/acknowledgment after the transaction. 
