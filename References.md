@@ -1,13 +1,13 @@
 This document provides links to various YouTube videos and sites for technology references:
 
 YouTube Videos:
-Basic AWS Services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
-How to use AWS Services for FREE - https://www.youtube.com/watch?v=OpTIKnkE9Hg
+* Basic AWS Services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
+* How to use AWS Services for FREE - https://www.youtube.com/watch?v=OpTIKnkE9Hg
 
-Uber/Ola system design - https://www.youtube.com/watch?v=Tp8kpMe-ZKw, https://www.youtube.com/watch?v=umWABit-wbk
-OWASP security - https://www.youtube.com/watch?v=j5PuYFCS0Iw
-Java Spring Boot - https://www.youtube.com/watch?v=-mwpoE0x0JQ
-Event Driven Architecture - https://www.youtube.com/watch?v=UCt7GlGsLTQ
+* Uber/Ola system design - https://www.youtube.com/watch?v=Tp8kpMe-ZKw, https://www.youtube.com/watch?v=umWABit-wbk
+* OWASP security - https://www.youtube.com/watch?v=j5PuYFCS0Iw
+* Java Spring Boot - https://www.youtube.com/watch?v=-mwpoE0x0JQ
+* Event Driven Architecture - https://www.youtube.com/watch?v=UCt7GlGsLTQ
 AWS basic services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
 Tinder System Design - https://www.youtube.com/watch?v=tndzLznxq40 , https://www.youtube.com/watch?v=nBdTBDJNOh8
 React - https://www.youtube.com/watch?v=Ke90Tje7VS0&t=7437s
