@@ -18,8 +18,9 @@ High level flow:
 * Authenticated requests will be sent to Lambda functions that act as publishers to MSK (Kafka). 
 * MSK contains multiple topics based on functionality. For e.g. we can have one topic for CRUD operations of volunteers and another topic for CRUD operations of requests.
 * Lambda functions and micro services act as consumers of MSK. Based on complexity we can decide whether we should go with a lambda function or micro service.
+* All micro services run in EKS (Kubernetes)
 * Planning to use Aurora database (with or with out Postgres flavor - TBD) as our database.
 * For data analysis, we will store relevant information on S3 and then use tools like Glue, Athena and QuickSight etc for analysis. 
 * Micro services can use ElastiCache for in memory cache.
-* We will be using many other AWS services like Route53 for DNS, CloudWatch for monitoring, SageMaker for data analysis, CloudTrail for auditing, X-Ray for tracing, Event Bridge for event handling etc. 
+* We will be using many other AWS services like Route53 for DNS, CloudWatch for monitoring, SageMaker for data analysis, CloudTrail for auditing, X-Ray for tracing, Event Bridge for event handling, SNS for notifications, SQS for buffering etc. 
 
