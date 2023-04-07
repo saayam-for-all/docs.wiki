@@ -23,8 +23,8 @@ This document provides high level use cases. Individual teams and repositories p
         User should be able to edit his information that was originally submitted. If he changes his phone number or email id, then we need to verify that info again with MFA.
    * Logout to end his session.
 * If user is a 
-    * Verified User: 
-          - This user can see the status of the requests he/she made, make a new help request and also opt for becoming a volunteer.
+    * Verified User 
+          * This user can see the status of the requests he/she made, make a new help request and also opt for becoming a volunteer.
           - We can show the help requests this user has created for himself/herself in one table. 
           - In another table we show the requests he/she has created for others. 
           - Each row in these tables will have
