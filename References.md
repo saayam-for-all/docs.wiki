@@ -1,0 +1,110 @@
+This document provides links to various YouTube videos and sites for technology references:
+
+YouTube Videos:
+Basic AWS Services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
+How to use AWS Services for FREE - https://www.youtube.com/watch?v=OpTIKnkE9Hg
+
+Uber/Ola system design - https://www.youtube.com/watch?v=Tp8kpMe-ZKw, https://www.youtube.com/watch?v=umWABit-wbk
+OWASP security - https://www.youtube.com/watch?v=j5PuYFCS0Iw
+Java Spring Boot - https://www.youtube.com/watch?v=-mwpoE0x0JQ
+Event Driven Architecture - https://www.youtube.com/watch?v=UCt7GlGsLTQ
+AWS basic services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
+Tinder System Design - https://www.youtube.com/watch?v=tndzLznxq40 , https://www.youtube.com/watch?v=nBdTBDJNOh8
+React - https://www.youtube.com/watch?v=Ke90Tje7VS0&t=7437s
+React Native - https://www.youtube.com/watch?v=0-S5a0eXPoc
+Stream/Real time processing - https://www.youtube.com/watch?v=dZ3swmtR1As
+Stream Vs Batch Processing - https://www.youtube.com/watch?v=1xgBQTF24mU
+Data(Lake) Mesh - https://www.youtube.com/watch?v=gUe4ifnJPmA
+Java Spring Boot AWS Lambda Function - https://www.youtube.com/watch?v=6A9pqr4qQMo, https://www.youtube.com/watch?v=btfnLVflOuc
+SQL Vs No SQL - https://www.youtube.com/watch?v=t0GlGbtMTio
+Postgres SQL - https://www.youtube.com/watch?v=zw4s3Ey8ayo
+Postico - Postgres Mac editor - https://eggerapps.at/postico/v1.php, pgAdmin tool, 
+Java, Lambda (Functions) best practices - https://www.youtube.com/watch?v=ddg1u5HLwg8
+AWS XRay - Performance and Debug tool - 
+Spring Boot uses Java reflection a lot and this reflection is bad for serverless functions as the initial loading time is very slow. Need an alternative. Recent versions of Spring Boot support GraalVM. That can be our choice too. - https://www.youtube.com/watch?v=4_jey1hfEw0
+
+Graalvm.org - https://www.graalvm.org/
+Quarkus - https://quarkus.io/
+Micronaut - https://micronaut.io/
+Both Quarkus and Micronaut support Spring annotations too.
+Serverless at Scale - https://www.youtube.com/watch?v=dzU_WjobaRA
+AWS Cognito with AWS API Gateway - https://www.youtube.com/watch?v=oFSU6rhFETk
+https://www.youtube.com/watch?v=r1P_glQGvfo
+CloudFront/WAF/Lambda Function integration - https://www.youtube.com/watch?v=nplQ23-kGmw 
+https://www.youtube.com/watch?v=H4vb7BiytDE
+Swagger/Open APIs - https://www.youtube.com/watch?v=6kwmW_p_Tig
+API Gateway integration with Cognito and Lambda - https://www.youtube.com/watch?v=oFSU6rhFETk
+AWS Cost Management - https://www.youtube.com/watch?v=Nogtum0_rSU, https://www.youtube.com/watch?v=qRUCwT9ZqT4
+AWS Pricing Calculator - https://www.youtube.com/watch?v=JWz4eCczCkQ
+AWS KMS - https://www.youtube.com/watch?v=f3APF1dP8w0
+AWS Location (Based) Service - https://www.youtube.com/watch?v=EP_95Bkbce8
+DevOps - https://www.youtube.com/watch?v=h0p4dxuwv1s
+MSK and Lambda integration - https://www.youtube.com/watch?v=l5ypWBHMsNY
+MSK - https://www.youtube.com/watch?v=HtU9pb18g5Q&t=10s
+Service Mesh/App Mesh - https://www.youtube.com/watch?v=7_zYDbFhEkg&t=88s, https://www.youtube.com/watch?v=I6aIp0AmIC0
+Communication between micro services - https://www.youtube.com/watch?v=QhfuzEkN3Ck
+
+Istio with EKS (instead of using AppMesh) - https://www.youtube.com/watch?v=wCJEfqKpUf4
+
+
+
+Terraform - 
+https://www.youtube.com/watch?v=YXCuqueNQHk&list=PLTyWtrsGknYcFBpNMcaRL9riUZSfkEON_
+
+https://www.youtube.com/watch?v=iRaai1IBlB0
+
+
+
+
+RDS Postgres Vs Aurora - https://www.youtube.com/watch?v=65a2d88FFQc
+
+RDS Security - https://www.youtube.com/watch?v=0kOtlzDkdM4
+
+KMS with EKS - https://www.youtube.com/watch?v=rwGatRan9Gg
+AWS Config with EKS - https://www.youtube.com/watch?v=K-KQwBsbaGo
+Vulnerability scanning for EKS containers - https://www.youtube.com/watch?v=DFE5jLFftjk
+
+AWS MSK (Managed Streams for Apache Kafka) - https://www.youtube.com/watch?v=LiIwwKZYShE
+
+AWS MSK Serverless - https://www.youtube.com/watch?v=Ask0ajHnDgc
+
+Github to AWS ECR - https://www.youtube.com/watch?v=yv8-Si5AB3U
+
+
+Github actions - https://www.youtube.com/watch?v=mFFXuXjVgkU
+A better one from Nana - https://www.youtube.com/watch?v=R8_veQiYBjI
+
+JDK versions - https://www.youtube.com/watch?v=P7SI9mLwiqw
+
+
+Go Language - https://www.youtube.com/watch?v=ty49_v1tV44, https://www.youtube.com/watch?v=yyUHQIec83I, https://www.youtube.com/watch?v=ty49_v1tV44&t=7s
+
+
+
+Useful Links:
+
+Figma - https://www.figma.com/
+Adobe XD - https://helpx.adobe.com/xd/help/adobe-xd-overview.html
+Google Material design - https://m3.material.io/
+
+Domain Driven Design - https://medium.com/microtica/the-concept-of-domain-driven-design-explained-3184c0fd7c3f
+
+User location APIs - https://medium.com/@w3bh4ck/different-ways-to-get-a-users-location-bef34f732fec
+
+Distance between two points - https://www.geeksforgeeks.org/program-distance-two-points-earth/
+
+Charity APIs - https://www.charityapi.org/post/charity-data-api
+
+OWASP Top Ten - https://owasp.org/www-project-top-ten/
+Two Pizza Team model - https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/two-pizza-teams.html
+Micro service DB patterns - https://medium.com/design-microservices-architecture-with-patterns/microservices-database-management-patterns-and-principles-9121e25619f1
+https://www.baeldung.com/cs/microservices-db-design
+Charity rating system https://keitercpa.com/blog/overview-charity-navigators-encompass-rating-system/
+
+https://www.charitynavigator.org/
+
+https://openapi.tools/
+https://www.openapis.org/
+
+Aurora Vs PostgreSQL
+https://aws.amazon.com/blogs/database/is-amazon-rds-for-postgresql-or-amazon-aurora-postgresql-a-better-choice-for-me/
