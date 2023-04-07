@@ -1,27 +1,28 @@
 This document provides high level use cases. Individual teams and repositories provide fine grain details.
 
-## * New user registration 
-User opens the Saayam app either on his phone or on his laptop. 
-Main page contains some generic info about our org, Founder and board member details and contact info. It can be a simple static page with proper links from the top level menu bar.
-Top level menu bar contains options - About, Team, Contact, Donate, Login/Register. 
-New user would click on the Login/Register option.
-We show various login options - userid/password and social media login options like Facebook, Google etc. We also show a message saying that if you are NOT YET registered with us, please register yourself. Here, Register will be a link in the message.
-As part of registration, we will be collecting first name, last name, email address, phone number, contact address etc. from the user. Phone number and/or email are MUST HAVE fields. 
-Once a user submits this basic information, we will send a confirmation text or email to his phone or email id. Until the user verifies the registration, this user will be in “New” state. 
-Once the user confirms the registration, this user would be able to login into our system subsequently. This user state will be changed “Verified”
-A verified user can submit requests for help for himself/herself or for somebody else. But this user cannot be assigned any requests until this user completes all the formalities of training.
-Implementation would be based in on AWS Cognito
-Registered user login
-User clicks on the Login/Register option on our app. 
-We show a login screen to collect user credentials. 
-When a user logs in, the content we show on the home page depends on the user’s state. 
-The top menu bar now shows the picture of the logged in user if the user uploads his/her pic. If not, we can show a generic image. This is a clickable image that brings up a drop down with a few menu options:
-First name and last name of the logged in user.
-Settings - TBD
-This can include the upload option for his/her pic
-User should be able to edit his information that was originally submitted. If he changes his phone number or email id, then we need to verify that info again with MFA.
-Logout to end his session.
-If user is a 
+## 1. New user registration 
+* User opens the Saayam app either on his phone or on his laptop.
+* Main page contains some generic info about our org, Founder and board member details and contact info. It can be a simple static page with proper links from the top level menu bar.
+* Top level menu bar contains options - About, Team, Contact, Donate, Login/Register. 
+* New user would click on the Login/Register option.
+* We show various login options - userid/password and social media login options like Facebook, Google etc. 
+* We also show a message saying that if you are NOT YET registered with us, please register yourself. Here, Register will be a link in the message.
+* As part of registration, we will be collecting first name, last name, email address, phone number, contact address etc. from the user. Phone number and/or email are MUST HAVE fields. 
+* Once a user submits this basic information, we will send a confirmation text or email to his phone or email id. Until the user verifies the registration, this user will be in “New” state. 
+* Once the user confirms the registration, this user would be able to login into our system subsequently. This user state will be changed “Verified”
+* A verified user can submit requests for help for himself/herself or for somebody else. But this user cannot be assigned any requests until this user completes all the formalities of training.
+* Implementation would be based in on AWS Cognito
+## Registered user login
+* User clicks on the Login/Register option on our app. 
+* We show a login screen to collect user credentials. 
+* When a user logs in, the content we show on the home page depends on the user’s state. 
+* The top menu bar now shows the picture of the logged in user if the user uploads his/her pic. If not, we can show a generic image. This is a clickable image that brings up a drop down with a few menu options:
+   * First name and last name of the logged in user.
+   * Settings - TBD
+        This can include the upload option for his/her pic
+        User should be able to edit his information that was originally submitted. If he changes his phone number or email id, then we need to verify that info again with MFA.
+   * Logout to end his session.
+* If user is a 
 Verified User: This user can see the status of the requests he/she made, make a new help request and also opt for becoming a volunteer.
 We can show the help requests this user has created for himself/herself in one table. In another table we show the requests he/she has created for others. Each row in these tables will have
 Request ID: Each request will have an unique id that acts as a link to drill down into a page to show more details about this request.
