@@ -12,7 +12,7 @@ This document provides high level use cases. Individual teams and repositories p
 * Once the user confirms the registration, this user would be able to login into our system subsequently. This user state will be changed “Verified”
 * A verified user can submit requests for help for himself/herself or for somebody else. But this user cannot be assigned any requests until this user completes all the formalities of training.
 * Implementation would be based in on AWS Cognito
-## Registered user login
+##2. Registered user login
 * User clicks on the Login/Register option on our app. 
 * We show a login screen to collect user credentials. 
 * When a user logs in, the content we show on the home page depends on the user’s state. 
