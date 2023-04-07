@@ -23,11 +23,11 @@ This document provides high level use cases. Individual teams and repositories p
         User should be able to edit his information that was originally submitted. If he changes his phone number or email id, then we need to verify that info again with MFA.
    * Logout to end his session.
 * If user is a 
-    * Verified User 
-          * This user can see the status of the requests he/she made, make a new help request and also opt for becoming a volunteer.
-          - We can show the help requests this user has created for himself/herself in one table. 
-          - In another table we show the requests he/she has created for others. 
-          - Each row in these tables will have
+    * **Verified User**: 
+          This user can see the status of the requests he/she made, make a new help request and also opt for becoming a volunteer.
+          We can show the help requests this user has created for himself/herself in one table. 
+          In another table we show the requests he/she has created for others. 
+          Each row in these tables will have
                * Request ID: Each request will have a unique id that acts as a link to drill down into a page to show more details about this request.
                * Request Type
                * Subject: Brief details or subject of the request
@@ -35,7 +35,7 @@ This document provides high level use cases. Individual teams and repositories p
                * Closed Date - if it is closed.
            * We also show a button to create a New Help request right below the main menu bar.
            * We also show an option to become a certified volunteer. 
-    * Certified Volunteer: This user has completed all formalities to become a volunteer.
+    * **Certified Volunteer**: This user has completed all formalities to become a volunteer.
            * In addition to the above two tables that are shown for a Verified User, we will show another table that this volunteer is managing.
            * For this volunteer we show only the Create Help Request option. No need to show Become a Volunteer button.
 
