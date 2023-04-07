@@ -11,7 +11,7 @@ This document provides high level use cases. Individual teams and repositories p
 * Once a user submits this basic information, we will send a confirmation text or email to his phone or email id. Until the user verifies the registration, this user will be in “New” state. 
 * Once the user confirms the registration, this user would be able to login into our system subsequently. This user state will be changed “Verified”
 * A verified user can submit requests for help for himself/herself or for somebody else. But this user cannot be assigned any requests until this user completes all the formalities of training.
-* Implementation would be based in on AWS Cognito
+* Implementation would be based in on AWS Cognito. Once a user is verified, Cognito will invoke a Lambda function to register this user with our database. 
 ## 2. Registered user login
 * User clicks on the Login/Register option on our app. 
 * We show a login screen to collect user credentials. 
@@ -23,20 +23,23 @@ This document provides high level use cases. Individual teams and repositories p
         User should be able to edit his information that was originally submitted. If he changes his phone number or email id, then we need to verify that info again with MFA.
    * Logout to end his session.
 * If user is a 
-Verified User: This user can see the status of the requests he/she made, make a new help request and also opt for becoming a volunteer.
-We can show the help requests this user has created for himself/herself in one table. In another table we show the requests he/she has created for others. Each row in these tables will have
-Request ID: Each request will have an unique id that acts as a link to drill down into a page to show more details about this request.
-Request Type
-Subject: Brief details or subject of the request
-Creation Date
-Closed Date - if it is closed.
-We also show a button to create a New Help request right below the main menu bar.
-We also show an option to become a certified volunteer. 
-Certified Volunteer: This user has completed all formalities to become a volunteer.
-In addition to the above two tables that are shown for a Verified User, we will show another table that this volunteer is managing.
-For this volunteer we show only the Create Help Request option. No need to show Become a Volunteer button.
+    * Verified User: 
+          * This user can see the status of the requests he/she made, make a new help request and also opt for becoming a volunteer.
+          * We can show the help requests this user has created for himself/herself in one table. 
+          * In another table we show the requests he/she has created for others. 
+          * Each row in these tables will have
+               * Request ID: Each request will have a unique id that acts as a link to drill down into a page to show more details about this request.
+               * Request Type
+               * Subject: Brief details or subject of the request
+               * Creation Date
+               * Closed Date - if it is closed.
+           * We also show a button to create a New Help request right below the main menu bar.
+           * We also show an option to become a certified volunteer. 
+    * Certified Volunteer: This user has completed all formalities to become a volunteer.
+           * In addition to the above two tables that are shown for a Verified User, we will show another table that this volunteer is managing.
+           * For this volunteer we show only the Create Help Request option. No need to show Become a Volunteer button.
 
-## * Request for help
+## 3. Request for help
 Any logged in user can create a request for help either for himself/herself or for somebody else.
 User clicks on the Create Request button after login. System shows a form to enter request details.
 We need to show a Warning in this page - If this is a life threatening matter, please contact local authorities. We cannot handle emergency matters.
