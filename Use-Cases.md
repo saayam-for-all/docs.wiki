@@ -36,35 +36,35 @@ This document provides high level use cases. Individual teams and repositories p
            * We also show a button to create a New Help request right below the main menu bar.
            * We also show an option to become a certified volunteer. 
     * **Certified Volunteer**: This user has completed all formalities to become a volunteer.
-           * In addition to the above two tables that are shown for a Verified User, we will show another table that this volunteer is managing.
-           * For this volunteer we show only the Create Help Request option. No need to show Become a Volunteer button.
+           In addition to the above two tables that are shown for a Verified User, we will show another table that this volunteer is managing.
+           For this volunteer we show only the Create Help Request option. No need to show Become a Volunteer button.
 
 ## 3. Request for help
-Any logged in user can create a request for help either for himself/herself or for somebody else.
-User clicks on the Create Request button after login. System shows a form to enter request details.
-We need to show a Warning in this page - If this is a life threatening matter, please contact local authorities. We cannot handle emergency matters.
-We need to ask whether this request is for himself/herself. If this is for somebody else, we need to show a few additional fields to collect the first name, last name, address, phone number and email of the requestor. All these fields will be optional as some of the requestors may not have a phone or email. This information is for contacting the requestor directly if needed. This requestor is NOT a user of our system.
-We may have to come up with some types of requests in a drop down. There will always be a Generic type option if the user cannot decide the right type. 
-User enters brief details of the help needed in a Text Field. Though we start with the English language initially, based on logged in user’s profile, this language choice would change to his local/preferred language.
-We can collect expected response time - hours/day etc. Based on this we can prioritize this request.
+* Any logged in user can create a request for help either for himself/herself or for somebody else.
+* User clicks on the Create Request button after login. System shows a form to enter request details.
+* We need to show a Warning in this page - If this is a life threatening matter, please contact local authorities. We cannot handle emergency matters.
+* We need to ask whether this request is for himself/herself. If this is for somebody else, we need to show a few additional fields to collect the first name, last name, address, phone number and email of the requestor. All these fields will be optional as some of the requestors may not have a phone or email. This information is for contacting the requestor directly if needed. This requestor is NOT a user of our system.
+* We may have to come up with some types of requests in a drop down. There will always be a Generic type option if the user cannot decide the right type. 
+* User enters brief details of the help needed in a Text Field. Though we start with the English language initially, based on logged in user’s profile, this language choice would change to his local/preferred language.
+* We can collect expected response time - hours/day etc. Based on this we can prioritize this request.
 Language preference if any
-User submits the request.
-System should register this request and send back an acknowledgement to the requestor saying a volunteer would contact him/her asap.
-Match the request with a volunteer
-Once request is received, our system matches a volunteer based on following criteria
-Request type and content - profile match.
-Proximity - location match
-Language Match 
-Pick a subset of matched volunteers and send notifications. If we have too many volunteers in that neighborhood, alerting all may not be a good option. 
-If any volunteer from this list accepts the request, this case would be assigned to that volunteer. If no volunteer picks up the case, we may need to escalate the process by finding the next set of volunteers or fallback on a volunteer org or govt. Org eventually.
+* User submits the request.
+* System should register this request and send back an acknowledgement to the requestor saying a volunteer would contact him/her asap.
+* Match the request with a volunteer
+* Once request is received, our system matches a volunteer based on following criteria
+     * Request type and content - profile match.
+     * Proximity - location match
+     * Language Match 
+* Pick a subset of matched volunteers and send notifications. If we have too many volunteers in that neighborhood, alerting all may not be a good option. 
+* If any volunteer from this list accepts the request, this case would be assigned to that volunteer. If no volunteer picks up the case, we may need to escalate the process by finding the next set of volunteers or fallback on a volunteer org or govt. Org eventually.
 Inform the requester about the volunteer info and create a separate workflow for this case. 
-We need to generate a One Time Password/Token (OTP) that will be informed to the requester and to the assigned volunteer. 
-When the volunteer approaches/contacts the requestor, the requester needs to verify the volunteer with this OTP. 
-After the initial conversation, the requestor needs to confirm that he/she will go ahead with this volunteer. If the requestor does NOT like this volunteer for any reason, requester can reject this volunteer by specifying his/her reasons. Then, we will repeat the matching process again.
-Once a volunteer becomes the case owner, he/she will have the privilege to update this request and handle this case.
-Finally the volunteer closes the case when the issue is resolved. 
-We need to collect the feedback from the requestor and also ask the requestor to rate this volunteer.
-Transitioning an user to a volunteer
+* We need to generate a One Time Password/Token (OTP) that will be informed to the requester and to the assigned volunteer. 
+* When the volunteer approaches/contacts the requestor, the requester needs to verify the volunteer with this OTP. 
+* After the initial conversation, the requestor needs to confirm that he/she will go ahead with this volunteer. If the requestor does NOT like this volunteer for any reason, requester can reject this volunteer by specifying his/her reasons. Then, we will repeat the matching process again.
+* Once a volunteer becomes the case owner, he/she will have the privilege to update this request and handle this case.
+* Finally the volunteer closes the case when the issue is resolved. 
+* We need to collect the feedback from the requestor and also ask the requestor to rate this volunteer.
+## 4. Transitioning an user to a volunteer
 A verified user needs to click on the button to become a volunteer. This is a multi step process
 Need to submit a proof - Driver license,passport, Aadhar card etc.
 Need to go through a training session and pass that test. 
