@@ -63,6 +63,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 
 ## Useful Links:
 
+* Choosing an AWS Region - https://www.concurrencylabs.com/blog/choose-your-aws-region-wisely/
 * Figma - https://www.figma.com/
 * Adobe XD - https://helpx.adobe.com/xd/help/adobe-xd-overview.html
 * Google Material design - https://m3.material.io/
