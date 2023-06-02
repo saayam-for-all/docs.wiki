@@ -2,6 +2,7 @@ This document provides links to various YouTube videos and sites for technology 
 
 ## YouTube Videos:
 * Basic AWS Services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
+* AWS Solution Architect course - https://www.youtube.com/watch?v=5gnoVjpfWxU
 * How to use AWS Services for FREE - https://www.youtube.com/watch?v=OpTIKnkE9Hg
 
 * Uber/Ola system design - https://www.youtube.com/watch?v=Tp8kpMe-ZKw, https://www.youtube.com/watch?v=umWABit-wbk
