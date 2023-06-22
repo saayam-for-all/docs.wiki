@@ -109,3 +109,20 @@ Inform the requester about the volunteer info and create a separate workflow for
 * By clicking on the Donate button, we can bring up a page that contains information that is required by our integrator. If an already logged in user clicks this Donate button, if we can pre populate the user info in the Donate page, that would be helpful. Otherwise, the new user needs to enter all required info.
 * We should allow a one time donation and also recurring donation using all popular methods - credit card, ACH, PayPal etc.
 * Need to send confirmation/acknowledgment after the transaction. 
+
+## 10. End to End Use case for request handling (Backened Use Case)
+* A help request is raised from our app (web/mobile) either by the person in need or by a member/volunteer on behalf of the needy person.
+* This request goes to the API Gateway. Gets authenticated by Cognito. Then API Gateway invokes a Lambda function to make a call on Requester micro service.
+* Requester micro service starts a Step Function (work flow) for every request after creating an entry for this request in the DB. This step function is responsible for the entire CRUD operations for this request. Request ID will be a unique This is how each Request workflow works:
+    * Makes a request on Requester micro service to find suitable volunteers by doing profile matching.
+    * Finds a few volunteers
+         * sends notifications to volunteers in batches. Requests SNS to send this notification. 
+         * waits for a specified time for at least one volunteer to accept this request.
+         * If a volunteer accepts this request, this volunteer becomes the Request Owner (a Uber Driver)
+         * If first batch of volunteers do NOT respond, notifications will be sent to next batch of volunteers. This way we continue until we run out of matched volunteers.
+         * If no matched volunteer, 
+
+    * Does NOT find any volunteers
+    
+* Requester micro service tries to do profile matching to find a few suitable volunteers. TBD - logic to find the volunteers.
+* Requester micro service creates a Step Function (Work flow) for this specific request.
