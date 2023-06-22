@@ -65,6 +65,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * [Top AWS Services A Data Engineer Should Know](https://www.youtube.com/watch?v=tykcCf-Zz1M&t=31s)
 <img width="1440" alt="Screen Shot 2023-06-20 at 3 54 59 PM" src="https://github.com/saayam-for-all/docs/assets/127868170/0f1416ea-6d55-4eea-a7af-3c8472d06587">
 
+### Kubernetes
+* [Kubernetes Tutorial | Install & Run Minikube in mac OS | K8s Cluster | Java Techie](https://www.youtube.com/watch?v=kWMBSySuLhU)
 
 ## Useful Links:
 
