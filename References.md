@@ -91,7 +91,7 @@ https://www.openapis.org/
 * Aurora Vs PostgreSQL
 https://aws.amazon.com/blogs/database/is-amazon-rds-for-postgresql-or-amazon-aurora-postgresql-a-better-choice-for-me/
 
-##Donation collection integration - 
+## Donation collection integration - 
 
 https://www.zeffy.com/home/online-donation-platform-nonprofits?utm_term=donation%20platforms%20for%20nonprofits&utm_campaign=Donation+(US)&utm_source=adwords&utm_medium=ppc&hsa_acc=9293529013&hsa_cam=16005339303&hsa_grp=134128283513&hsa_ad=577897157889&hsa_src=g&hsa_tgt=kwd-297742666761&hsa_kw=donation%20platforms%20for%20nonprofits&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclid=Cj0KCQiAo-yfBhD_ARIsANr56g4G8ptkcDN9n9CrZqVx3-UsAvaC2nHObIBfNVRpkljj6Hf-Z7TfNDQaAnukEALw_wcB
 
