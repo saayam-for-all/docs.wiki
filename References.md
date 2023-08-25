@@ -62,6 +62,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Go Language - https://www.youtube.com/watch?v=ty49_v1tV44, https://www.youtube.com/watch?v=yyUHQIec83I, https://www.youtube.com/watch?v=ty49_v1tV44&t=7s
 
 ### Spring Boot
+
 * Spring Boot 3 New Features - https://www.youtube.com/watch?v=haVMaDiAGSw
 
 ### Data Collection/Processing
