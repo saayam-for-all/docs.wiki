@@ -61,6 +61,10 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * JDK versions - https://www.youtube.com/watch?v=P7SI9mLwiqw
 * Go Language - https://www.youtube.com/watch?v=ty49_v1tV44, https://www.youtube.com/watch?v=yyUHQIec83I, https://www.youtube.com/watch?v=ty49_v1tV44&t=7s
 
+### GO Language
+Our Most preferred implementation for the backend is Go. 
+* https://www.youtube.com/watch?v=un6ZyFkqFKo
+
 ### Spring Boot
 
 * Spring Boot 3 New Features - https://www.youtube.com/watch?v=haVMaDiAGSw
