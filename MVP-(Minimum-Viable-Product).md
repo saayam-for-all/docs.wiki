@@ -20,7 +20,7 @@
     * If we CANNOT find a volunteer, try to find a volunteer org by checking with Volunteer Org micro service. Try to connect with this requestor with a volunteer org.
     * If we cannot find a volunteer org also, then try to do Google or use our AI micro service to show some generated text message (based on user's preference) and ask them to contact their local 911 type of service by providing the contact number (using our micro service).
     * Case owner will continue to work on the case until the case is closed.
-*Donation support - Need to take donors to a page where we collect money - one time or at a regular frequency. We need to set this up with our integrators.
+* Donation support - Need to take donors to a page where we collect money - one time or at a regular frequency. We need to set this up with our integrators.
 
 
 
