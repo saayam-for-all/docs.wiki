@@ -3,7 +3,7 @@ Web app in React running from AWS S3
 ### Backend
 AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AWS EKS hosting a few micro services and AWS Arora DB with Postgres flavor.
 
-## Use Cases
+### Use Cases
 
 * When a non-registered user comes to our site, Saayam.org, show our main page explaining what we are and what we do.
 * Non-registered users should be able to click Donate button to donate money to our Saayam.org
