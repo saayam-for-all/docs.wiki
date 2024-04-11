@@ -2,7 +2,7 @@
 
 Thank you very much for volunteering for Saayam For All.
 
-## Here are a few things that you need to understand before you start contributing to our organization:
+**Here are a few things that you need to understand before you start contributing to our organization:**
 
 ### General
 * Our volunteers are from all over the world, from different countries, from different cultures, from different time zones. You should keep this fact in mind during communications. Never ever call another member directly with OUT checking with them. We highly respect their professional and family times. First check their permission and availability via WhatsApp. Even a direct text message might cost a lot in a few countries. 
