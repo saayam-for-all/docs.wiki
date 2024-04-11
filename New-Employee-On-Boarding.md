@@ -1,0 +1,29 @@
+# Welcome to Saayam For All.
+
+Thank you very much for volunteering for Saayam For All.
+
+## Here are a few things that you need to understand before you start contributing to our organization:
+
+### General
+* Our volunteers are from all over the world, from different countries, from different cultures, from different time zones. You should keep this fact in mind during communications. Never ever call another member directly with OUT checking with them. We highly respect their professional and family times. First check their permission and availability via WhatsApp. Even a direct text message might cost a lot in a few countries. 
+* We use all FREE tools/services, as far as possible e.g. WhatsApp, Zoom, Calendly, Github etc. You are free to use these services as a member of our organization. But, if you are signing up for any paid service, you need to get permission from the relevant authorities. Otherwise, you end up paying for those services.
+* We need your sincere contribution for the hours you claim to work. All hours need to be logged by filling a log sheet. Go to Saayam.org site, click on TS (Timesheet) link, enter the password and enter the number of hours you worked for that week. This will be the official record for the work you did.
+* Weekly on Saturday, there will be a zoom call for our sync up. Please join this zoom call promptly. Generally this meeting starts 2 min before the scheduled time and will have 2 minutes grace period. These 4 minutes are used for ice breaking. If there no quorum in the meeting, meeting will be wrapped by after 10 min.
+
+### Github
+* We need your Github id so that you will be added to our Github project - https://github.com/saayam-for-all
+* Though all our code is open source protected under general license, you need to be our Github member to contribute to our code.
+* Our code has to be secure and meet standard guidelines - 90% code coverage coming from both unit test cases and automated test cases.
+* All new development and bug fixes need to be done in a separate branch from main branch. Only after two thorough code reviews and after having proper unit test cases giving code coverage about 50%, this change can be pushed to the main branch. 
+* Please refer to our architecture here - https://github.com/saayam-for-all/docs/wiki/Architecture
+* Our product consists well designed modules. Each module is owned by a small two pizza team that is responsible from inception to the production. This team is empowered to take all types of decisions about its design, implementation, documentation etc. 
+* Each module goes to a repository on Github. This repo has many tabs like Issues, Wiki, Project etc. Your team should be able to manage your product with all the features that Github offers under these various tabs.
+** Code - this is where your code goes
+** Issues - Using this your program manager or team lead assigns you specific tasks. These are similar to JIRA tasks/issues
+** Pull Requests - 
+** Projects - controlled by your team lead or program manager
+** Wiki - this is where all the documentation goes. All requirement specifications, functional specifictions, design docs etc, design decisions will go here. We need proper documentation for every module.
+** Security
+** Insights
+** Settings - only Github admin will have access to this tab/feature.
+
