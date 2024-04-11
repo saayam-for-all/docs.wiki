@@ -1,12 +1,14 @@
-### Front end: Web app in React running from AWS S3
-### Backend: AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AWS EKS hosting a few micro services and AWS Arora DB with Postgres flavor.
+### Front End 
+Web app in React running from AWS S3
+### Backend
+AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AWS EKS hosting a few micro services and AWS Arora DB with Postgres flavor.
 
-## Use Cases:
+## Use Cases
 
 * When a non-registered user comes to our site, Saayam.org, show our main page explaining what we are and what we do.
 * Non-registered users should be able to click Donate button to donate money to our Saayam.org
 * If any user is willing to login/join our Saayam.org, they need to click Login button. A popup window allows users with basic authentication supported by Cognito. If this user has already registered with us, he will enter his userid (mostly an email id or WhatsApp phone number) and password. If this user is a new user, he/she will click on Register button from this popup window.
-### New user registration: 
+### New User Registration 
 Collect basic information - Email id, WhatsApp phone number, first name, last name, address, country etc. to start with. Refer to Use Cases doc for the complete use case. Set up multi factor authentication for every user. Once user verifies his intent by confirming from his email or phone, then invoke a Lambda function to add this user to our DB.
         * Lambda function will invoke an API on the Volunteer micro service to add this user. 
         * Based on users location/country - Europe or Non-Europe, we will add this user in the appropriate DB. We need to honor GDPR rules for storing PII data.
@@ -23,9 +25,9 @@ Each request goes through a workflow as mentioned in our Use Cases doc. At the h
     * If we CANNOT find a volunteer, try to find a volunteer org by checking with Volunteer Org micro service. Try to connect with this requestor with a volunteer org.
     * If we cannot find a volunteer org also, then try to do Google or use our AI micro service to show some generated text message (based on user's preference) and ask them to contact their local 911 type of service by providing the contact number (using our micro service).
     * Case owner will continue to work on the case until the case is closed.
-### Donation support
+### Donation Support
 Need to take donors to a page where we collect money - one time or at a regular frequency. We need to set this up with our integrators.
-### Showing ads
+### Showing Ads
 Need to show ads on the left, on the right and at the bottom our main landing page. We integrate with Google AdSense.
 
 
