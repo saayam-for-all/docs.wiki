@@ -18,8 +18,8 @@ Thank you very much for volunteering for Saayam For All.
 * Please refer to our architecture here - https://github.com/saayam-for-all/docs/wiki/Architecture
 * Our product consists well designed modules. Each module is owned by a small two pizza team that is responsible from inception to the production. This team is empowered to take all types of decisions about its design, implementation, documentation etc. 
 * Each module goes to a repository on Github. This repo has many tabs like Issues, Wiki, Project etc. Your team should be able to manage your product with all the features that Github offers under these various tabs.
-*** Code - this is where your code goes
-*** Issues - Using this your program manager or team lead assigns you specific tasks. These are similar to JIRA tasks/issues
+  * Code - this is where your code goes
+  * Issues - Using this your program manager or team lead assigns you specific tasks. These are similar to JIRA tasks/issues
 *** Pull Requests - 
 *** Projects - controlled by your team lead or program manager
 *** Wiki - this is where all the documentation goes. All requirement specifications, functional specifictions, design docs etc, design decisions will go here. We need proper documentation for every module.
