@@ -60,6 +60,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
      * A better one from Nana - https://www.youtube.com/watch?v=R8_veQiYBjI
 * JDK versions - https://www.youtube.com/watch?v=P7SI9mLwiqw
 
+### Langchain - Generative AI
+* Langchain based agents and tools - https://www.youtube.com/watch?v=lG7Uxts9SXs
 
 ### GO Language
 Our Most preferred implementation for the backend is Go. 
