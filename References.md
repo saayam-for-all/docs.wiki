@@ -60,6 +60,9 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
      * A better one from Nana - https://www.youtube.com/watch?v=R8_veQiYBjI
 * JDK versions - https://www.youtube.com/watch?v=P7SI9mLwiqw
 
+### API Gateway
+* API Gateway securing API with Cognito - https://www.youtube.com/watch?v=LI31QxfAgho
+
 ### Langchain - Generative AI
 * Langchain based agents and tools - https://www.youtube.com/watch?v=lG7Uxts9SXs
 
