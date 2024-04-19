@@ -63,6 +63,9 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 ### API Gateway
 * API Gateway securing API with Cognito - https://www.youtube.com/watch?v=LI31QxfAgho
 
+### Step Functions
+* Invoking Step Functions - https://www.youtube.com/watch?v=r83Hbp4_hkk
+
 ### Langchain - Generative AI
 * Langchain based agents and tools - https://www.youtube.com/watch?v=lG7Uxts9SXs
 
