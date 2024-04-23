@@ -63,6 +63,9 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 ### API Gateway
 * API Gateway securing API with Cognito - https://www.youtube.com/watch?v=LI31QxfAgho
 
+### WhatsApp Integration
+* Send and Receive WhatsApp messages using WhatsApp Cloud API - https://www.youtube.com/watch?v=ul_9qe_fiTY
+
 ### Step Functions
 * Invoking Step Functions - https://www.youtube.com/watch?v=r83Hbp4_hkk
 
