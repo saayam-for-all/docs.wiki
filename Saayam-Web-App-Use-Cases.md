@@ -1,4 +1,4 @@
-This document provides high level use cases. Individual teams and repositories provide fine grain details.
+This document provides high level use cases for the web app. Individual teams and repositories provide fine grain details.
 
 ## 1. New user registration 
 * User opens the Saayam app either on his phone or on his laptop.
