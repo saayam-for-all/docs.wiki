@@ -26,4 +26,5 @@ Thank you very much for volunteering for Saayam For All.
   * Security
   * Insights
   * Settings - only Github admin will have access to this tab/feature.
-
+* The "main" branch in each repo is reserved for production ready code. "test" branch is for the integration testing. 
+* Each developer needs to work in their individual branch named in this format - <developername>_<issue#>_<feature specific string>.
