@@ -68,6 +68,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Another example for the same - https://www.youtube.com/watch?v=_wW-fP6CpwM
 * Creating Fargate on EKS using Terraform - https://www.youtube.com/watch?v=acNFzmblj6U&t=11s
 * This video shows on ECS but the concept is pretty much the same - https://www.youtube.com/watch?v=z7_LdCVnCRU
+* This is another YouTube video deploying micro services on EKS Fargate - https://www.youtube.com/watch?v=J67CHCXHMxw
 
 
 ### WhatsApp Integration
