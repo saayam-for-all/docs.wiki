@@ -67,6 +67,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Creating a managed EKS with Fargate. In this scenario, both master plane and data plane are managed by AWS itself. - https://www.youtube.com/watch?v=DLmKMBZ_m3w
 * Another example for the same - https://www.youtube.com/watch?v=_wW-fP6CpwM
 * Creating Fargate on EKS using Terraform - https://www.youtube.com/watch?v=acNFzmblj6U&t=11s
+* This video shows on ECS but the concept is pretty much the same - https://www.youtube.com/watch?v=z7_LdCVnCRU
 
 
 ### WhatsApp Integration
