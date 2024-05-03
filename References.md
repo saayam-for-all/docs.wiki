@@ -63,6 +63,9 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 ### API Gateway
 * API Gateway securing API with Cognito - https://www.youtube.com/watch?v=LI31QxfAgho
 
+### SNS - Simple Notification Service
+* Sending mobile and email notifications using SNS - https://www.youtube.com/watch?v=BFUuyAyQYWM
+
 ### AWS Fargate on EKS
 * Creating a managed EKS with Fargate. In this scenario, both master plane and data plane are managed by AWS itself. - https://www.youtube.com/watch?v=DLmKMBZ_m3w
 * Another example for the same - https://www.youtube.com/watch?v=_wW-fP6CpwM
