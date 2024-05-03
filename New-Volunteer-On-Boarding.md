@@ -33,4 +33,5 @@ Thank you very much for volunteering for Saayam For All.
     * main branch is used for production release code. Code from dev branch is pushed to main branch carefully once in a while. This code will be copied to AWS S3 for production.
     * dev branch is used for the main development. For any new feature/bug fix, you need to take the latest code from the dev branch. 
     * All new development for features and bug fixes need to be done in your own branch, push the changes to the test branch for testing your changes on netlify site and finally merge your changes back to dev branch.
+    * There is an automatic CI/CD pipeline that moves the code from test branch to netlify. You DO NOT have to do any thing for this process. If you run into any issues here, please post a message on your frontend group.
 
