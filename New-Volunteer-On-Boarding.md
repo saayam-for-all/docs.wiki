@@ -37,3 +37,7 @@ Thank you very much for volunteering for Saayam For All.
     * All new development for features and bug fixes need to be done in your own branch, push the changes to the test branch for testing your changes on netlify site and finally merge your changes back to dev branch.
     * There is an automatic CI/CD pipeline that moves the code from test branch to netlify. You DO NOT have to do any thing for this process. If you run into any issues here, please post a message on your frontend group.
 
+### Saayam Community Groups
+* There are many sub groups under Saayam Community. Some are software development specific and others are non-software specific. 
+* You can join in any of these by sending a joining request. 
+* If you want to start a new group based on your interest, conact Rao Bhethanabotla.
