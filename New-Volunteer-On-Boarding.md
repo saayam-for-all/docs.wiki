@@ -1,6 +1,6 @@
 # Welcome to Saayam For All.
 
-Thank you very much for volunteering for Saayam For All.
+Thank you very much for volunteering for Saayam For All. Welcome aboard!
 
 **Here are a few things that you need to understand before you start contributing to our organization:**
 
