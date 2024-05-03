@@ -28,3 +28,9 @@ Thank you very much for volunteering for Saayam For All.
   * Settings - only Github admin will have access to this tab/feature.
 * The "main" branch in each repo is reserved for production ready code. "test" branch is for the integration testing. 
 * Each developer needs to work in their individual branch named in this format - <developername>_<issue#>_<feature specific string>.
+* Frontend Development
+  * Web App team needs to follow these guidelines. 
+    * main branch is used for production release code. Code from dev branch is pushed to main branch carefully once in a while. This code will be copied to AWS S3 for production.
+    * dev branch is used for the main development. For any new feature/bug fix, you need to take the latest code from the dev branch. 
+    * All new development for features and bug fixes need to be done in your own branch, push the changes to the test branch for testing your changes on netlify site and finally merge your changes back to dev branch.
+
