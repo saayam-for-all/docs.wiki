@@ -69,7 +69,7 @@ Thank you very much for volunteering for Saayam For All. Welcome aboard!
   * Reviewers will provide feedback on your changes through comments on the PR. Make necessary adjustments based on feedback.
 
 * Merge and Deployment:
-  * After approval, a designated person with merge access will merge your changes into the testing branch. Once successfully deployed, consider deleting your branch since it's no longer needed for any other task.
+  * After approval, a designated person with merge access will merge your changes into the testing branch. Once successfully deployed on the dev branch, consider deleting your branch since it's no longer needed for any other task.
 
 * Repeat:
   * Follow this workflow for each task, maintaining a clean and organized repository structure.
