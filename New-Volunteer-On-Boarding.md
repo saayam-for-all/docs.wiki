@@ -37,6 +37,44 @@ Thank you very much for volunteering for Saayam For All. Welcome aboard!
     * All new development for features and bug fixes need to be done in your own branch, push the changes to the test branch for testing your changes on netlify site and finally merge your changes back to dev branch.
     * There is an automatic CI/CD pipeline that moves the code from test branch to netlify. You DO NOT have to do any thing for this process. If you run into any issues here, please post a message on your frontend group.
 
+### GitHub Workflow:
+
+* Repository Setup:
+  * To begin working with the repository, first, clone the dev branch (not the production branch) onto your local machine using the command:
+`git clone <repository_url>` 
+
+* Branch Creation:
+  * Create a new branch on your local machine for the task at hand. Follow the naming convention:
+`<github_username>_<task_description>`
+
+  * For instance, if your GitHub username is "abc09" and your task is to "add navigation bar on the landing page," your branch name could be "abc09_added_navbar" OR "abc09_navbar_landingpage". This naming convention helps identify the owner of the branch and the task it pertains to.
+
+* Keeping changes up-to-date:
+  * It's advisable to fetch the latest changes from the remote repository to your local machine if you've been working on the same branch for more than one day. Use the command:
+`git pull`
+
+* Committing Changes:
+  * After completing your task, add and commit the changes using the following commands:
+`git add .`
+`git commit -m "Brief description of changes"`
+
+* Pushing Changes:
+  * Push your committed changes from your local machine to the remote repository with:
+`git push origin <branch_name>`
+
+* Pull Request Creation:
+  * After pushing your branch, create a pull request (PR) from your branch to the designated testing branch. Ensure the PR is directed towards the testing branch and not the production branch. Additionally, assign reviewers for code review.
+
+* Code Review:
+  * Reviewers will provide feedback on your changes through comments on the PR. Make necessary adjustments based on feedback.
+
+* Merge and Deployment:
+  * After approval, a designated person with merge access will merge your changes into the testing branch. Once successfully deployed, consider deleting your branch since it's no longer needed for any other task.
+
+* Repeat:
+  * Follow this workflow for each task, maintaining a clean and organized repository structure.
+This structured GitHub workflow ensures effective collaboration, version control, and task management within the development team.
+
 ### Saayam Community Groups
 * There are many sub groups under Saayam Community. Some are software development specific and others are non-software specific. 
 * You can join in any of these by sending a joining request. 
