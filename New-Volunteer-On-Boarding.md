@@ -37,7 +37,7 @@ Thank you very much for volunteering for Saayam For All. Welcome aboard!
     * All new development for features and bug fixes need to be done in your own branch, push the changes to the test branch for testing your changes on netlify site and finally merge your changes back to dev branch.
     * There is an automatic CI/CD pipeline that moves the code from test branch to netlify. You DO NOT have to do any thing for this process. If you run into any issues here, please post a message on your frontend group.
 
-### GitHub Workflow:
+### GitHub Workflow
 
 * Repository Setup:
   * To begin working with the repository, first, clone the dev branch (not the production branch) onto your local machine using the command:
