@@ -59,6 +59,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Github actions - https://www.youtube.com/watch?v=mFFXuXjVgkU
      * A better one from Nana - https://www.youtube.com/watch?v=R8_veQiYBjI
 * JDK versions - https://www.youtube.com/watch?v=P7SI9mLwiqw
+### Pulumi
+* Infrastructure as Code (IaC) https://www.youtube.com/watch?v=vIjeiDcsR3Q
 
 ### API Gateway
 * API Gateway securing API with Cognito - https://www.youtube.com/watch?v=LI31QxfAgho
