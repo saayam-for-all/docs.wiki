@@ -1,5 +1,8 @@
 This document provides links to various YouTube videos and sites for technology references:
 
+## Pricing
+* AWS managed DB pricing - https://aws.amazon.com/rds/aurora/pricing/
+
 ## YouTube Videos:
 * Basic AWS Services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
 * AWS Solution Architect course - https://www.youtube.com/watch?v=5gnoVjpfWxU
