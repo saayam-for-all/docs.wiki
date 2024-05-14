@@ -7,7 +7,7 @@ Saayam org is based on two very simple mottos – "Manava Sevaye Madhava Seva" (
 
 When we are able to request for a car on Uber/Lyft app and order food on a Doordash app, why can't we request for help on an application? This is the main driver for this Saayam project. 
 
-Saayam means "help" in Telugu language. Equivalent words in other languages are - Sahaay in Sanskrit & Hindi, Banazhu in Chinese and Ayuda in Spanish. Our goal is to help the humanity.
+Saayam means "help" in Telugu language. Equivalent words in other languages are - Sahaay in Sanskrit & Hindi, Banazhu in Mandarin and Ayuda in Spanish. Our goal is to help the humanity.
 
 Anybody from anywhere in the world can make a request for help on any type of social media/communication device. Each request will be matched to a local volunteer so that this volunteer can provide help to this requestor by taking advantage of any local charity organizations or local help. Think of it like an international Lyft/Uber service or an international 911 service. Only requests related to food, clothes, housing, education, healthcare or any general advice would be honored. This charity is beyond any god, religion, country or politics. At the same time, we respect all your beliefs and we do NOT desecrate any god, religion or politics. This charity will be the mother of all charities by linking them or collaborating with them, but it does NOT compete with any other charity. Only expenses will be reimbursed. No payments/salaries to any volunteers or charity organizing/management members. This would be a purely a volunteer based organization.
 
