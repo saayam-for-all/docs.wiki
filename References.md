@@ -61,6 +61,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Github to AWS ECR - https://www.youtube.com/watch?v=yv8-Si5AB3U
 * Github actions - https://www.youtube.com/watch?v=mFFXuXjVgkU
      * A better one from Nana - https://www.youtube.com/watch?v=R8_veQiYBjI
+     * Another one - https://www.youtube.com/watch?v=TLB5MY9BBa4
 * JDK versions - https://www.youtube.com/watch?v=P7SI9mLwiqw
 
 ### Pulumi
