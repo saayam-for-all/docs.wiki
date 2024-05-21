@@ -63,6 +63,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
      * A better one from Nana - https://www.youtube.com/watch?v=R8_veQiYBjI
      * Another one - https://www.youtube.com/watch?v=TLB5MY9BBa4
 * JDK versions - https://www.youtube.com/watch?v=P7SI9mLwiqw
+### Digital Assistants/Virtual Assistants
+* virtual assistant to play You Tube music - https://www.youtube.com/watch?v=PyDn2gU9DJo
 
 ### Pulumi
 * Infrastructure as Code (IaC) https://www.youtube.com/watch?v=vIjeiDcsR3Q
