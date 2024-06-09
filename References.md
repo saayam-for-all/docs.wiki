@@ -1,5 +1,9 @@
 This document provides links to various YouTube videos and sites for technology references:
 
+## Guides
+* Google API Design Guide - https://cloud.google.com/apis/design
+
+
 ## Pricing
 * AWS managed DB pricing - https://aws.amazon.com/rds/aurora/pricing/
 
