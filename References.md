@@ -74,6 +74,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * virtual assistant to play You Tube music - https://www.youtube.com/watch?v=PyDn2gU9DJo
 * with automatic code generation for virtual assistance in Python - https://www.youtube.com/watch?v=zzW5z2r9Fh0
 
+### AWS IdentityPool
+* How to use IdentityPool - https://www.youtube.com/watch?v=tAUmz94O2Qo
 
 ### Pulumi
 * Infrastructure as Code (IaC) https://www.youtube.com/watch?v=vIjeiDcsR3Q
