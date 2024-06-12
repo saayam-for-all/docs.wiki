@@ -77,6 +77,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 ### AWS IdentityPool
 * How to use IdentityPool - https://www.youtube.com/watch?v=tAUmz94O2Qo
 * Identitypool Vs Userpool  - https://www.youtube.com/watch?v=EAWWTjjQWz8
+* Fine grained role based access control using Cognito - https://www.youtube.com/watch?v=x4ziuGJIXzw
 
 ### Pulumi
 * Infrastructure as Code (IaC) https://www.youtube.com/watch?v=vIjeiDcsR3Q
