@@ -24,3 +24,10 @@ High level flow:
 * Micro services can use ElastiCache for in memory cache.
 * We will be using many other AWS services like Route53 for DNS, CloudWatch for monitoring, SageMaker for data analysis, CloudTrail for auditing, X-Ray for tracing, Event Bridge for event handling, SNS for notifications, SQS for buffering etc. 
 
+### User Groups
+We support the following types of user groups in our organization
+* SaayamUsers - Basic users that have signed up with Saayam For All organization. These may or may not be employees of Saayam For All. These can create help request for themselves and also on behalf of others.
+* SaayamVolunteers - These are certified Saayam For All volunteers. Only these people can help the requestors of help. They may or may NOT belong to Saayam For All organization.
+* SaayamEmployees - Employee of Saayam For All. These users have more privileges than SaayamUsers and SaayamVolunteers. Ready only privilege for Saayam For All data
+* SaayamAdmins - Privileged Saayam For All employees who can access complete data from Saayam For All e.g help requests filed, users signed up with Saayam For All etc. These can edit the data, but cannot delete any data/infrastructure etc.
+* SaayamSuperAdmins - These are employess of Saayam For All with super powers. These can perform delete operations on the data/infrastructure etc.
