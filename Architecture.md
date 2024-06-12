@@ -33,4 +33,8 @@ We support the following types of user groups in our organization
 * **SaayamSuperAdmins** - These are employess of Saayam For All with super powers. These can perform delete operations on the data/infrastructure etc.
 
 ### Roles & Privileges
-We use AWS IAM service to create necessary roles and privileges. These roles will be assigned to the above user groups. Resources stipulate what roles/privileges are needed to access them. Least privilege principle is used to decide the access to a resource.
+We use AWS IAM service to create necessary roles and privileges. These roles will be assigned to the above user groups. Resources stipulate what roles/privileges are needed to access them. 
+
+The principle of least privilege (PoLP) is an information security concept that limits users and applications to the minimum amount of access they need to perform their jobs. This can include access to data, resources, and applications. 
+
+
