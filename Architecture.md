@@ -31,3 +31,6 @@ We support the following types of user groups in our organization
 * **SaayamEmployees** - Employee of Saayam For All. These users have more privileges than SaayamUsers and SaayamVolunteers. Ready only privilege for Saayam For All data
 * **SaayamAdmins** - Privileged Saayam For All employees who can access complete data from Saayam For All e.g help requests filed, users signed up with Saayam For All etc. These can edit the data, but cannot delete any data/infrastructure etc.
 * **SaayamSuperAdmins** - These are employess of Saayam For All with super powers. These can perform delete operations on the data/infrastructure etc.
+
+### Roles & Privileges
+We use AWS IAM service to create necessary roles and privileges. These roles will be assigned to the above user groups. Resources stipulate what roles/privileges are needed to access them. Least privilege principle is used to decide the access to a resource.
