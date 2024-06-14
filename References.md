@@ -103,6 +103,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 
 ### Step Functions
 * Invoking Step Functions - https://www.youtube.com/watch?v=r83Hbp4_hkk
+* Step functions - Sync and Async Workflows - https://www.youtube.com/watch?v=0VunNuBldnA
 
 ### Langchain - Generative AI
 * Langchain based agents and tools - https://www.youtube.com/watch?v=lG7Uxts9SXs
