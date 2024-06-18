@@ -2,7 +2,7 @@ This document provides links to various YouTube videos and sites for technology 
 
 ## Guides
 * Google API Design Guide - https://cloud.google.com/apis/design
-
+* Serverless language choice decision - https://blog.scanner.dev/serverless-speed-rust-vs-go-java-python-in-aws-lambda-functions/
 
 ## Pricing
 * AWS managed DB pricing - https://aws.amazon.com/rds/aurora/pricing/
