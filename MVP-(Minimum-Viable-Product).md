@@ -9,9 +9,9 @@ AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AW
 * Non-registered users should be able to click Donate button to donate money to our Saayam.org
 * If any user is willing to login/join our Saayam.org, they need to click Login button. A popup window allows users with basic authentication supported by Cognito. If this user has already registered with us, he will enter his userid (mostly an email id or WhatsApp phone number) and password. If this user is a new user, he/she will click on Register button from this popup window.
 ### New User Registration 
-Collect basic information - Email id, WhatsApp phone number, first name, last name, address, country etc. to start with. Refer to Use Cases doc for the complete use case. Set up multi factor authentication for every user. Once user verifies his intent by confirming from his email or phone, then invoke a Lambda function to add this user to our DB.
+Collect basic information - Email id, WhatsApp phone number, Name and Timezone to start with. Refer to Use Cases doc for the complete use case. Set up multi factor authentication for every user. Once user verifies his intent by confirming from his email or phone, then invoke a Lambda function to add this user to our DB.
         * Lambda function will invoke an API on the Volunteer micro service to add this user. 
-        * Based on users location/country - Europe or Non-Europe, we will add this user in the appropriate DB. We need to honor GDPR rules for storing PII data.
+        * Based on users timezone - Europe or Non-Europe, we will add this user in the appropriate DB to support GDPR. We need to honor GDPR rules for storing PII data. All European users will be in Ireland region's DB and all other users will be in N.Virginia regions DB.
 ### Saayam Request
 Once user logs in, the basic user can make a Saayam request for himself/herself or on behalf of another person. 
     * API Gateway authenticates each request by checking with Cognito. Authenticated request will invoke a Lambda function.
