@@ -2,6 +2,8 @@
 
 Thank you very much for volunteering for Saayam For All. Welcome aboard!
 
+Please watch this YouTube video about our organization - [Saayam For All ](https://www.youtube.com/watch?v=9CBLVoSSuwM)
+
 **Here are a few things that you need to understand before you start contributing to our organization:**
 
 ### General
