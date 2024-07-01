@@ -95,6 +95,16 @@ Inform the requester about the volunteer info and create a separate workflow for
     * What is its current status
 * A button for Escalation flow - shown to volunteers/case owners only. Basic users cannot see this button.
 * A button for searching for Volunteer organizations. Visible to only volunteers/case owners.
+* Additional functionality based on user roles:
+	* If the logged-in user is the creator of the request, they have the ability to update the request with additional information.
+	* If the logged-in user is the volunteer/case owner of the request, they can:
+		* Update the request
+		* Escalate the request to seek additional assistance from other volunteers
+		* Search for volunteer organizations
+		* Utilize Gen AI-based responses for further research and support
+	* If the logged-in user is an admin, they can:
+		* Update the request
+		* Transfer the request to a different volunteer
 ## 8. Administrative Information
 * We need a few views/pages to look at
     * Currently registered users
