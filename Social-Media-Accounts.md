@@ -1,0 +1,1 @@
+This page contains details of all our social media accounts. DO NOT include passwords in this page. All other access information to our accounts should be mentioned here.
