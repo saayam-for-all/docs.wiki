@@ -6,6 +6,7 @@ We divided major functionality into multiple micro services. Each micro service 
 
 Here are some suggested guidelines:
 * [Read Code Complete 2 book](https://www.abebooks.com/servlet/BookDetailsPL?bi=31820105255&dest=usa&ref_=ps_ggl_11147913055&cm_mmc=ggl-_-US_Shopp_Textbook-_-product_id=COM9780735619678USED-_-keyword=&gclid=Cj0KCQjwlN6wBhCcARIsAKZvD5jM1linkb73Yzn-QCalcPOv-3d9FHPsNEX3PlI8mABuKQMu5PMyp6YaAhgrEALw_wcB)
+* Git commands - [cheet sheet](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)
 * Choose good names for the file names, method names, variable names etc. These names have to be intuitive and should NOT be less then 3 or 4 letter length. For e.g. a variable should NOT be a, b or c unless it is very short lived. Instead, it is better to use a proper small word like name, age, myName etc.
 * Some languages like Java insist on a particular standard for names - myVar, MyClass, myMethod etc.
 * All your functionality has to be unit tested. We expect a minimum of 90% code coverage.
