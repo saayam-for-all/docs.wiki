@@ -79,6 +79,9 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Identitypool Vs Userpool  - https://www.youtube.com/watch?v=EAWWTjjQWz8
 * Fine grained role based access control using Cognito - https://www.youtube.com/watch?v=x4ziuGJIXzw
 
+### Java Code Coverage
+* Using JaCoCo for code coverage - https://www.youtube.com/watch?v=wL2DxBJDj_8
+
 ### Pulumi
 * Infrastructure as Code (IaC) https://www.youtube.com/watch?v=vIjeiDcsR3Q
 * Another IaC - https://www.youtube.com/watch?v=IuF0GlO2Myk
