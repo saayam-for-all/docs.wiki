@@ -50,7 +50,7 @@ Look at our slides here - [Saayam For All Proposal](https://docs.google.com/pres
 
 * Repository Setup:
   * To begin working with the repository, first, clone the dev branch (not the production branch) onto your local machine using the command:
-`git clone <repository_url>` 
+`git clone -b dev <repository_url>`
 
 * Branch Creation:
   * Create a new branch on your local machine for the task at hand. Follow the naming convention:
