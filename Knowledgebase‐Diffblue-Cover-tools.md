@@ -53,7 +53,7 @@ In IntelliJ, go to the Plugins and install Diffblue Cover.
 <img width="1206" alt="image" src="https://github.com/saayam-for-all/docs/assets/17155291/688bdd86-dca5-4d9b-830c-07bee3a03ab5">
 
 
-## 3. Test Java Class
+## 3. How to use Diffblue Cover to generate JUnit tests
 After restarting IntelliJ, go to the Java development directory, choose the Java class you want to test, right-click it, and select “Write Tests” from the menu. Diffblue Cover will automatically generate tests for the existing methods in the class.
 
 <img width="513" alt="image" src="https://github.com/saayam-for-all/docs/assets/17155291/46056b29-1605-484f-9bad-10879cb06feb">
