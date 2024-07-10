@@ -50,6 +50,7 @@ We need to add the JUnit dependency and the jacoco-maven-plugin in the pom.xml.
 
 ## 2. Install Diffblue Cover
 In IntelliJ, go to the Plugins and install Diffblue Cover.
+
 <img width="1206" alt="image" src="https://github.com/saayam-for-all/docs/assets/17155291/688bdd86-dca5-4d9b-830c-07bee3a03ab5">
 
 
@@ -61,11 +62,13 @@ After restarting IntelliJ, go to the Java development directory, choose the Java
 
 ## 4. Automatically generate JUnit code
 Once the tests are generated, you can find the corresponding JUnit test files in the test directory.
+
 <img width="482" alt="image" src="https://github.com/saayam-for-all/docs/assets/17155291/2ef24bb0-4402-448f-ae58-12d104c4578d">
 
 
 ## 5. Review coverage test report 
 Finally, in the Terminal run `mvn clean test` to execute the covertage tests. I have configured the `jacoco-maven-plugin` in the `pom.xml` to output the coverage report to the `target/jacoco-ut` directory. You can view the test report by using the command `open target/jacoco-ut/index.html`.
+
 <img width="514" alt="image" src="https://github.com/saayam-for-all/docs/assets/17155291/86c63806-e7ed-4868-a226-aaf3dd806bd8">
 <img width="1099" alt="image" src="https://github.com/saayam-for-all/docs/assets/17155291/9f27a97d-aa4a-4de6-b7df-9b70b280c629">
 
