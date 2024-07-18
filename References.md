@@ -8,6 +8,10 @@ This document provides links to various YouTube videos and sites for technology 
 * AWS managed DB pricing - https://aws.amazon.com/rds/aurora/pricing/
 
 ## YouTube Videos:
+
+### Agile methodology
+* Difference between Kanban and Scrum - https://www.youtube.com/watch?v=19dMPv0pOGE
+
 ### REST API Design
 * Good and Bad REST API Design - https://www.youtube.com/watch?v=_gQaygjm_hg
 
