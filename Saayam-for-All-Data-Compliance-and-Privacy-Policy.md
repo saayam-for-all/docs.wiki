@@ -108,4 +108,4 @@ We may update this policy periodically. We will notify you of any significant ch
 # Contact Us
 If you have any questions or concerns about this policy or our data practices, please contact us at:
 
-## Email: [email@saayamforall.org]
+## Email: [info@saayamforall.org]
