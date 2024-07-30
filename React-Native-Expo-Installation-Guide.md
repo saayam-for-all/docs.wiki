@@ -34,8 +34,17 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
   `npm start`
 
-- Scan the QR code in Expo app on Android. For iPhone, scan QR code with camera or follow the instructions.
+- Scan the QR code in Expo app on Android. For iPhone, scan QR code with camera or follow the instructions. Make sure the machine and the phone are on the same WiFi network. 
 
 ## 5. Suggested code Editor
 
 - Download and install latest VS Code(Visual Studio Code) version
+
+## 6. Running the app in Android emulator(Optional)
+
+- Install latest Android Studio. Setup an emulator in 'Virtual Device Manager'. Run/start the emulator before running the React Native code.
+- Now run the project.
+
+  `npm start`
+
+- There will be several options shown below to QR code. Press 'a' to run in the Android emulator.
