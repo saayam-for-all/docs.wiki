@@ -18,6 +18,7 @@ Look at our slides here - [Saayam For All Proposal](https://docs.google.com/pres
 * We encourage all members who join our zoom calls to show their faces. So, please come ready to show your face to these scrum/zoom calls.
 * Please join this zoom call promptly. Generally this meeting starts 2 min before the scheduled time and will have 2 minutes grace period. These 4 minutes are used for ice breaking. If there is no quorum in the meeting, meeting will be wrapped by after 10 min.
 * If you can't join the scrum call for any reason, please send your status to your team group or to the software group. 
+* **All our zoom meetings are recorded. All our WhatsApp communications are preserved. In the event that a volunteer who received a volunteering offer letter does NOT attend our daily scrum meetings and/or who does NOT send a daily status update for one week with OUT a prior notice will be considered as NOT a volunteer at Saayam For All and his offer letter will be deemed as NULL and VOID.**
 * Communication guidelines - Whenever you need help, first you need to post a message in your product specific WhatsApp group or Github group/team. Since all our members are volunteers and also they are in different time zones, getting a response generally takes more time. If you do NOT get a response within 24 hours, you can escalate to our Software group where all our software team members are present. Finally you can escalate to Rao Bhethanabotla (408-390-1725).
 
 
