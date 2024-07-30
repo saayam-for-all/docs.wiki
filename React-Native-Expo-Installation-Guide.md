@@ -40,7 +40,7 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
 - Download and install latest VS Code(Visual Studio Code) version
 
-## 6. Running the app in Android emulator(Optional)
+## 6. Running the app in Android Emulator(Optional)
 
 - Install latest Android Studio. Setup an emulator in 'Virtual Device Manager'. Run/start the emulator before running the React Native code.
 - Now run the project.
@@ -48,3 +48,4 @@ Expo is a React Native framework used to develop mobile apps for both Android an
   `npm start`
 
 - There will be several options shown below to QR code. Press 'a' to run in the Android emulator.
+- For more info check [documentation](https://docs.expo.dev/workflow/android-studio-emulator/).
