@@ -26,6 +26,7 @@ Look at our slides here - [Saayam For All Proposal](https://docs.google.com/pres
   * Health & Fun - All kinds of games & sports discussions and any fun related activities will be posted here.
   * Saayam Gardening - If you are interested in gardening activities, you can join this group.
   * Saayam - This group is exclusively reserved for asking "saayam" i.e. help. When we release our Saayam apps - web app and mobile app, this group will be removed. It's a temporary measure to request for help. Though we provide secrecy of your messages in our apps, Saayam WhatsApp group does NOT have any secrecy - all members can see your post and respond if they can help you.
+  * If you want to start any other fun/non-software/software related WhatsApp in our Saayam Community, please let Rao Bhethanabotla know about this. 
 
 
 ### Github
