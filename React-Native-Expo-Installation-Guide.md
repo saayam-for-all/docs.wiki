@@ -36,11 +36,15 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
 - Scan the QR code in Expo app on Android. For iPhone, scan QR code with camera or follow the instructions. Make sure the machine and the phone are on the same WiFi network. Alternatively connect the phone to machine with USB cable to run the app.
 
-## 5. Suggested code Editor
+- If you got the QR code and app runs in Expo Go on the phone successfully then the installation is complete.
 
-- Download and install latest VS Code(Visual Studio Code) version
+## 5. Suggested Code Editor(IDE)
+
+- To edit and manage the code download and install latest VS Code(Visual Studio Code) version. 
 
 ## 6. Running the app in Android Emulator(Optional)
+
+- This step is completely optional. Only for programmers who don't want to run code on the Expo Go app.
 
 - Install latest Android Studio. Setup an emulator in 'Virtual Device Manager'. Run/start the emulator before running the React Native code.
 - Now run the project.
@@ -50,7 +54,9 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 - There will be several options shown below the QR code. Press 'a' to run in the Android emulator.
 - For more info check [documentation](https://docs.expo.dev/workflow/android-studio-emulator/).
 
-## 6. Running the app in iOS Simulator(Optional)
+## For MAC Users only 
+
+## 7. Running the app in iOS Simulator(Optional)
 
 - Install Xcode
 - Xcode is necessary for building and running iOS apps. You can install it from the Mac App Store:
@@ -59,7 +65,9 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 - Search for "Xcode".
 - Click "Install" to download and install Xcode.
 
-## 7. Install Xcode Command Line Tools
+## Installation for Mac users
+
+## 1. Install Xcode Command Line Tools
 
 - These tools are required for building iOS apps:
 - Open Terminal.
@@ -67,12 +75,12 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
   `xcode-select --install`
 
-## 8. Open Xcode and Install Additional Components
+## 2. Open Xcode and Install Additional Components
 
 - After installing Xcode, open it from the Applications folder.
 -Follow any prompts to install additional components.
 
-## 9. Agree to Xcode License
+## 3. Agree to Xcode License
 
 -You might need to agree to the Xcode license before you can use it:
 - Open Terminal.
@@ -81,7 +89,7 @@ Expo is a React Native framework used to develop mobile apps for both Android an
   `sudo xcodebuild -license`
 - Read through the agreement and type "agree" if you accept the terms.
 
-## 10. Install CocoaPods
+## 4. Install CocoaPods
 
 - CocoaPods is a dependency manager for iOS projects:
 - Open Terminal.
@@ -89,7 +97,7 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
  `sudo gem install cocoapods`
 
-## 11. Setup an iOS Simulator
+## 5. Setup an iOS Simulator
 
 - You can use the iOS Simulator provided by Xcode to run your React Native apps:
 - Open Xcode.
@@ -97,7 +105,7 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 - Go to the "Components" tab.
 - Download the desired iOS simulator versions from the list.
 
-## 12. Running the React Native Project in iOS Simulator
+## 6. Running the React Native Project in iOS Simulator
 
 - Navigate to your React Native project directory:
 
