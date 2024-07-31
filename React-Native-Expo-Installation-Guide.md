@@ -49,3 +49,62 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
 - There will be several options shown below the QR code. Press 'a' to run in the Android emulator.
 - For more info check [documentation](https://docs.expo.dev/workflow/android-studio-emulator/).
+
+## 6. Running the app in iOS Simulator(Optional)
+
+- Install Xcode
+- Xcode is necessary for building and running iOS apps. You can install it from the Mac App Store:
+
+- Open the App Store on your Mac.
+- Search for "Xcode".
+- Click "Install" to download and install Xcode.
+
+## 7. Install Xcode Command Line Tools
+
+- These tools are required for building iOS apps:
+- Open Terminal.
+- Run the following command:
+
+  `xcode-select --install`
+
+## 8. Open Xcode and Install Additional Components
+
+- After installing Xcode, open it from the Applications folder.
+-Follow any prompts to install additional components.
+
+## 9. Agree to Xcode License
+
+-You might need to agree to the Xcode license before you can use it:
+- Open Terminal.
+- Run the following command:
+
+  `sudo xcodebuild -license`
+- Read through the agreement and type "agree" if you accept the terms.
+
+## 10. Install CocoaPods
+
+- CocoaPods is a dependency manager for iOS projects:
+- Open Terminal.
+- Install CocoaPods using the following command:
+
+ `sudo gem install cocoapods`
+
+## 11. Setup an iOS Simulator
+
+- You can use the iOS Simulator provided by Xcode to run your React Native apps:
+- Open Xcode.
+- Navigate to Xcode > Preferences in the menu bar.
+- Go to the "Components" tab.
+- Download the desired iOS simulator versions from the list.
+
+## 12. Running the React Native Project in iOS Simulator
+
+- Navigate to your React Native project directory:
+
+  `cd NewProject`
+
+- Start the React Native project:
+
+  `npm start`
+
+In the Metro Bundler terminal window, press i to open the iOS simulator. The project will automatically build and run on the selected iOS simulator.
