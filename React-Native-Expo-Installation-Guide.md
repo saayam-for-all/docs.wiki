@@ -34,7 +34,7 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
   `npm start`
 
-- Scan the QR code in Expo app on Android. For iPhone, scan QR code with camera or follow the instructions. Make sure the machine and the phone are on the same WiFi network. 
+- Scan the QR code in Expo app on Android. For iPhone, scan QR code with camera or follow the instructions. Make sure the machine and the phone are on the same WiFi network. Alternatively connect the phone to machine with USB cable to run the app.
 
 ## 5. Suggested code Editor
 
