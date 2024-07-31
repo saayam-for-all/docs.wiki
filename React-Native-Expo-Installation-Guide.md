@@ -47,5 +47,5 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 
   `npm start`
 
-- There will be several options shown below to QR code. Press 'a' to run in the Android emulator.
+- There will be several options shown below the QR code. Press 'a' to run in the Android emulator.
 - For more info check [documentation](https://docs.expo.dev/workflow/android-studio-emulator/).
