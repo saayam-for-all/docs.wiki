@@ -47,7 +47,7 @@ Expo is a React Native framework used to develop mobile apps for both Android an
 - This step is completely optional. Only for programmers who don't want to run code on the Expo Go app.
 
 - Install latest Android Studio. Setup an emulator in 'Virtual Device Manager'. Run/start the emulator before running the React Native code.
-- Now run the project.
+- Now run the project as usual.
 
   `npm start`
 
