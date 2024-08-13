@@ -21,7 +21,7 @@ Once user logs in, the basic user can make a Saayam request for himself/herself 
 * Request micro service adds an entry into our DB for this request and spawns a new workflow/Step function for this request.
 ### Request Handling
 Each request goes through a workflow as mentioned in our Use Cases doc. At the high level,
-* We need to check if this is an authentic request or not (Optional for MVP)
+* We need to check if this is an authentic request or not
 * Try to identify the volunteers (basic users have to be promoted to volunteers) who can work on this case and identify the first few (10 or 20) and send them notifications. Wait for a reasonable time (TBD) and send notifications to the next batch. 
 * If we find a volunteer, assign this case to the volunteer and make him the case owner
 * If we CANNOT find a volunteer, try to find a volunteer org by checking with Volunteer Org micro service. Try to connect with this requestor with a volunteer org.
