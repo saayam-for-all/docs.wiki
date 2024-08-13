@@ -10,6 +10,10 @@ This document provides links to various YouTube videos and sites for technology 
 
 ## YouTube Videos:
 
+### SAML/OAUTH/OIDC
+* https://www.youtube.com/watch?v=sQ5tQB996qQ
+
+
 ### Agile methodology
 * Difference between Kanban and Scrum - https://www.youtube.com/watch?v=19dMPv0pOGE
 
