@@ -1,6 +1,7 @@
 Following is the proposed architecture. 
 
-![Saayam-flow](https://github.com/user-attachments/assets/a34ab79b-4887-4b52-9d42-5a3c439dc409)
+![Saayam-flow](https://github.com/user-attachments/assets/8b203229-ef5b-45e7-9d29-3e1e9a8d1b22)
+
 
 
 We need to support 4 different clients: 
