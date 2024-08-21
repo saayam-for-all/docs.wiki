@@ -120,6 +120,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 ### Langchain - Generative AI
 * Langchain based agents and tools - https://www.youtube.com/watch?v=lG7Uxts9SXs
 * Google Vertex AI - https://www.youtube.com/watch?v=KWarqNq195M
+* Local RAG with Ollama and LangChain - https://www.youtube.com/watch?v=daZOrbMs61I
+
 
 ### GO Language
 Our Most preferred implementation for the backend is Go. 
