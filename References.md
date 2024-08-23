@@ -125,6 +125,9 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 ### Sentiment Analysis
 * Zero Shot Aspect based Sentiment Analysis with Llama 2 7 B LLM Langchain Python Colab Tutorial https://www.youtube.com/watch?v=LNTK-CLYquA
 
+### Profanity Filtering with Generative AI
+* Create Profanity Filter with CHAT-GPT https://www.youtube.com/watch?v=jLy--1l52yw
+
 ### GO Language
 Our Most preferred implementation for the backend is Go. 
 * https://www.youtube.com/watch?v=un6ZyFkqFKo
