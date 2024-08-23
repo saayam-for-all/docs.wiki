@@ -122,6 +122,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Google Vertex AI - https://www.youtube.com/watch?v=KWarqNq195M
 * Local RAG with Ollama and LangChain - https://www.youtube.com/watch?v=daZOrbMs61I
 
+### Sentiment Analysis
+* Zero Shot Aspect based Sentiment Analysis with Llama 2 7 B LLM Langchain Python Colab Tutorial https://www.youtube.com/watch?v=LNTK-CLYquA
 
 ### GO Language
 Our Most preferred implementation for the backend is Go. 
