@@ -87,6 +87,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * How to use IdentityPool - https://www.youtube.com/watch?v=tAUmz94O2Qo
 * Identitypool Vs Userpool  - https://www.youtube.com/watch?v=EAWWTjjQWz8
 * Fine grained role based access control using Cognito - https://www.youtube.com/watch?v=x4ziuGJIXzw
+* Using Cognito Identity Pool to build a Serverless app - https://www.youtube.com/watch?v=VEE19ER5QxE
+
 
 ### Java Code Coverage
 * Using JaCoCo for code coverage - https://www.youtube.com/watch?v=wL2DxBJDj_8
