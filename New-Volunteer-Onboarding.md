@@ -9,6 +9,10 @@ Look at our slides here - [Saayam For All Proposal](https://docs.google.com/pres
 **Here are a few things that you need to understand before you start contributing to our organization:**
 
 ### General
+* Saayam For All is a 501(c)(3) Non-Profit Organization  [SaayamForAll.org](https://saayamforall.org/)  EIN: 93-2798273
+3046 Rosato Ct., San Jose, California 95135. Email: [info@SaayamForAll.org](mailto:info@SaayamForAll.org)
+* We offer interning/volunteering offer letters. Please let us know what roles/tasks you want to do at our org - Developement(Java, Python, Reaact, React Native, Go), Front end web and mobile app development, backend work Lambda functions, micro services in Java/Python/Go etc, Database work on RDBMS (Aurora DB with Postgres flavor), Product Management, Program/Project Management, QA, DevSecOps roles with Github Actions and Pulumi (Infrastructure as Code - IaC).
+* Once after joining our Saayam Community/groups, you let us know whether you are interested in volunteering/interning for us. Then, you will be given the official offer letters. Contact Rajeshwary Jaldu for these letters.
 * Saayam For All products are totally developed by volunteers. Every task/issue is generally developed by two people together following the principle of pair programming. This practice is also good when one of these two needs to be absent for a genuine reason. You should never abscond from your work with OUT informing your pair programmer and/or your team/me and leave your task incomplete. We need sincere commitment to your tasks.
 * First you need to introduce yourself to our team in our main software group by giving these details: 1. your full name - first & last, 2. Your qualifications 3. Name of your school 4. Where you come from - native place/location etc 5. Your hobbies/interests etc. All these play a good role in finding friends in the new place. 
 * Our volunteers are from all over the world, from different countries, from different cultures, from different time zones. You should keep this fact in mind during communications. Never ever call another member directly with OUT checking with them. We highly respect their professional and family times. First check their permission and availability via WhatsApp. Even a direct text message might cost a lot in a few countries. 
@@ -30,7 +34,8 @@ Look at our slides here - [Saayam For All Proposal](https://docs.google.com/pres
 
 
 ### Github
-* We need your Github id so that you will be added to our Github project - https://github.com/saayam-for-all
+* We need your Github id so that you will be added to our Github project - https://github.com/saayam-for-all. Please contact Rajeshwary Jaldu for getting access to our Github project.
+* Please make sure that your github id is intuitive, your profile details are complete with your first name, last name and also a profile picture. These are important for assigning github tasks with out any mistakes.
 * Please make sure that your github id is intuitive i.e. either it should clearly indicate your name or your github profile should have your full name. If you can upload your image, that would be great too.
 * Though all our code is open source protected under general license, you need to be our Github member to contribute to our code.
 * Our code has to be secure and meet standard guidelines - 90% code coverage coming from both unit test cases and automated test cases.
