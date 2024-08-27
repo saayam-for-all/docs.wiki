@@ -88,6 +88,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Identitypool Vs Userpool  - https://www.youtube.com/watch?v=EAWWTjjQWz8
 * Fine grained role based access control using Cognito - https://www.youtube.com/watch?v=x4ziuGJIXzw
 * Using Cognito Identity Pool to build a Serverless app - https://www.youtube.com/watch?v=VEE19ER5QxE
+* API Gateway Security Mechanisms | AWS_IAM Vs Cognito User Pool Vs Identity Pool Vs Lambda Authorizer - https://www.youtube.com/watch?v=0dVL70Ayq5I&t=87s
 
 
 ### Java Code Coverage
