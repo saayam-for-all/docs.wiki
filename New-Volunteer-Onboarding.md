@@ -6,6 +6,8 @@ Please watch this YouTube video about our organization - [Saayam For All ](https
 
 Look at our slides here - [Saayam For All Proposal](https://docs.google.com/presentation/d/19Uju43jUDaeaPip7yW1x3tXl_Tkw1jVFP6LL-55psZU/edit#slide=id.p1)
 
+Watch this YouTube video to understand about AWS services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
+
 **Here are a few things that you need to understand before you start contributing to our organization:**
 
 ### General
