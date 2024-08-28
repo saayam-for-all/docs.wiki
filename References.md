@@ -94,6 +94,8 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * How to Get a User's Current Location from the Browser with the Geolocation API - JavaScript - https://www.youtube.com/watch?v=OvDu9c8PYrk
 * How To Get a User's Location With JavaScript (Geolocation API Tutorial) - https://www.youtube.com/watch?v=Xd43hZKaUS0
 * JavaScript Geolocation API - https://www.youtube.com/watch?v=Xf2NZlID7_w
+* Get Current Location, Geocode and Reverse Geocode in Expo React Native Apps using expo-location - https://www.youtube.com/watch?v=d7G0E_9FwyE
+
 
 ### Java Code Coverage
 * Using JaCoCo for code coverage - https://www.youtube.com/watch?v=wL2DxBJDj_8
