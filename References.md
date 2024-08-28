@@ -90,6 +90,9 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * Using Cognito Identity Pool to build a Serverless app - https://www.youtube.com/watch?v=VEE19ER5QxE
 * API Gateway Security Mechanisms | AWS_IAM Vs Cognito User Pool Vs Identity Pool Vs Lambda Authorizer - https://www.youtube.com/watch?v=0dVL70Ayq5I&t=87s
 
+### Geo Spatiale Location
+* How to Get a User's Current Location from the Browser with the Geolocation API - JavaScript - https://www.youtube.com/watch?v=OvDu9c8PYrk
+
 
 ### Java Code Coverage
 * Using JaCoCo for code coverage - https://www.youtube.com/watch?v=wL2DxBJDj_8
