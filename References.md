@@ -154,6 +154,9 @@ Our Most preferred implementation for the backend is Go.
 
 ### Kubernetes
 * [Kubernetes Tutorial | Install & Run Minikube in mac OS | K8s Cluster | Java Techie](https://www.youtube.com/watch?v=kWMBSySuLhU)
+* Kubernetes Deployment strategies | Rolling Update Deployment | Argo rollout | ADAM - https://www.youtube.com/watch?v=cy3KXqgJOrE
+* Most Common Kubernetes Deployment Strategies (Examples & Code) - https://www.youtube.com/watch?v=lxc4EXZOOvE
+
 
 ## Useful Links:
 
