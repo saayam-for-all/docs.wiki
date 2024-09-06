@@ -14,7 +14,8 @@ AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AW
 
 
 ### New User Registration 
-Collect basic information - Email id, WhatsApp phone number, Name and Timezone to start with. Refer to Use Cases doc for the complete use case. Set up multi factor authentication for every user. Once user verifies his intent by confirming from his email or phone, then invoke a Lambda function to add this user to our DB.
+* Collect basic information - Email id, WhatsApp phone number, Name and Timezone to start with. Refer to Use Cases doc for the complete use case. Set up multi factor authentication for every user. 
+* Once user verifies his intent by confirming from his email or phone, then invoke a Lambda function to add this user to our DB.
 * Lambda function will invoke an API on the Volunteer micro service to add this user. 
 * Based on users timezone - Europe or Non-Europe, we will add this user in the appropriate DB to support GDPR. We need to honor GDPR rules for storing PII data. All European users will be in Ireland region's DB and all other users will be in N.Virginia regions DB.
 * Profile page support to collect more info from the user
