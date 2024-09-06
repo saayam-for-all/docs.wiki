@@ -39,14 +39,7 @@ Once user logs in, the basic user can make a Saayam request for himself/herself 
 * Lead volunteer can also request for more info using AI micro service.
 * Change of lead volunteer - when lead volunteer decides to drop off for any personal reason, we can promote the first helping volunteer as the lead volunteer and/or ask one of them to become the lead volunteer.
 * Support for add/delete of helping volunteers. 
-### Request Handling
-Each request goes through a workflow as mentioned in our Use Cases doc. At the high level,
-* We need to check if this is an authentic request or not
-* Try to identify the volunteers (basic users have to be promoted to volunteers) who can work on this case and identify the first few (10 or 20) and send them notifications. Wait for a reasonable time (TBD) and send notifications to the next batch. 
-* If we find a volunteer, assign this case to the volunteer and make him the case owner
-* If we CANNOT find a volunteer, try to find a volunteer org by checking with Volunteer Org micro service. Try to connect with this requestor with a volunteer org.
-* If we cannot find a volunteer org also, then try to do Google or use our AI micro service to show some generated text message (based on user's preference) and ask them to contact their local 911 type of service by providing the contact number (using our micro service).
-* Case owner will continue to work on the case until the case is closed.
+
 ### Donation Support
 Need to take donors to a page where we collect money - one time or at a regular frequency. We need to set this up with our integrators.
 ### Showing Ads
