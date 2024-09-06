@@ -11,6 +11,8 @@ AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AW
 * Non-registered users should be able to click Donate button to donate money to our Saayam.org
 * If any user is willing to login/join our Saayam.org, they need to click Login button. A popup window allows users with basic authentication supported by Cognito. If this user has already registered with us, he will enter his userid (mostly an email id or WhatsApp phone number) and password. If this user is a new user, he/she will click on Signup button from this popup window.
 * Provide Role Based Access Controlled (RBAC) UI i.e. based on user's role - basic user, volunteer, Saayam employee/admin/super admin, we need to show/hide pages and controls.
+* Profile page support to collect more info from the user
+* Volunteer promotion wizard to promote a basic user to a volunteer
 
 ### New User Registration 
 Collect basic information - Email id, WhatsApp phone number, Name and Timezone to start with. Refer to Use Cases doc for the complete use case. Set up multi factor authentication for every user. Once user verifies his intent by confirming from his email or phone, then invoke a Lambda function to add this user to our DB.
