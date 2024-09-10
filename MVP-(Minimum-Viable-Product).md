@@ -1,4 +1,4 @@
-## MVP Delivery: Wed, July 31, 2024
+## MVP Delivery: Wed, September 30, 2024
 
 ### Front End 
 Web app in React running from AWS S3
