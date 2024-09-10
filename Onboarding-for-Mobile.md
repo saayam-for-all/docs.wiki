@@ -1,1 +1,0 @@
-Onboarding page for mobile
