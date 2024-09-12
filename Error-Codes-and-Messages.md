@@ -14,6 +14,7 @@ We divide the error/message codes into following ranges:
  - Lambda function codes 1000-1199
  - Volunteer micro service codes 1200-1399
  - Request micro service codes 1400-1599
+ - ML micro service codes 1600-1799
 
 
 
