@@ -6,7 +6,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 * AI micro service - Sugandha Agarwal
 * ML micro service - Shubham Narkhede
 * Request micro service - Fan Peng
-* Volunteer micro service - Sayali Oak
+* Volunteer micro service - Sayali Oak/Vyshnavi Ryali
 * Volunteer Org micro service - Mohan Chandrashekar
 * WhatsApp micro service - Mohan Chandrashekar
 * Database - Sayali Oak
@@ -15,4 +15,4 @@ This page contains various active groups, what they do, who is the team lead, wh
 * HR - Rishitha Rapuri
 * Marketing - Swati Hegde
 * Architecture - Sriram Mahankali
-* DevSecOps - Arjun Pathy
+* DevSecOps - Arjun Pathy/Sakshi Sarma
