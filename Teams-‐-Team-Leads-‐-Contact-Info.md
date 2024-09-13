@@ -17,3 +17,5 @@ This page contains various active groups, what they do, who is the team lead, wh
 * Architecture - Sriram Mahankali
 * DevSecOps - Arjun Pathy/Sakshi Sarma
 * Github Access & Timesheets - Rajeshwary Jaldu
+* Product Management - Vikrant Indi
+* Project Management - Sohail Mohammed
