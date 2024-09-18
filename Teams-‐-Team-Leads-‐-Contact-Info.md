@@ -1,5 +1,24 @@
 This page contains various active groups, what they do, who is the team lead, who is the project manager and how to contact them.
 
+| Portfolio Name| Lead| Product Manager | Project Manager
+| ------------- | ------------- |------------- | ------------- | 
+| Web Application| Gourav Manna| ' | Salman | 
+| Mobile Application| Mobile Application| ' | Rujula |
+|APIs & Lambda Functions | APIs & Lambda Functions|' |' |
+|AI micro service | Sugandha Agarwal| ' | Salman |
+|ML micro service| Shubham Narkhede|' | Manoj Mullapudi|
+|Request micro service| Fan Peng| ' |Manoj Mullapudi |
+|Volunteer micro service|Sayali Oak / Vyshnavi Ryali| ' | Rujula |
+|Volunteer Org micro service| Mohan Chandrashekar|' |'|
+|WhatsApp micro service|Mohan Chandrashekar|' | '|
+|Database| Sayali Oak|' |Manoj Mullapudi|
+|Spatial| Aashrith Katukuri|' |Aditya|
+|UX|Ashika Kalmady|' |Aditya|
+|Marketing|Swati Hegde|'|Rujula|
+|Architecture|Sriram Mahankali|' |'|
+|DevSecOps| Arjun Pathy / Sakshi Sarma|'|Aditya|
+
+
 * Web Application - Gourav Manna
 * Mobile Application - Rashmi Bilaskar
 * APIs & Lambda Functions - Lianwei Deng (Eliza)
