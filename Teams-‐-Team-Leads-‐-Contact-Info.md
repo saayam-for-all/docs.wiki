@@ -17,6 +17,10 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Marketing|Swati Hegde|'|Rujula|
 |Architecture|Sriram Mahankali|' |'|
 |DevSecOps| Arjun Pathy / Sakshi Sarma|'|Aditya|
+|HR|Rishitha Rapuri|'|'|
+|Github Access & Timesheets|Rajeshwary Jaldu|'|'|
+|Product Management|Vikrant Indi / Antara Chansarkar|'|'|
+|Project Management|Sohail Mohammed|'|'|
 
 
 * Web Application - Gourav Manna
