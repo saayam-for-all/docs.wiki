@@ -13,7 +13,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 * Spatial - Aashrith Katukuri
 * UX - Ashika Kalmady
 * HR - Rishitha Rapuri
-* Marketing - Swati Hegde
+* Marketing - Swati Hegde/Sri Gouri Challa
 * Architecture - Sriram Mahankali
 * DevSecOps - Arjun Pathy/Sakshi Sarma
 * Github Access & Timesheets - Rajeshwary Jaldu
