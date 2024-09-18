@@ -3,8 +3,8 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Portfolio Name| Lead| Product Manager | Project Manager
 | ------------- | ------------- |------------- | ------------- | 
 | Web Application| Gourav Manna| ' | Salman | 
-| Mobile Application| Mobile Application| ' | Rujula |
-|APIs & Lambda Functions | APIs & Lambda Functions|' |' |
+| Mobile Application| Rashmi Bilaskar | ' | Rujula |
+|APIs & Lambda Functions | Lianwei Deng (Eliza)|' |' |
 |AI micro service | Sugandha Agarwal| ' | Salman |
 |ML micro service| Shubham Narkhede|' | Manoj Mullapudi|
 |Request micro service| Fan Peng| ' |Manoj Mullapudi |
