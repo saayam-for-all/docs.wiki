@@ -3,9 +3,9 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Portfolio Name| Lead| Product Manager | Project Manager
 | ------------- | ------------- |------------- | ------------- | 
 | Web Application| Gourav Manna| Vikrant Indi | Salman | 
-| Mobile Application| Rashmi Bilaskar | ' | Rujula |
+| Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula |
 |APIs & Lambda Functions | Lianwei Deng (Eliza)|' |' |
-|AI micro service | Sugandha Agarwal| ' | Salman |
+|AI micro service | Sugandha Agarwal| Antara chansarkar | Salman |
 |ML micro service| Shubham Narkhede|' | Manoj Mullapudi|
 |Request micro service| Fan Peng| ' |Manoj Mullapudi |
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula |
