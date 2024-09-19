@@ -2,19 +2,19 @@ This page contains various active groups, what they do, who is the team lead, wh
 
 | Portfolio Name| Lead| Product Manager | Project Manager
 | ------------- | ------------- |------------- | ------------- | 
-| Web Application| Gourav Manna| ' | Salman | 
+| Web Application| Gourav Manna| Vikrant Indi | Salman | 
 | Mobile Application| Rashmi Bilaskar | ' | Rujula |
 |APIs & Lambda Functions | Lianwei Deng (Eliza)|' |' |
 |AI micro service | Sugandha Agarwal| ' | Salman |
 |ML micro service| Shubham Narkhede|' | Manoj Mullapudi|
 |Request micro service| Fan Peng| ' |Manoj Mullapudi |
-|Volunteer micro service|Sayali Oak / Vyshnavi Ryali| ' | Rujula |
+|Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula |
 |Volunteer Org micro service| Mohan Chandrashekar|' |'|
 |WhatsApp micro service|Mohan Chandrashekar|' | '|
-|Database| Sayali Oak|' |Manoj Mullapudi|
+|Database| Sayali Oak| Vikrant Indi |Manoj Mullapudi|
 |Spatial| Aashrith Katukuri|' |Aditya|
-|UX|Ashika Kalmady|' |Aditya|
-|Marketing|Swati Hegde|'|Rujula|
+|UX|Ashika Kalmady| Vikrant Indi |Aditya|
+|Marketing|Swati Hegde| Vikrant Indi |Rujula|
 |Architecture|Sriram Mahankali|' |'|
 |DevSecOps| Arjun Pathy / Sakshi Sarma|'|Aditya|
 |HR|Rishitha Rapuri|'|'|
