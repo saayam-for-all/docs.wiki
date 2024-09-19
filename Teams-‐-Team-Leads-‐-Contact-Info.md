@@ -6,11 +6,11 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula |
 |APIs & Lambda Functions | Lianwei Deng (Eliza)|' |' |
 |AI micro service | Sugandha Agarwal| Antara chansarkar | Salman |
-|ML micro service| Shubham Narkhede|' | Manoj Mullapudi|
+|ML micro service| Shubham Narkhede| Antara Chansarkar | Manoj Mullapudi|
 |Request micro service| Fan Peng| ' |Manoj Mullapudi |
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula |
 |Volunteer Org micro service| Mohan Chandrashekar|' |'|
-|WhatsApp micro service|Mohan Chandrashekar|' | '|
+|WhatsApp micro service|Mohan Chandrashekar| Antara Chansarkar | '|
 |Database| Sayali Oak| Vikrant Indi |Manoj Mullapudi|
 |Spatial| Aashrith Katukuri|' |Aditya|
 |UX|Ashika Kalmady| Vikrant Indi |Aditya|
