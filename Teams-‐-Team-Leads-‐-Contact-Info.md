@@ -21,3 +21,4 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|
 |Product Management|Vikrant Indi / Antara Chansarkar|'|'|
 |Project Management|Sohail Mohammed|'|'|
+|QA|Pan Lydia Lu|Antara Chansarkar|Rujula LNU|Saayam-QA|
