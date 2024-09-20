@@ -1,6 +1,6 @@
 This page contains various active groups, what they do, who is the team lead, who is the project manager and how to contact them.
 
-| Portfolio Name| Lead| Product Manager | Project Manager
+| Portfolio Name| Lead| Product Manager | Project Manager|WhatsApp Group|
 | ------------- | ------------- |------------- | ------------- | 
 | Web Application| Gourav Manna| Vikrant Indi | Salman | 
 | Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula |
