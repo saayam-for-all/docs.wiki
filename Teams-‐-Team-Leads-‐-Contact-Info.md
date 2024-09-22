@@ -12,7 +12,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Volunteer Org micro service| Mohan Chandrashekar|' |Mohammed Sohail Shaik|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-WhatsApp|
 |Database| Sayali Oak| Vikrant Indi |Manoj Mullapudi| Saayam-DB|
-|Spatial| Aashrith Katukuri|' |Aditya Bhinge |'|
+|Spatial| Aashrith Katukuri|' |Aditya Bhinge |Saayam-Geospatial|
 |UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge |Saayam-UX|
 |Marketing|Swati Hegde| Vikrant Indi |Rujula Lnu| Saayam-Marketing |
 |Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
