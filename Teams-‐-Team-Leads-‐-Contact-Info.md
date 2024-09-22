@@ -17,8 +17,8 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Marketing|Swati Hegde| Vikrant Indi |Rujula Lnu| Saayam-Marketing |
 |Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
 |DevSecOps| Arjun Pathy / Sakshi Sarma|'|Aditya Bhinge |Saayam-DevSecOps|
+|QA|Pan Lydia Lu|Antara Chansarkar|Rujula LNU|Saayam-QA|
 |HR|Rishitha Rapuri|'|'|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
 |Product Management|Vikrant Indi / Antara Chansarkar|'|'|Saayam-Prod-Mgmt|
 |Project Management|Sohail Mohammed|'|'|Saayam-Prog/Proj-Mgm|
-|QA|Pan Lydia Lu|Antara Chansarkar|Rujula LNU|Saayam-QA|
