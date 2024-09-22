@@ -6,7 +6,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula |'|
 |APIs & Lambda Functions | Lianwei Deng (Eliza)|' |' |'|
 |AI micro service | Sugandha Agarwal| Antara chansarkar | Salman |'|
-|ML micro service| Shubham Narkhede| Antara Chansarkar | Manoj Mullapudi|'|
+|ML micro service| Shubham Narkhede| Antara Chansarkar | Manoj Mullapudi|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng| ' |Manoj Mullapudi |'|
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula |'|
 |Volunteer Org micro service| Mohan Chandrashekar|' |'|'|
@@ -17,8 +17,8 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Marketing|Swati Hegde| Vikrant Indi |Rujula|'|
 |Architecture|Sriram Mahankali|' |'|'|
 |DevSecOps| Arjun Pathy / Sakshi Sarma|'|Aditya|'|
-|HR|Rishitha Rapuri|'|'|'|
+|HR|Rishitha Rapuri|'|'|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
-|Product Management|Vikrant Indi / Antara Chansarkar|'|'|'|
-|Project Management|Sohail Mohammed|'|'|'|
+|Product Management|Vikrant Indi / Antara Chansarkar|'|'|Saayam-Prod-Mgmt|
+|Project Management|Sohail Mohammed|'|'|Saayam-Prog/Proj-Mgm|
 |QA|Pan Lydia Lu|Antara Chansarkar|Rujula LNU|Saayam-QA|
