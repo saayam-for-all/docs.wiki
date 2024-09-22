@@ -2,21 +2,21 @@ This page contains various active groups, what they do, who is the team lead, wh
 
 | Portfolio Name| Lead| Product Manager | Project Manager|WhatsApp Group|
 | ------------- | ------------- |------------- | ------------- | -----------|
-| Web Application| Gourav Manna| Vikrant Indi | Salman Shaik | '|
-| Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula Lnu |'|
-|APIs & Lambda Functions | Lianwei Deng (Eliza)|' |Mohammed Sohail Shaik |'|
-|AI micro service | Sugandha Agarwal| Antara chansarkar | Salman Shaik |'|
+| Web Application| Gourav Manna| Vikrant Indi | Salman Shaik |Saayam Web App|
+| Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula Lnu |Saayam Mobile App|
+|APIs & Lambda Functions | Lianwei Deng (Eliza)|' |Mohammed Sohail Shaik |Saayam-Bkend-API|
+|AI micro service | Sugandha Agarwal| Antara chansarkar | Salman Shaik |Saayam-AI|
 |ML micro service| Shubham Narkhede| Antara Chansarkar | Manoj Mullapudi|Saayam-ML(Data Analytics)|
-|Request micro service| Fan Peng| ' |Manoj Mullapudi |'|
-|Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula Lnu |'|
-|Volunteer Org micro service| Mohan Chandrashekar|' |Mohammed Sohail Shaik|'|
+|Request micro service| Fan Peng| ' |Manoj Mullapudi |Saayam-Bkend-Request|
+|Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula Lnu |Saayam-Bkend-Volunteer|
+|Volunteer Org micro service| Mohan Chandrashekar|' |Mohammed Sohail Shaik|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar| Antara Chansarkar | Mohammed Sohail Shaik|'|
-|Database| Sayali Oak| Vikrant Indi |Manoj Mullapudi|'|
+|Database| Sayali Oak| Vikrant Indi |Manoj Mullapudi| Saayam-DB|
 |Spatial| Aashrith Katukuri|' |Aditya Bhinge |'|
-|UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge |'|
-|Marketing|Swati Hegde| Vikrant Indi |Rujula Lnu|'|
-|Architecture|Sriram Mahankali|' |Salman Shaik|'|
-|DevSecOps| Arjun Pathy / Sakshi Sarma|'|Aditya Bhinge |'|
+|UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge |Saayam-UX|
+|Marketing|Swati Hegde| Vikrant Indi |Rujula Lnu| Saayam-Marketing |
+|Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
+|DevSecOps| Arjun Pathy / Sakshi Sarma|'|Aditya Bhinge |Saayam-DevSecOps|
 |HR|Rishitha Rapuri|'|'|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
 |Product Management|Vikrant Indi / Antara Chansarkar|'|'|Saayam-Prod-Mgmt|
