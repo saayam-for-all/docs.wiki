@@ -31,10 +31,10 @@ Once user logs in, the basic user can make a Saayam request for himself/herself 
 * Request micro service asks Volunteer micro service for the matched volunteers. 
 * Volunteer micro service sends a list of 0..N matched volunteers to the Request micro service.
 * Request micro service sends to notifications to all the matched volunteers and schedules a N hour reminder. Within this time, if there is NO acceptance from any one volunteer, Request micro service makes a call on AI micro service to generate a text response.
+* If we can't find a volunteer, we need to fallback on Generative AI to generate an automated response and show it to the requestor along with emergency contact info.
 * AI micro service generates a response and returns to the Request micro service. Request micro service returns this response to the requestor.
 * Based on the notifications, volunteers need to login and click on Accpet/Deny button to convey their willingness to lead a request.
 * When a volunteer accepts to become a lead volunteer, Request micro service sets this user as the lead volunteer for this request.
-* If we can't find a volunteer, we need to fallback on Generative AI to generate an automated response and show it to the requestor along with emergency contact info.
 * Request micro service sends OTP to both the requestor and the lead volunteer. They need to exchange the OTPs during their first handshake.
 * Requestor has the option to reject the lead volunteer if he/she is NOT satisfied. Requestor requests for another lead volunteer. Request micro service repeats the above process.
 * Lead volunteer tries to get more info from the requestor.
