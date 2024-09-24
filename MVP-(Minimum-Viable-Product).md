@@ -34,9 +34,11 @@ Once user logs in, the basic user can make a Saayam request for himself/herself 
 * AI micro service generates a response and returns to the Request micro service. Request micro service returns this response to the requestor.
 * Based on the notifications, volunteers need to login and click on Accpet/Deny button to convey their willingness to lead a request.
 * When a volunteer accepts to become a lead volunteer, Request micro service sets this user as the lead volunteer for this request.
+* If we can't find a volunteer, we need to fallback on Generative AI to generate an automated response and show it to the requestor along with emergency contact info.
 * Request micro service sends OTP to both the requestor and the lead volunteer. They need to exchange the OTPs during their first handshake.
 * Requestor has the option to reject the lead volunteer if he/she is NOT satisfied. Requestor requests for another lead volunteer. Request micro service repeats the above process.
 * Lead volunteer tries to get more info from the requestor.
+* Lead volunteer requests for more ideas to solve the problem by making a request to Generative AI micro service.
 * If needed, lead volunteer requests for N helping volunteers. Helping volunteer selection process is similar to above volunteer matching process.
 * If lead volunteer decides to go with voluntary organizations, lead volunteer requests for top N voluntary organizations.
 * Voluntary Org micro service sends 0..N voluntary org info to the lead volunteer.
@@ -45,6 +47,7 @@ Once user logs in, the basic user can make a Saayam request for himself/herself 
 * Lead volunteer can also request for more info using AI micro service.
 * Change of lead volunteer - when lead volunteer decides to drop off for any personal reason, we can promote the first helping volunteer as the lead volunteer and/or ask one of them to become the lead volunteer.
 * Support for add/delete of helping volunteers. 
+* Lead volunteer, helping volunteers and requestor should be able to find the emergency contact info. This button should be available to all personas.
 
 ### Donation Support
 Need to take donors to a page where we collect money - one time or at a regular frequency. We need to set this up with our integrators.
