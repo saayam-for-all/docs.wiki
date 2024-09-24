@@ -10,7 +10,7 @@ AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AW
 * When a non-registered user comes to our site, SaayamForAll.org, show our main landing page explaining what we are and what we do.
 * Non-registered users should be able to click Donate button to donate money to our Saayam.org
 * If any user is willing to login/join our Saayam.org, they need to click Login button. A popup window allows users with basic authentication supported by Cognito. If this user has already registered with us, he will enter his userid (mostly an email id or WhatsApp phone number) and password. If this user is a new user, he/she will click on Signup button from this popup window. - Need to do custom UI (Need to find UI folks to assign this one)
-* Provide Role Based Access Controlled (RBAC) UI i.e. based on user's role - basic user, volunteer, Saayam employee/admin/super admin, we need to show/hide pages and controls. - Once user signs in, we need to show a "complete your user info" warning sign on user profile (Deepika and Jason), API - Vighnesh 
+* Provide Role Based Access Controlled (RBAC) UI i.e. based on user's role - basic user, volunteer, Saayam employee/admin/super admin, we need to show/hide pages and controls. - Once user signs in, we need to show a "complete your user info" warning sign on user profile (Deepika Venkatesan, Rashmi Bilaskar, Vignesh Sridhar, Jason Felix, Sayali Oka)
 
 
 ### New User Registration 
@@ -19,6 +19,8 @@ AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AW
 * Lambda function will invoke an API on the Volunteer micro service to add this user. (Sayali Oak, Lianwei Deng(Eliza)) ETA -  
 * After successful addition of a new user to our DB, we should show a message on the user's dashboard page asking them to complete their profile before filing a new help request. It is better if we have all their preferences for finding volunteers. (TBD - Sayali Oak)
 * Based on users timezone - Europe or Non-Europe, we will add this user in the appropriate DB to support GDPR. We need to honor GDPR rules for storing PII data. All European users will be in Ireland region's DB and all other users will be in N.Virginia regions DB. (Sayali Oak)
+* Getting basic info immediately after login - Using the logged in email id, we need to get the user info (Deepika Venkatesan, Vignesh Sridhar, Sayali Oak, Sayali Oak)
+* Populate the user's dashboard - Populate the data for My Requests tab - (Rajesh Mahendran/Deepika Venkatesan, Rashmi Bilaskar, Ethan Han, Sayali Oak, Sayali Oak)
 * Profile page support to collect more info from the user (Deepika Venkatesan, Ashan Deen, Vignesh Sridhar, Meenakshi Vadivelu, Sayali Oak)
 * Volunteer promotion wizard to promote a basic user to a volunteer (API & DB - Rajesh Mahendran, Vamsi Bulusu, Revanth Tummala, Prakhar Seth, Parth Barot, Meenakshi Vadivelu, Meena Vadivelu)
 
