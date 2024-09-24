@@ -18,9 +18,9 @@ AWS API Gateway, Cognito, a few Lambda functions that support MVP operations, AW
 * Once user verifies his intent by confirming from his email or phone, then invoke a Lambda function to add this user to our DB.
 * Lambda function will invoke an API on the Volunteer micro service to add this user. 
 * After successful addition of a new user to our DB, we should show a message on the user's dashboard page asking them to complete their profile before filing a new help request. It is better if we have all their preferences for finding volunteers.
-* Based on users timezone - Europe or Non-Europe, we will add this user in the appropriate DB to support GDPR. We need to honor GDPR rules for storing PII data. All European users will be in Ireland region's DB and all other users will be in N.Virginia regions DB.
-* Profile page support to collect more info from the user
-* Volunteer promotion wizard to promote a basic user to a volunteer
+* Based on users timezone - Europe or Non-Europe, we will add this user in the appropriate DB to support GDPR. We need to honor GDPR rules for storing PII data. All European users will be in Ireland region's DB and all other users will be in N.Virginia regions DB. (API & DB - Meenakshi Vadivelu)
+* Profile page support to collect more info from the user (API & DB - Meenakshi Vadivelu)
+* Volunteer promotion wizard to promote a basic user to a volunteer (API & DB - Meenakshi Vadivelu)
 
 ### Saayam Request
 Once user logs in, the basic user can make a Saayam request for himself/herself or on behalf of another person. 
