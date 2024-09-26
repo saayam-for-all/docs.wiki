@@ -15,9 +15,10 @@ This document provides links to various YouTube videos and sites for technology 
 ### SAML/OAUTH/OIDC
 * https://www.youtube.com/watch?v=sQ5tQB996qQ
 * https://www.youtube.com/watch?v=Vt3rJzITRw4
+
 ### Database
 Database Design Tips | Choosing the Best Database - https://www.youtube.com/watch?v=cODCpXtPHbQ
-
+Introduction to NoSQL databases - https://www.youtube.com/watch?v=xQnIN9bW0og&t=627s
 
 ### Agile methodology
 * Difference between Kanban and Scrum - https://www.youtube.com/watch?v=19dMPv0pOGE
