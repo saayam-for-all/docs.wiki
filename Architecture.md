@@ -1,6 +1,7 @@
 Following is the proposed architecture. 
 
-![Saayam-flow](https://github.com/user-attachments/assets/c7081e65-caed-4914-b85a-fb362a07bda3)
+![Saayam-flow](https://github.com/user-attachments/assets/2abf8ee9-436d-4460-967d-c31392160173)
+
 
 We need to support 4 different clients: 
 * Web application running from AWS S3 and CloudFront - Available in phase1
