@@ -21,4 +21,4 @@ This page contains various active groups, what they do, who is the team lead, wh
 |HR|Rishitha Rapuri|'|'|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
 |Product Management|Vikrant Indi / Antara Chansarkar|'|'|Saayam-Prod-Mgmt|
-|Project Management|Sohail Mohammed|'|'|Saayam-Prog/Proj-Mgm|
+|Project Management|Rao Panuganti/Sohail Mohammed|'|'|Saayam-Prog/Proj-Mgm|
