@@ -5,7 +5,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Web Application| Gourav Manna / Mounika Preethi Kandru / Dikshita Kejriwal | Vikrant Indi | Salman Shaik |Saayam Web App|
 | Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula Lnu |Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza)/Revanth Tummala|' |Mohammed Sohail Shaik |Saayam-Bkend-API|
-|AI micro service | Sugandha Agarwal| Antara chansarkar | Rao Panuganti/Salman Shaik |Saayam-AI|
+|AI micro service | Sugandha Agarwal/Aatish Kayyath| Antara chansarkar | Rao Panuganti/Salman Shaik |Saayam-AI|
 |ML micro service| Shubham Narkhede| Antara Chansarkar | Manoj Mullapudi|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng| ' |Manoj Mullapudi |Saayam-Bkend-Request|
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula Lnu |Saayam-Bkend-Volunteer|
