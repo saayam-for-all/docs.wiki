@@ -14,6 +14,10 @@ This document provides links to various YouTube videos and sites for technology 
 ### Search Engine
 * Design a Basic Search Engine (Google or Bing) | System Design - https://www.youtube.com/watch?v=0LTXCcVRQi0
 
+### Graph Database
+* Introduction to Amazon Neptune–Graph Database - https://www.youtube.com/watch?v=YmR2_zlQO5w
+
+
 ### Docker
 * Docker in 5 Minutes | System Design - https://www.youtube.com/watch?v=NPguawVjbN0
 
