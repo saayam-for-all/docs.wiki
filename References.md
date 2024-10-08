@@ -16,6 +16,7 @@ This document provides links to various YouTube videos and sites for technology 
 
 ### Graph Database
 * Introduction to Amazon Neptune–Graph Database - https://www.youtube.com/watch?v=YmR2_zlQO5w
+* Amazon Neptune Database | AWS Graph Database | Visual Explanation - https://www.youtube.com/watch?v=yVdYrexeBpY
 
 
 ### Docker
