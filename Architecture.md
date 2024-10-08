@@ -1,6 +1,7 @@
 Following is the proposed architecture. 
 
-![Saayam-flow](https://github.com/user-attachments/assets/97e3ba15-6725-45a4-b8da-6f7f82470ced)
+![Saayam-flow](https://github.com/user-attachments/assets/33b25e72-390a-4e76-ade2-3fad8031142f)
+
 
 
 
