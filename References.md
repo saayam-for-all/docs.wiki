@@ -18,6 +18,9 @@ This document provides links to various YouTube videos and sites for technology 
 * Introduction to Amazon Neptune–Graph Database - https://www.youtube.com/watch?v=YmR2_zlQO5w
 * Amazon Neptune Database | AWS Graph Database | Visual Explanation - https://www.youtube.com/watch?v=yVdYrexeBpY
 
+### RDBMS Database
+* Aurora Serverless V2 Setup Tutorial with Postgres - https://www.youtube.com/watch?v=0R4s1Al0F1c
+
 
 ### Docker
 * Docker in 5 Minutes | System Design - https://www.youtube.com/watch?v=NPguawVjbN0
