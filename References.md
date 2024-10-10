@@ -6,6 +6,8 @@ This document provides links to various YouTube videos and sites for technology 
 * Most spoken languages in the world - https://www.berlitz.com/blog/most-spoken-languages-world
 * 6 9s - Understanding 6 9s: The gold standard of system availability - https://blog.logrocket.com/product-management/6-9s-overview/
 
+### AWS Security Group
+* What is an AWS Security Group? | VPC Essentials - https://www.youtube.com/watch?v=Pa-YrTEzxZA
 
 ## Pricing
 * AWS managed DB pricing - https://aws.amazon.com/rds/aurora/pricing/
