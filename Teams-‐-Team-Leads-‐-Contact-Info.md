@@ -9,7 +9,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 |ML micro service| Shubham Narkhede| Antara Chansarkar | Manoj Mullapudi|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng| Diksha Kataria |Manoj Mullapudi |Saayam-Bkend-Request|
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula Lnu |Saayam-Bkend-Volunteer|
-|Volunteer Org micro service| Mohan Chandrashekar|' |Mohammed Sohail Shaik|Saayam-Bkend-Vlunteer-Org|
+|Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria |Mohammed Sohail Shaik|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-WhatsApp|
 |Database| Sayali Oak| Vikrant Indi |Manoj Mullapudi| Saayam-DB|
 |Spatial| Aashrith Katukuri|' |Aditya Bhinge |Saayam-Geospatial|
