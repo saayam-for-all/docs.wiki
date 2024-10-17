@@ -105,6 +105,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 * with automatic code generation for virtual assistance in Python - https://www.youtube.com/watch?v=zzW5z2r9Fh0
 
 ### AWS IdentityPool
+* Using Cognito (Cognito User Pools, Cognito Identity Pools and Cognito Sync) - https://www.youtube.com/watch?v=rgU1scK0d2Y
 * How to use IdentityPool - https://www.youtube.com/watch?v=tAUmz94O2Qo
 * Identitypool Vs Userpool  - https://www.youtube.com/watch?v=EAWWTjjQWz8
 * Fine grained role based access control using Cognito - https://www.youtube.com/watch?v=x4ziuGJIXzw
