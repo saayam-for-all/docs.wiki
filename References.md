@@ -176,6 +176,8 @@ Our Most preferred implementation for the backend is Go.
 * [Kubernetes Tutorial | Install & Run Minikube in mac OS | K8s Cluster | Java Techie](https://www.youtube.com/watch?v=kWMBSySuLhU)
 * Kubernetes Deployment strategies | Rolling Update Deployment | Argo rollout | ADAM - https://www.youtube.com/watch?v=cy3KXqgJOrE
 * Most Common Kubernetes Deployment Strategies (Examples & Code) - https://www.youtube.com/watch?v=lxc4EXZOOvE
+* How can I configure Amazon ECS Service Auto Scaling on Fargate?  - https://www.youtube.com/watch?v=x_HIHycU08Q
+
 
 
 ## Useful Links:
