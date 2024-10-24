@@ -11,12 +11,12 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula Lnu |Saayam-Bkend-Volunteer|
 |Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria |Mohammed Sohail Shaik|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-WhatsApp|
-|Database| Sayali Oak| Vikrant Indi |Mohammed Sohail Shaik| Saayam-DB|
+|Database| Sayali Oak| Vikrant Indi |Kaaviya Modi| Saayam-DB|
 |Spatial| Aashrith Katukuri|' |Aditya Bhinge |Saayam-Geospatial|
 |UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge |Saayam-UX|
 |Marketing|Swati Hegde| Vikrant Indi |Rujula Lnu| Saayam-Marketing |
 |Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
-|DevSecOps| Arjun Pathy / Sakshi Sarma/Divya Tanwar|'|Aditya Bhinge |Saayam-DevSecOps|
+|DevSecOps| Arjun Pathy / Sakshi Sarma/Divya Tanwar|'|Aditya Bhinge/Mohammed Sohail Shaik |Saayam-DevSecOps|
 |QA|Pan Lydia Lu|Antara Chansarkar|Rujula LNU|Saayam-QA|
 |HR|Rajeshwary Jaldu/Rishitha Rapuri|'|'|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
