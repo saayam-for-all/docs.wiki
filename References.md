@@ -183,6 +183,8 @@ Our Most preferred implementation for the backend is Go.
 * How can I configure Amazon ECS Service Auto Scaling on Fargate?  - https://www.youtube.com/watch?v=x_HIHycU08Q
 * AWS re:Invent 2020: Amazon EKS on AWS Fargate deep dive - https://www.youtube.com/watch?v=9tQFXEhHdn0&t=157s
 
+### Microservices
+* Microservices vs Monolithic Architecture - https://www.youtube.com/watch?v=6-Wu178sOEE
 
 
 ## Useful Links:
