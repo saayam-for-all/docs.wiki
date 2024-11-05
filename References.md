@@ -16,6 +16,10 @@ This document provides links to various YouTube videos and sites for technology 
 ## Pricing
 * AWS managed DB pricing - https://aws.amazon.com/rds/aurora/pricing/
 
+### Lambda functions
+* Invoke AWS Lambda Function From Another Lambda - https://www.youtube.com/watch?v=Lf98s3NczBE&list=PL9nWRykSBSFjodfc8l8M8yN0ieP94QeEL
+
+
 ## YouTube Videos:
 ### Search Engine
 * Design a Basic Search Engine (Google or Bing) | System Design - https://www.youtube.com/watch?v=0LTXCcVRQi0
