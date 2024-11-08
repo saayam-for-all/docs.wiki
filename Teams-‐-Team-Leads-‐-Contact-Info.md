@@ -22,3 +22,4 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
 |Product Management|Vikrant Indi / Antara Chansarkar|'|'|Saayam-Prod-Mgmt|
 |Project Management|Rao Panuganti/Sohail Mohammed|'|'|Saayam-Prog/Proj-Mgm|
+|Finance|Rajeshwary Jaldu/Aryanta Sarvankar|'|'|Saayam Finance|
