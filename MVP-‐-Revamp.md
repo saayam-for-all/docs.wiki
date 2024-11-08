@@ -1,4 +1,4 @@
-Saayam For All: MVP Documentation
+# Saayam For All: MVP Documentation
 1. Objective
 The objective of the Saayam For All MVP is to establish a globally accessible platform where users can submit help requests matched with local or remote volunteers and organizations, with a focus on Remote Support categories such as Education, Shopping, and Consultation. Key functionalities include user registration, help request submission, volunteer matching, role-based access control (RBAC), and a donation page.
 This MVP prioritizes usability, adhering to accessibility standards to ensure inclusivity for users with disabilities and maintaining rigorous data privacy practices.
