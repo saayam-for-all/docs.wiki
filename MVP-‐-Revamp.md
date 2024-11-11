@@ -40,7 +40,7 @@ This MVP prioritizes usability, adhering to accessibility standards to ensure in
 
 ### 3. User Roles:
 
-* Define user types: Basic User, Volunteer, Admin, Steward (matching facilitator), and Charity Organization (represented by an official).
+* Define user types: Basic User, Volunteer, Employee, Admin, Super Admin Steward (matching facilitator), and Charity Organization (represented by an official).
 * Role-Based Access Control (RBAC): Pages and features are dynamically shown/hidden based on user roles.
 * Profile Completion Prompt: Users are prompted to complete profiles upon their first login, with an alert on the dashboard for incomplete profiles.
 * Admin Controls: Admins can manage user roles, add, delete, or disable accounts for secure access.
