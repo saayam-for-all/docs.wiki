@@ -20,6 +20,7 @@ This document provides links to various YouTube videos and sites for technology 
 ### Lambda functions
 * Invoke AWS Lambda Function From Another Lambda - https://www.youtube.com/watch?v=Lf98s3NczBE&list=PL9nWRykSBSFjodfc8l8M8yN0ieP94QeEL
 * How To Give Internet Access To Lambda In VPC - https://www.youtube.com/watch?v=Z3dMhPxbuG0
+* How to Query RDS PostgreSQL from AWS Lambda in Java - https://www.youtube.com/watch?v=K1OI-S0ET70
 
 
 ## YouTube Videos:
