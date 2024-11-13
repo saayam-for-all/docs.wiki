@@ -3,7 +3,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Portfolio Name| Lead| Product Manager | Project Manager|WhatsApp Group|
 | ------------- | ------------- |------------- | ------------- | -----------|
 | Web Application| Gourav Manna / Mounika Preethi Kandru / Dikshita Kejriwal/Deepika Venkatesan | Vikrant Indi | Salman Shaik |Saayam Web App|
-| Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula Lnu |Saayam Mobile App|
+| Mobile Application| Rashmi Bilaskar / Prakhar Seth / Parth Barot | Antara Chansarkar | Rujula Lnu |Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza)/Revanth Tummala|Diksha Kataria| Mohammed Sohail Shaik |Saayam-Bkend-API|
 |AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik |Saayam-AI|
 |ML micro service| Shubham Narkhede/Sakshi Sharma| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
