@@ -6,8 +6,8 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Mobile Application| Rashmi Bilaskar | Antara Chansarkar | Rujula Lnu |Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza)/Revanth Tummala|Diksha Kataria| Mohammed Sohail Shaik |Saayam-Bkend-API|
 |AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik |Saayam-AI|
-|ML micro service| Shubham Narkhede| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
-|Request micro service| Fan Peng| Diksha Kataria |Manoj Mullapudi |Saayam-Bkend-Request|
+|ML micro service| Shubham Narkhede/Sakshi Sharma| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
+|Request micro service| Fan Peng/Shrithika Lakkaraju| Diksha Kataria |Manoj Mullapudi |Saayam-Bkend-Request|
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali| Vikrant Indi | Rujula Lnu |Saayam-Bkend-Volunteer|
 |Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria |'|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar| Antara Chansarkar | '|Saayam-WhatsApp|
