@@ -6,7 +6,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Mobile Application| Rashmi Bilaskar / Prakhar Seth / Parth Barot | Antara Chansarkar | Rujula Lnu |Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza) / Sai Revanth Tummala / Mounika Preethi Kandru|Diksha Kataria| Mohammed Sohail Shaik |Saayam-Bkend-API|
 |AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik |Saayam-AI|
-|ML micro service| Shubham Narkhede/Sakshi Sharma| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
+|ML micro service| Shubham Narkhede/Sakshi Sharma/ Samir Talkal| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng/Shrithika Lakkaraju| Diksha Kataria |Manoj Mullapudi |Saayam-Bkend-Request|
 |Volunteer micro service|Sayali Oak / Vyshnavi Ryali/Meenakshi Vadivelu| Vikrant Indi | Rujula Lnu |Saayam-Bkend-Volunteer|
 |Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria/Shashwenth Muralidharan |'|Saayam-Bkend-Vlunteer-Org|
@@ -20,6 +20,6 @@ This page contains various active groups, what they do, who is the team lead, wh
 |QA|Pan Lydia Lu / Oscar|Antara Chansarkar|Rujula LNU|Saayam-QA|
 |HR|Rajeshwary Jaldu/Rishitha Rapuri|'|'|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
-|Product Management|Vikrant Indi / Antara Chansarkar|'|'|Saayam-Prod-Mgmt|
+|Product Management|Vikrant Indi / Purva Patil |'|'|Saayam-Prod-Mgmt|
 |Project Management|Rao Panuganti/Sohail Mohammed|'|'|Saayam-Prog/Proj-Mgm|
 |Finance|Rajeshwary Jaldu/Aryanta Sarvankar|'|'|Saayam Finance|
