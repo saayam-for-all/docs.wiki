@@ -3,21 +3,21 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Portfolio Name| Lead| Product Manager | Project Manager|WhatsApp Group|
 | ------------- | ------------- |------------- | ------------- | -----------|
 | Web Application| Gourav Manna / Mounika Preethi Kandru / Dikshita Kejriwal/Deepika Venkatesan | Vikrant Indi | Salman Shaik |Saayam Web App|
-| Mobile Application| Rashmi Bilaskar / Prakhar Seth / Parth Barot | Antara Chansarkar | Rujula Lnu |Saayam Mobile App|
+| Mobile Application| Rashmi Bilaskar / Prakhar Seth / Parth Barot | Antara Chansarkar |  |Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza) / Sai Revanth Tummala / Mounika Preethi Kandru|Diksha Kataria| Mohammed Sohail Shaik |Saayam-Bkend-API|
 |AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik |Saayam-AI|
 |ML micro service| Shubham Narkhede/Sakshi Sharma/ Samir Talkal| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng/Shrithika Lakkaraju| Diksha Kataria |Manoj Mullapudi |Saayam-Bkend-Request|
-|Volunteer micro service|Sayali Oak /Meenakshi Vadivelu| Vikrant Indi | Rujula Lnu |Saayam-Bkend-Volunteer|
+|Volunteer micro service|Sayali Oak /Meenakshi Vadivelu| Vikrant Indi |  |Saayam-Bkend-Volunteer|
 |Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria/Shashwenth Muralidharan |'|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar/Shashwenth Muralidharan| Antara Chansarkar | '|Saayam-WhatsApp|
 |Database| Sayali Oak/Meenakshi Vadivelu| Vikrant Indi |Kaaviya Modi| Saayam-DB|
 |Spatial| Aashrith Katukuri/Rishabh Ghosh|Purva Patil |Aditya Bhinge |Saayam-Geospatial|
-|UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge |Saayam-UX|
-|Marketing|Swati Hegde/Sree Gouri Challa| Vikrant Indi |Rujula Lnu| Saayam-Marketing |
+|UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge/Riya Gupta |Saayam-UX|
+|Marketing|Swati Hegde/Sree Gouri Challa| Vikrant Indi || Saayam-Marketing |
 |Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
 |DevSecOps| Arjun Pathy/Divya Tanwar|'|Aditya Bhinge/Mohammed Sohail Shaik |Saayam-DevSecOps|
-|QA|Pan Lydia Lu / Oscar|Antara Chansarkar|Rujula LNU|Saayam-QA|
+|QA|Pan Lydia Lu / Oscar|Antara Chansarkar||Saayam-QA|
 |HR|Rajeshwary Jaldu/Rishitha Rapuri|'|'|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
 |Product Management|Vikrant Indi / Purva Patil |'|'|Saayam-Prod-Mgmt|
