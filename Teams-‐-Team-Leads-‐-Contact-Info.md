@@ -14,7 +14,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Database| Sayali Oak/Meenakshi Vadivelu| Vikrant Indi |Kaaviya Modi| Saayam-DB|
 |Spatial| Aashrith Katukuri/Rishabh Ghosh|Purva Patil |Aditya Bhinge |Saayam-Geospatial|
 |UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge/Riya Gupta |Saayam-UX|
-|Marketing|Swati Hegde/Sree Gouri Challa| Vikrant Indi || Saayam-Marketing |
+|Marketing|Swati Hegde/Sree Gouri Challa| Vikrant Indi |Kaaviya Modi| Saayam-Marketing |
 |Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
 |DevSecOps| Arjun Pathy/Divya Tanwar|'|Aditya Bhinge/Mohammed Sohail Shaik |Saayam-DevSecOps|
 |QA|Pan Lydia Lu / Oscar|Antara Chansarkar||Saayam-QA|
