@@ -8,17 +8,17 @@ This page contains various active groups, what they do, who is the team lead, wh
 |AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik |Saayam-AI|
 |ML micro service| Shubham Narkhede/Sakshi Sharma/ Samir Talkal| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng/Shrithika Lakkaraju| Diksha Kataria |Manoj Mullapudi |Saayam-Bkend-Request|
-|Volunteer micro service|Sayali Oak /Meenakshi Vadivelu| Vikrant Indi | Shilpa |Saayam-Bkend-Volunteer|
+|Volunteer micro service|Sayali Oak /Meenakshi Vadivelu| Vikrant Indi | Shilpa Prabhakar |Saayam-Bkend-Volunteer|
 |Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria/Shashwenth Muralidharan |'|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar/Shashwenth Muralidharan| Antara Chansarkar | '|Saayam-WhatsApp|
 |Database| Sayali Oak/Meenakshi Vadivelu| Vikrant Indi |Kaaviya Modi| Saayam-DB|
 |Spatial| Aashrith Katukuri/Rishabh Ghosh|Purva Patil |Aditya Bhinge |Saayam-Geospatial|
-|UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge/Riya Gupta |Saayam-UX|
+|UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge/Riya Gupta/Shilpa Prabhakar |Saayam-UX|
 |Marketing|Swati Hegde/Sree Gouri Challa| Vikrant Indi |Kaaviya Modi| Saayam-Marketing |
 |Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
 |DevSecOps| Arjun Pathy/Divya Tanwar|'|Aditya Bhinge/Mohammed Sohail Shaik |Saayam-DevSecOps|
 |QA|Pan Lydia Lu / Oscar|Antara Chansarkar||Saayam-QA|
-|HR|Rajeshwary Jaldu/Rishitha Rapuri|'| Shilpa |Saayam-HR|
+|HR|Rajeshwary Jaldu/Rishitha Rapuri|'| Shilpa Prabhakar |Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|
 |Product Management|Vikrant Indi / Purva Patil |'|'|Saayam-Prod-Mgmt|
 |Project Management|Rao Panuganti/Sohail Mohammed|'|'|Saayam-Prog/Proj-Mgm|
