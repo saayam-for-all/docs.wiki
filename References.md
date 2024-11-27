@@ -6,6 +6,7 @@ This document provides links to various YouTube videos and sites for technology 
 * Most spoken languages in the world - https://www.berlitz.com/blog/most-spoken-languages-world
 * 6 9s - Understanding 6 9s: The gold standard of system availability - https://blog.logrocket.com/product-management/6-9s-overview/
 * Practical Projects to Learn AWS - https://www.youtube.com/watch?v=06VgLTqNvU8
+* Free Code Camp site offers many course for free - https://www.youtube.com/@freecodecamp
 
 ### Identity verification
 * Verify anyone, anywhere, any time - https://www.idmerit.com/
