@@ -11,6 +11,8 @@ This document provides links to various YouTube videos and sites for technology 
 ### Identity verification
 * Verify anyone, anywhere, any time - https://www.idmerit.com/
 
+### Code Assistants
+* Amazon Q - Build on AWS like a Pro using Amazon's new AI coding assistant - https://www.youtube.com/watch?v=cA8KrHFm4So
 
 ### AWS Security Group
 * What is an AWS Security Group? | VPC Essentials - https://www.youtube.com/watch?v=Pa-YrTEzxZA
