@@ -140,6 +140,7 @@ https://www.youtube.com/watch?v=iRaai1IBlB0
 ### Pulumi
 * Infrastructure as Code (IaC) https://www.youtube.com/watch?v=vIjeiDcsR3Q
 * Another IaC - https://www.youtube.com/watch?v=IuF0GlO2Myk
+* WORKSHOP - Deploying Microservices With Pulumi & AWS Lambda - https://www.youtube.com/watch?v=ebpagwBJ340&t=61s
 
 ### API Gateway
 * API Gateway securing API with Cognito - https://www.youtube.com/watch?v=LI31QxfAgho
