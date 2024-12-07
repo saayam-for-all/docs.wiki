@@ -19,6 +19,8 @@ This document provides links to various YouTube videos and sites for technology 
 
 ## Pricing
 * AWS managed DB pricing - https://aws.amazon.com/rds/aurora/pricing/
+### Generative AI
+* Generative AI for Developers – Comprehensive Course - https://www.youtube.com/watch?v=F0GQ0l2NfHA
 
 ### Lambda functions
 * Invoke AWS Lambda Function From Another Lambda - https://www.youtube.com/watch?v=Lf98s3NczBE&list=PL9nWRykSBSFjodfc8l8M8yN0ieP94QeEL
