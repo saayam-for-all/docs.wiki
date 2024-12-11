@@ -240,3 +240,7 @@ https://kindful.com/blog/best-online-fundraising-platforms/
 
 https://doublethedonation.com/top-donation-platforms-and-online-donation-tools/
 
+#AI ML Guided Projects
+https://cognitiveclass.ai/learn/build-smarter-recommendation-systems-with-genai-and-ml
+
+
