@@ -43,6 +43,28 @@ This MVP prioritizes usability, adhering to accessibility standards to ensure in
 * Profile Completion Prompt: Users are prompted to complete profiles upon their first login, with an alert on the dashboard for incomplete profiles.
 * Admin Controls: Admins can manage user roles, add, delete, or disable accounts for secure access.
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dba8a5ba-7fff-cd26-d978-1092e4b183bd"><div dir="ltr" style="margin-left:72pt;" align="left">
+Feature | Beneficiary | Volunteer | Steward | Admin | Super Admin | Charity Org
+-- | -- | -- | -- | -- | -- | --
+View Profile | ✓ | ✓ | ✓ | ✓ | ✓ | ✓
+Edit Profile | ✓ | ✓ | ✓ | ✓ | ✓ | ✓
+Submit Request | ✓ | - | - | ✓ | ✓ | -
+Accept Request | - | ✓ | - | ✓ | ✓ | ✓
+Delete Request | ✓ | - | - | ✓ | ✓ | -
+Manage Roles(Beneficiary, Volunteer, Steward, Charity Org) | - | - | - | ✓ | ✓ | -
+Manage Admin | - | - | - | - | ✓ | -
+Manage Integrations/Functionality | - | - | - | ✓ | ✓ | -
+Manage Dashboard | - | - | - | ✓ | ✓ | -
+Match Requests | - | - | ✓ | ✓ | ✓ | -
+View Reports | - | - | ✓ | ✓ | ✓ | -
+Manage Users | - | - | - | ✓ | ✓ | -
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
+
 ### 4. Use Cases for Remote Support:
 
 ### Elderly Support:
