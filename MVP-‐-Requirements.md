@@ -33,14 +33,12 @@ This MVP prioritizes usability, adhering to accessibility standards to ensure in
 ### 2. User Registration Process:
 
 * Accessible Sign-Up Form: Includes clearly labeled fields, easy-to-follow instructions, and keyboard accessibility.
-* User Authentication Options: Email and phone number login options with Multi-Factor Authentication (MFA) (optional for MVP).
 * User Details: Basic information such as email, phone, name, location (country, city, zip, time zone).
-* Volunteer Requirements: Volunteers must upload a background verification report.
 * Basic Accessibility Compliance: User-friendly form fields, error feedback, and screen reader compatibility.
 
 ### 3. User Roles:
 
-* Define user types: Basic User, Volunteer, Employee, Admin, Super Admin Steward (matching facilitator), and Charity Organization (represented by an official).
+* Define user types: Beneficiary, Volunteer, Admin, Steward (matching facilitator), and Charity Organization (represented by an official), Super Admin. Note: Employees will not have a separate role, but the "employee" type will be tagged in Steward role to track KPIs.
 * Role-Based Access Control (RBAC): Pages and features are dynamically shown/hidden based on user roles.
 * Profile Completion Prompt: Users are prompted to complete profiles upon their first login, with an alert on the dashboard for incomplete profiles.
 * Admin Controls: Admins can manage user roles, add, delete, or disable accounts for secure access.
@@ -86,9 +84,15 @@ Match volunteers to relevant categories based on expertise provided during regis
 
 * Admins manage users and roles, adding, deleting, or disabling accounts to ensure secure access.
 
-### 10. Charity Dashboard: (Potentially optional for MVP based on use cases)
+### 10. Super Admin Dashboard: 
 
-* Charity Onboarding: Enable charities to register in focus areas, with designated points of contact for notifications.
+* Serves as a centralized platform for managing global configurations and settings.
+* Enables advanced controls for user role assignments and permissions management.
+* Supports compliance monitoring with tools for auditing and adhering to regulations like GDPR.
+* Provides workflow oversight to monitor escalations and ensure resolution efficiency.
+* Configures system-wide settings, including notifications, API limits, and localization preferences.
+* Enhances operational efficiency, scalability, and system reliability.
+
 
 ### 11. Donation Page:
 
