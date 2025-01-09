@@ -8,7 +8,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 |AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik |Saayam-AI|
 |ML micro service| Shubham Narkhede/Sakshi Sharma/ Samir Talkal| Antara Chansarkar | Mohammed Sohail Shaik|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng/Shrithika Lakkaraju| Diksha Kataria |Manoj Mullapudi |Saayam-Bkend-Request|
-|Volunteer micro service|Sayali Oak /Meenakshi Vadivelu/Uma Rani Molleti| Vikrant Indi | Shilpa Prabhakar/Kavyasri Bommakanti |Saayam-Bkend-Volunteer|
+|Volunteer micro service|Sayali Oak /Meenakshi Vadivelu/Uma Rani Molleti| Vikrant Indi | Shilpa Prabhakar/Kavyasree Bommakanti |Saayam-Bkend-Volunteer|
 |Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria/Shashwenth Muralidharan |'|Saayam-Bkend-Vlunteer-Org|
 |WhatsApp micro service|Mohan Chandrashekar/Shashwenth Muralidharan| Antara Chansarkar | '|Saayam-WhatsApp|
 |Database| Sayali Oak/Meenakshi Vadivelu| Vikrant Indi |Kaaviya Modi/Shashikiran Devadiga| Saayam-DB|
