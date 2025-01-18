@@ -12,4 +12,8 @@ Here are some suggested guidelines:
 * Some languages like Java insist on a particular standard for names - myVar, MyClass, myMethod etc.
 * All your functionality has to be unit tested. We expect a minimum of 90% code coverage.
 * Each code transaction has to be approved by two senior coders. The more we do code review that is better for us. Feedback has to be constructive. Seniors have to mentor juniors so that juniors get trained well in good coding practices.
-   
+
+### Languages Supported
+Our application is multilingual.
+We are supporting the ten most popular languages there.
+For choosing supported languages we used a table, appearing in the [List of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) on Wikipedia.
