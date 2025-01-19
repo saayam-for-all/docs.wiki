@@ -24,3 +24,11 @@ Note, that in this step we don't support right to left languages like Arabic and
 | --------------------------------------------------- | ------ | -------------- |
 | English                                             | en_US  | 1.515 billion  |
 | Mandarin Chinese                                    | zh-CN  | 1.140 billion  |
+| Hindi                                               | hi_IN  |   609 million  |
+| Spanish                                             | es-ES  |   560 million  |
+| French                                              | fr-FR  |   312 million  |
+| Bengali                                             | bn-BD  |   278 million  |
+| Portuguese                                          | pt-PT  |   264 million  |
+| Russian                                             | ru-RU  |   255 million  |
+| German                                              | de-DE  |   134 million  |
+| Telugu                                              | te-IN  |   96  million  |
