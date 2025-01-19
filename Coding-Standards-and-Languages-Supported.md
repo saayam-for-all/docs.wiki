@@ -19,3 +19,7 @@ We are supporting the ten most popular languages.
 For choosing supported languages we used a table, shown in the [List of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) page on Wikipedia.
 
 Note, that in this step we don't support right to left languages like Arabic and Hebrew. The reason is that supporting right to left languages will require CSS changing in all our pages. We will need to implement the CSS property called [direction](https://developer.mozilla.org/en-US/docs/Web/CSS/direction).
+
+| Language                                            | Locale | Total speakers |
+| --------------------------------------------------- | ------ | -------------- |
+| English                                             | en_US  | 1.515 billion  |
