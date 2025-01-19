@@ -31,4 +31,4 @@ Note, that in this step we don't support right to left languages like Arabic and
 | Portuguese                                          | pt-PT  |   264 million  |
 | Russian                                             | ru-RU  |   255 million  |
 | German                                              | de-DE  |   134 million  |
-| Telugu                                              | te-IN  |   96  million  |
+| Telugu                                              | te-IN  |    96 million  |
