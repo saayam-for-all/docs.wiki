@@ -23,3 +23,4 @@ Note, that in this step we don't support right to left languages like Arabic and
 | Language                                            | Locale | Total speakers |
 | --------------------------------------------------- | ------ | -------------- |
 | English                                             | en_US  | 1.515 billion  |
+| Mandarin Chinese                                    | zh-CN  | 1.140 billion  |
