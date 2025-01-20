@@ -16,7 +16,7 @@ This page contains various active groups, what they do, who is the team lead, wh
 |UX|Ashika Kalmady| Vikrant Indi |Aditya Bhinge/Riya Gupta/Shilpa Prabhakar |Saayam-UX|
 |Marketing|Swati Hegde/Sree Gouri Challa| Vikrant Indi |Kaaviya Modi| Saayam-Marketing |
 |Architecture|Sriram Mahankali|' |Salman Shaik|Saayam-Architecture|
-|DevSecOps| Arjun Pathy/Divya Tanwar|'|Aditya Bhinge/Mohammed Sohail Shaik |Saayam-DevSecOps|
+|DevSecOps| Arjun Pathy/Divya Tanwar/Dharminder Singh/Sateesh|'|Aditya Bhinge/Mohammed Sohail Shaik |Saayam-DevSecOps|
 |QA|Leif Gaebler/Pan Lydia Lu / Oscar|Antara Chansarkar||Saayam-QA|
 |Advertisements|Alexandre Nichet|'|'|Saayam Ads|
 |HR|Rajeshwary Jaldu/Rishitha Rapuri|'| Shilpa Prabhakar |Saayam-HR|
