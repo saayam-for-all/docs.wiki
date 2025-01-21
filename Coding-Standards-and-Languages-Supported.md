@@ -13,6 +13,11 @@ Here are some suggested guidelines:
 * All your functionality has to be unit tested. We expect a minimum of 90% code coverage.
 * Each code transaction has to be approved by two senior coders. The more we do code review that is better for us. Feedback has to be constructive. Seniors have to mentor juniors so that juniors get trained well in good coding practices.
 
+### Code Style and Formatting
+- Indentation style: space
+- Indentation size: 2
+- Trailing spaces: remove
+
 ### Languages Supported
 Our application is multilingual.
 We are supporting the ten most popular languages.
