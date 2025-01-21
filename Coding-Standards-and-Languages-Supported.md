@@ -14,6 +14,7 @@ Here are some suggested guidelines:
 * Each code transaction has to be approved by two senior coders. The more we do code review that is better for us. Feedback has to be constructive. Seniors have to mentor juniors so that juniors get trained well in good coding practices.
 
 ### Code Style and Formatting
+###### Webapp and Mobile app projects
 - Indentation style: space
 - Indentation size: 2
 - Trailing spaces: remove
