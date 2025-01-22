@@ -1,8 +1,8 @@
 This page contains various active groups, what they do, who is the team lead, who is the project manager and how to contact them.
 
-| Portfolio Name| Lead| Product Manager | Project Manager|WhatsApp Group|
+| Portfolio Name| Leads| Product Managers | Project Managers|Review Day|WhatsApp Group|
 | ------------- | ------------- |------------- | ------------- | -----------|
-| Web Application| Gourav Manna / Mounika Preethi Kandru / Dikshita Kejriwal/Deepika Venkatesan/Viacheslav Kvet | Vikrant Indi | Salman Shaik/Sonal Gurav |Saayam Frontend|
+| Web Application| Gourav Manna / Mounika Preethi Kandru / Dikshita Kejriwal/Deepika Venkatesan/Viacheslav Kvet | Vikrant Indi | Salman Shaik/Sonal Gurav |Wednesday|Saayam Frontend|
 | Mobile Application| Rashmi Bilaskar / Prakhar Seth / Parth Barot | Antara Chansarkar | Sonal Gurav |Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza) / Sai Revanth Tummala / Mounika Preethi Kandru|Diksha Kataria|' |Saayam-Bkend-API|
 |AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik/Mohammed Sohail Shaik |Saayam-AI|
