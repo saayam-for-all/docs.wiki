@@ -17,7 +17,7 @@ Here are some suggested guidelines:
 ##### Webapp and Mobile app projects
 - Indentation style: space
 - Indentation size: 2
-- Trailing spaces: remove
+- Remove trailing spaces
 - Spaces within ES6 import braces
 
 ### Languages Supported
