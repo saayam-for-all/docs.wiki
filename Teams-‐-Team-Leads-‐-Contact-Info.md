@@ -5,8 +5,8 @@ This page contains various active groups, what they do, who is the team lead, wh
 | Web Application| Gourav Manna / Mounika Preethi Kandru / Dikshita Kejriwal/Deepika Venkatesan/Viacheslav Kvet | Vikrant Indi | Salman Shaik/Sonal Gurav |Wednesday|Saayam Frontend|
 | Mobile Application| Rashmi Bilaskar / Prakhar Seth / Parth Barot | Antara Chansarkar | Sonal Gurav | '|Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza) / Sai Revanth Tummala / Mounika Preethi Kandru|Diksha Kataria|' |'|Saayam-Bkend-API|
-|AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik/Mohammed Sohail Shaik |'|Saayam-AI|
-|ML micro service| Shubham Narkhede/Sakshi Sharma/ Samir Talkal| Antara Chansarkar | Mohammed Sohail Shaik|'|Saayam-ML(Data Analytics)|
+|Gen AI micro service | Aatish Kayyath/Mansi Singh| Antara chansarkar | Salman Shaik/Mohammed Sohail Shaik |'|Saayam-AI|
+|Predictive ML micro service| Shubham Narkhede/Sakshi Sharma/ Samir Talkal| Antara Chansarkar | Mohammed Sohail Shaik|'|Saayam-ML(Data Analytics)|
 |Request micro service| Fan Peng/Shrithika Lakkaraju| Diksha Kataria |Manoj Mullapudi |'|Saayam-Bkend-Request|
 |Volunteer micro service|Sayali Oak /Meenakshi Vadivelu/Uma Rani Molleti| Vikrant Indi | Shilpa Prabhakar/Kavyasree Bommakanti |'|Saayam-Bkend-Volunteer|
 |Volunteer Org micro service| Mohan Chandrashekar|Diksha Kataria/Shashwenth Muralidharan |'|'|Saayam-Bkend-Vlunteer-Org|
