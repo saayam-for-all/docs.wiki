@@ -18,6 +18,7 @@ Here are some suggested guidelines:
 - Indentation style: space
 - Indentation size: 2
 - Trailing spaces: remove
+- Spaces within ES6 import braces
 
 ### Languages Supported
 Our application is multilingual.
