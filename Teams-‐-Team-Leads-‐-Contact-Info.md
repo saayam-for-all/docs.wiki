@@ -18,9 +18,9 @@ This page contains various active groups, what they do, who is the team lead, wh
 |Architecture|Sriram Mahankali|' |Salman Shaik|'|Saayam-Architecture|
 |DevSecOps| Arjun Pathy/Divya Tanwar/Dharminder Singh/Sateesh|'|Aditya Bhinge/Mohammed Sohail Shaik |Monday|Saayam-DevSecOps|
 |QA|Leif Gaebler/Pan Lydia Lu / Oscar|Antara Chansarkar||Monday|Saayam-QA|
-|Advertisements|Alexandre Nichet|'|'|'|Saayam Ads|
-|HR|Rajeshwary Jaldu/Rishitha Rapuri|'| Shilpa Prabhakar |'|Saayam-HR|
+|Advertisements|Alexandre Nichet|'|'|Tuesday|Saayam Ads|
+|HR|Rajeshwary Jaldu/Rishitha Rapuri|'| Shilpa Prabhakar |Tuesday|Saayam-HR|
 |Github Access & Timesheets|Rajeshwary Jaldu|'|'|'|'|
 |Product Management|Vikrant Indi / Purva Patil |'|'|'|Saayam-Prod-Mgmt|
 |Project Management|Rao Panuganti/Sohail Mohammed|'|'|'|Saayam-Prog/Proj-Mgm|
-|Finance|Rajeshwary Jaldu/Aryanta Sarvankar|'|'|'|Saayam Finance|
+|Finance|Rajeshwary Jaldu/Aryanta Sarvankar|'|'|Tuesday|Saayam Finance|
