@@ -1,7 +1,7 @@
 This page contains various active groups, what they do, who is the team lead, who is the project manager and how to contact them.
 
 | Portfolio Name| Leads| Product Managers | Project Managers|Review Day|WhatsApp Group| MVP|
-| ------------- | ------------- |------------- | ------------- | -----------| ---------- |----|
+| ------------- | ------------- |------------- | ----------- | -----------| ---------- |----|
 | Web Application| Gourav Manna / Mounika Preethi Kandru / Dikshita Kejriwal/Deepika Venkatesan/Viacheslav Kvet | 1.  [Home Page, User Registration Process, User Roles and Security - Purva Patil/Uzair]   1.  [Use Cases, Donations - Vikrant Indi/Shashikiran]   3.  [Dashboards - Ishita Rastogi/ Vikrant Indi/ Shashikiran]  4.  [Volunteer Matching Algorithm - Ishita Rastogi]  | Salman Shaik/Sonal Gurav |Wednesday|Saayam Frontend|
 | Mobile Application| Rashmi Bilaskar / Prakhar Seth / Parth Barot | Antara Chansarkar | Sonal Gurav/Manoj Mullpaudi |Wednesday|Saayam Mobile App|
 |APIs & Lambda Functions | Lianwei Deng (Eliza) / Sai Revanth Tummala / Mounika Preethi Kandru|Diksha Kataria|' |'|Saayam-Bkend-API|
