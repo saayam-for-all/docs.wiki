@@ -22,7 +22,7 @@ Must through the error label when
 •	 Missing password and/or email.
 
 
-2.	Backend (API Layer):
+### 2.	Backend (API Layer):
 
 Authentication API:
 
