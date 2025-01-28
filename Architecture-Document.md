@@ -17,7 +17,7 @@ The login page allows users to logging in using a registered email id and passwo
 
 Must through the error label when
 •	 Entering the wrong password or email.
-•	 Missing of password and/or email.
+•	 Missing password and/or email.
 
 
 2.	Backend (API Layer):
