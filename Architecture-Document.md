@@ -15,8 +15,10 @@ The login page allows users to logging in using a registered email id and passwo
 
 **Error Handling**:  (Enhancement)
 
-Must through the error label when \n
-•	 Entering the wrong password or email.\n
+Must through the error label when
+
+•	 Entering the wrong password or email.
+
 •	 Missing password and/or email.
 
 
