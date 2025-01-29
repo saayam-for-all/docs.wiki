@@ -18,8 +18,21 @@ We are planning on running all our backend in AWS.
 
 “Saayam for all” aims to help people who make requests in different categories. Registered volunteers can pick up on the requests and work accordingly.  
 
-## Components:
-### 1.	Frontend (UI Layer):
+**High level flow:**
+* All client requests first go through CloudFront or Edge location that is closest to the consumer for faster performance. 
+* Another main entry point would be Web Application Firewall (WAF) for security.
+* All requests will be sent to API Gateway.
+* API Gateway uses Cognito for authentication and authorization. 
+* Authenticated requests will be sent to Lambda functions that act as publishers to MSK (Kafka). 
+* MSK contains multiple topics based on functionality. For e.g. we can have one topic for CRUD operations of volunteers and another topic for CRUD operations of requests.
+* Lambda functions and micro services act as consumers of MSK. Based on complexity we can decide whether we should go with a lambda function or micro service.
+* All micro services run in EKS (Kubernetes)
+* Planning to use Aurora database (with or with out Postgres flavor - TBD) as our database.
+* For data analysis, we will store relevant information on S3 and then use tools like Glue, Athena and QuickSight etc for analysis. 
+* Micro services can use ElastiCache for in memory cache.
+* We will be using many other AWS services like Route53 for DNS, CloudWatch for monitoring, SageMaker for data analysis, CloudTrail for auditing, X-Ray for tracing, Event Bridge for event handling, SNS for notifications, SQS for buffering etc. 
+
+### Frontend (UI Layer):
 
 **Signup Page:**
 
@@ -36,21 +49,6 @@ Must through the error label when
 •	 Entering the wrong password or email.
 
 •	 Missing password and/or email.
-
-
-**High level flow:**
-* All client requests first go through CloudFront or Edge location that is closest to the consumer for faster performance. 
-* Another main entry point would be Web Application Firewall (WAF) for security.
-* All requests will be sent to API Gateway.
-* API Gateway uses Cognito for authentication and authorization. 
-* Authenticated requests will be sent to Lambda functions that act as publishers to MSK (Kafka). 
-* MSK contains multiple topics based on functionality. For e.g. we can have one topic for CRUD operations of volunteers and another topic for CRUD operations of requests.
-* Lambda functions and micro services act as consumers of MSK. Based on complexity we can decide whether we should go with a lambda function or micro service.
-* All micro services run in EKS (Kubernetes)
-* Planning to use Aurora database (with or with out Postgres flavor - TBD) as our database.
-* For data analysis, we will store relevant information on S3 and then use tools like Glue, Athena and QuickSight etc for analysis. 
-* Micro services can use ElastiCache for in memory cache.
-* We will be using many other AWS services like Route53 for DNS, CloudWatch for monitoring, SageMaker for data analysis, CloudTrail for auditing, X-Ray for tracing, Event Bridge for event handling, SNS for notifications, SQS for buffering etc. 
 
 ### User Groups
 We support the following types of user groups in our organization
