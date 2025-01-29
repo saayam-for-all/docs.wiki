@@ -22,39 +22,3 @@ Must through the error label when
 •	 Missing password and/or email.
 
 
-### 2.	Backend (API Layer):
-
-Authentication API:
-
-Endpoint:  
-
-Response Payload:
-{
-Username: …
-password: ….
-}
-
-
-Security Considerations:
-
-Password:
-
-Token:
-
-Two-Factor Authentication:
-
-
-
-
-
-
-Flow Diagram:
-
-
-
-
-Technical considerations:
-
-
-
-User Journey:
