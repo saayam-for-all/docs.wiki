@@ -52,7 +52,7 @@ Must through the error label when
 
 ### User Groups
 
-Refer to the new user groups defined in our MVP - Requirements doc - 
+Refer to the new user groups defined in our MVP - Requirements doc - https://github.com/saayam-for-all/docs/wiki/MVP-%E2%80%90-Requirements
 ### Roles & Privileges
 We use AWS IAM service to create necessary roles and privileges. These roles will be assigned to the above user groups. Resources stipulate what roles/privileges are needed to access them. 
 
