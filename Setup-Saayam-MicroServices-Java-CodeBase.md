@@ -11,6 +11,7 @@
 * Command: mvn clean install
 * * Check Version : mvn -version
 * If maven is not detected, after extracting Maven zip file, add maven’s bin directory to system environment PATH.
+
 **IDE**
 * * Use IntelliJ IDEA or Eclipse or VS Code.
 * * In IntelliJ
