@@ -13,12 +13,12 @@
 * If maven is not detected, after extracting Maven zip file, add maven’s bin directory to system environment PATH.
 
 **IDE**
-* * Use IntelliJ IDEA or Eclipse or VS Code.
+* Use IntelliJ IDEA or Eclipse or VS Code.
 * * In IntelliJ
 * * Select "Open", then choose the folder containing pom.xml.
 * * It will automatically detect and import the Maven dependencies.
 * * If prompted, select "Import as Maven project".
-* * In VS Code
+* In VS Code
 * * Install "Java Extension Pack" from VS Code Marketplace.
 * * Install "Maven for Java" extension (Optional but helps with Maven integration).
 
