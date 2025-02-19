@@ -8,9 +8,9 @@
 * * java -version
 * Install Maven from [Apache Maven](https://maven.apache.org/download.cgi)
 **Install Dependencies**
-* oCommand: mvn clean install
+* Command: mvn clean install
 * * Check Version : mvn -version
-* oIf maven is not detected, after extracting Maven zip file, add maven’s bin directory to system environment PATH.
+* If maven is not detected, after extracting Maven zip file, add maven’s bin directory to system environment PATH.
 * IDE
 * * Use IntelliJ IDEA or Eclipse or VS Code.
 * * In IntelliJ
