@@ -1,5 +1,3 @@
 We have the following groups in our Saayam.org
 
-![Saaym-Org-Chart](https://github.com/saayam-for-all/docs/assets/127868170/3e519c7b-9bbd-41b6-bda9-51b77bf638ce)
-
-
+![Saayam Group](https://github.com/user-attachments/assets/ef9545ce-a329-410a-8e6d-a226390b11b1)
