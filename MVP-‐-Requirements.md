@@ -47,9 +47,9 @@ This MVP prioritizes usability, adhering to accessibility standards to ensure in
 |------------------------------------|-----------------|---------------|-------------|-----------|-----------------|-----------------|
 | **View Profile**                   | ✓               | ✓             | ✓           | ✓         | ✓               | ✓               |
 | **Edit Profile**                   | ✓               | ✓             | ✓           | ✓         | ✓               | ✓               |
-| **Submit Request**                 | ✓               | -             | -           | ✓         | ✓               | -               |
-| **Accept Request**                 | -               | ✓             | -           | ✓         | ✓               | ✓               |
-| **Delete Request**                 | ✓               | -             | -           | ✓         | ✓               | -               |
+| **Submit Request**                 | ✓               | ✓             | ✓           | ✓         | ✓               | ✓               |
+| **Accept Request**                 | -               | ✓             | ✓           | ✓         | ✓               | ✓               |
+| **Delete Request**                 | ✓               | ✓              | ✓            | ✓         | ✓               | ✓              |
 | **Manage Roles (Beneficiary, Volunteer, Steward, Charity Org)** | - | - | - | ✓ | ✓ | - |
 | **Manage Admin**                   | -               | -             | -           | -         | ✓               | -               |
 | **Manage Integrations/Functionality** | -             | -             | -           | ✓         | ✓               | -               |
