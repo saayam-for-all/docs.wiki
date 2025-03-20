@@ -13,7 +13,7 @@ Here are some suggested guidelines:
 * All your functionality has to be unit tested. We expect a minimum of 90% code coverage.
 * Each code transaction has to be approved by two senior coders. The more we do code review that is better for us. Feedback has to be constructive. Seniors have to mentor juniors so that juniors get trained well in good coding practices.
 
-### Which branch to use - Main, Dev and Test
+### Which branch to use?  
 All our repos will have three standard branches: main, dev and test. 
 
 You need to start new development from the dev branch. Once after doing your development, you need to sync with the "test" branch, do a quick testing from the test branch. There are NO merge approvals needed for merging your changes into the test branch. Absolutely there is NO bureaucracy :) Once your changes are good, you need to start unit test cases and make sure that you would get at least 90% code coverage numbers. 
