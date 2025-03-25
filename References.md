@@ -13,6 +13,9 @@ This document provides links to various YouTube videos and sites for technology 
 
 ### Identity verification
 * Verify anyone, anywhere, any time - https://www.idmerit.com/
+### Accessibility (A11Y) testing
+How to Quickly Test Your Website for JAWS Screen Reader Compatibility - https://www.youtube.com/watch?v=jx9xjAxGObQ
+
 
 ### Code Assistants
 * Amazon Q - Build on AWS like a Pro using Amazon's new AI coding assistant - https://www.youtube.com/watch?v=cA8KrHFm4So
