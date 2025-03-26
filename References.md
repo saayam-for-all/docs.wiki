@@ -2,6 +2,7 @@ This document provides links to various YouTube videos and sites for technology 
 
 ## Guides
 * Google API Design Guide - https://cloud.google.com/apis/design
+* Google Material UX/UI design guide - https://m3.material.io/
 * Serverless language choice decision - https://blog.scanner.dev/serverless-speed-rust-vs-go-java-python-in-aws-lambda-functions/
 * Most spoken languages in the world - https://www.berlitz.com/blog/most-spoken-languages-world
 * 6 9s - Understanding 6 9s: The gold standard of system availability - https://blog.logrocket.com/product-management/6-9s-overview/
