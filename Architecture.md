@@ -1,5 +1,8 @@
 Following is the proposed architecture. 
 
+![Saayam-flow-updated drawio](https://github.com/user-attachments/assets/03a89377-20ee-4b18-ad1f-1fc75bc50c2c)
+
+
 ![Saayam-flow](https://github.com/user-attachments/assets/33b25e72-390a-4e76-ade2-3fad8031142f)
 
 
