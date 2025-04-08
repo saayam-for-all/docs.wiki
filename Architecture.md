@@ -1,6 +1,7 @@
 Following is the proposed architecture. 
 
-![Saayam-flow-updated drawio](https://github.com/user-attachments/assets/03a89377-20ee-4b18-ad1f-1fc75bc50c2c)
+![Saayam-flow-updated drawio-Apr7](https://github.com/user-attachments/assets/494a2875-f27a-4fcc-8441-b07547d38738)
+
 
 
 We need to support 4 different clients: 
