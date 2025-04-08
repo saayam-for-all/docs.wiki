@@ -8,6 +8,9 @@ This document provides links to various YouTube videos and sites for technology 
 * 6 9s - Understanding 6 9s: The gold standard of system availability - https://blog.logrocket.com/product-management/6-9s-overview/
 * Practical Projects to Learn AWS - https://www.youtube.com/watch?v=06VgLTqNvU8
 * Free Code Camp site offers many course for free - https://www.youtube.com/@freecodecamp
+
+## Roles in our Organization
+* CRM - What Is CRM? | Introduction To CRM Software| CRM Projects For Beginners | CRM 2022 | Simplilearn - https://www.youtube.com/watch?v=sQD7kaZ5h0s
 * Business Analyst Role - Who Is A Business Analyst?| What Does A Business Analyst Do? - Roles & Responsibilities - https://www.youtube.com/watch?v=-psusaPKLg0
 * Introduction To Project Management In Software Engineering | Software Project Management - https://www.youtube.com/watch?v=YITEaLx_56g
 * International Meeting Planner - https://www.timeanddate.com/worldclock/meeting.html
