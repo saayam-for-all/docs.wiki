@@ -61,3 +61,8 @@
 1) Defining enterprise hierarchy.
 2) Managing access permissions in the AWS environment.
 
+## 3. Key Notes
+- Only enterprise users can be part of Admins and Super Admins groups.
+- All users, regardless of enterprise status, may belong to Beneficiary, Volunteer, or Steward roles depending on their involvement.
+- Application roles are functional, whereas Enterprise roles are organizational and access-based.
+- Access control is achieved only through user group assignments, never by direct role assignment.
