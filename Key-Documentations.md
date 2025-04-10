@@ -2,9 +2,11 @@
 
 **Purpose:**
 This documentation provides a structured overview of user roles, access levels, and identity management within the Saayam For All ecosystem. It is intended to guide internal stakeholders in understanding:
+
 - The classification and hierarchy of Application Roles and Enterprise Roles
 - How user access is managed through AWS Cognito and AWS IAM
 - The policies and processes for role assignment, promotion, and access control
+
 This resource ensures consistency, transparency, and security in how user access is granted and maintained across both applications and enterprise systems.
 
 ---
