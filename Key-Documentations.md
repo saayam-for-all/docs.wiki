@@ -39,10 +39,12 @@
 ### B. Enterprise Roles
 
 - Pertains to employees and select volunteers operating within the internal organization (Org group).
+
 - Enterprise user hierarchy:
-   Executives
-   Mid-level Managers/Leads
-   Enterprise Volunteers
+1) Executives
+2) Mid-level Managers/Leads
+3) Enterprise Volunteers
+
 - Enterprise Role Assignments & Privileges
 1) Executives: Assigned Super Admin privileges both in the application and AWS Saayam account.
 2) Mid-Level Managers/Leads: Assigned to the Admins group in both the application and AWS IAM. Each manager/lead is restricted to managing one specific area in AWS.
