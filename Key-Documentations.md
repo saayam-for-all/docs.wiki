@@ -3,5 +3,5 @@
 **Purpose:**
 
 ---
-
-<summary>## User Roles & Access Management Overview</summary>
+<details>
+<summary>User Roles & Access Management Overview</summary>
