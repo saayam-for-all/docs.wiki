@@ -46,3 +46,18 @@
 2) **Mid-Level Managers/Leads:** Assigned to the Admins group in both the application and AWS IAM. Each manager/lead is restricted to managing one specific area in AWS.
 3) **Enterprise Volunteers:** Operate in AWS Saayam without administrative privileges. Considered regular operators.
 
+
+## 2. Access & Identity Management
+
+### A. AWS Cognito
+- Manages all application-specific roles and user groups.
+- Responsible for:
+1) Authentication of app users.
+2) Group-based role assignments (e.g., Beneficiaries, Volunteers, etc.).
+
+### B. AWS IAM (Identity and Access Management)
+- Manages all enterprise roles, users, and group assignments.
+- Responsible for:
+1) Defining enterprise hierarchy.
+2) Managing access permissions in the AWS environment.
+
