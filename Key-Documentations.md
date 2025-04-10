@@ -42,7 +42,7 @@
 3) Enterprise Volunteers
 
 - Enterprise Role Assignments & Privileges
-1) Executives: Assigned Super Admin privileges both in the application and AWS Saayam account.
-2) Mid-Level Managers/Leads: Assigned to the Admins group in both the application and AWS IAM. Each manager/lead is restricted to managing one specific area in AWS.
-3) Enterprise Volunteers: Operate in AWS Saayam without administrative privileges. Considered regular operators.
+1) **Executives:** Assigned Super Admin privileges both in the application and AWS Saayam account.
+2) **Mid-Level Managers/Leads:** Assigned to the Admins group in both the application and AWS IAM. Each manager/lead is restricted to managing one specific area in AWS.
+3) **Enterprise Volunteers:** Operate in AWS Saayam without administrative privileges. Considered regular operators.
 
