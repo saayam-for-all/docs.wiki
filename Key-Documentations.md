@@ -13,27 +13,23 @@
 
 - These are used exclusively for access and functionality within our web and mobile applications.
 - Roles include:
-    Beneficiaries
-    Volunteers
-    Stewards
-    Admins
-    Super Admins
+1) Beneficiaries
+2) Volunteers
+3) Stewards
+4) Admins
+5) Super Admins
 - Each role is granted only the necessary privileges required for their function.
 - User-to-role mapping is never done directly. Instead, roles are assigned through user groups in AWS Cognito.
 
-** Application Role Hierarchy & Group Management **
-
-- All new users are placed in the Beneficiaries group by default.
-   This group has access aligned with the Beneficiary role.
-
+**Application Role Hierarchy & Group Management**
+- All new users are placed in the Beneficiaries group by default -----> This group has access aligned with the Beneficiary role.
 - Promotion Flow:
-   Beneficiaries → Volunteers ---- Users added to the Volunteers group, gaining additional privileges.
-   Volunteers → Stewards ---- Selected volunteers are added to the Stewards group.
-
+1) Beneficiaries ----→ Volunteers:- Users added to the Volunteers group, gaining additional privileges.
+2) Volunteers ----→ Stewards:- Selected volunteers are added to the Stewards group.
 - External Participants (non-employees) can be part of:
-   Beneficiaries
-   Volunteers
-   Stewards
+1) Beneficiaries
+2) Volunteers
+3) Stewards
 - Admins and Super Admins are restricted to internal enterprise users only.
 
 ### B. Enterprise Roles
