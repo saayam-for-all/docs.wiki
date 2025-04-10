@@ -21,7 +21,7 @@
 - Each role is granted only the necessary privileges required for their function.
 - User-to-role mapping is never done directly. Instead, roles are assigned through user groups in AWS Cognito.
 
-**Application Role Hierarchy & Group Management**
+-**Application Role Hierarchy & Group Management**
 - All new users are placed in the Beneficiaries group by default -----> This group has access aligned with the Beneficiary role.
 - Promotion Flow:
 1) Beneficiaries ----→ Volunteers:- Users added to the Volunteers group, gaining additional privileges.
