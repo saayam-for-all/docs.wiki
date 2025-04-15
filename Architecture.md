@@ -1,6 +1,7 @@
 Following is the proposed architecture. 
 
-![Saayam-flow-updated drawio-Apr7](https://github.com/user-attachments/assets/494a2875-f27a-4fcc-8441-b07547d38738)
+![Saayam-flow-updated-Redis](https://github.com/user-attachments/assets/65a89a6c-dd99-4b8b-b74f-0408d94b5d4b)
+
 
 
 
