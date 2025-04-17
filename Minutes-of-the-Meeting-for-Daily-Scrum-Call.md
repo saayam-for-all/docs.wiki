@@ -14,6 +14,57 @@ This documentation supports better team collaboration, alignment, and continuous
 --- 
 
 <details>
+<summary>Scrum Meeting - 4/17/2025</summary>
+
+## Attendees: 
+
+- Rao Bhethanabotla
+- Manoj Mullapudi
+- Dmitrii Zagorodnikov
+- Sreeja Tudhigeni
+- Viswadha k
+- Saketh Reddy Chappidi
+- Aatish Kayyath
+- Sohail
+- Abhinav Nehra
+- Sai Krishna
+- Kiran K V
+- Aryan Wagh
+- Teja
+- Praneetha Kamarajugadda
+- Keerthi Mandadapu
+- Ganesh
+- Sugandha Agrawal
+- Rashmi Bilaskar
+- Uday Sujith
+- Saketh
+- Lal Reddy Indla
+- Shashank Banala
+- Viswadha
+
+
+## Fraud Monitoring:
+- It is mandatory to track user Last Login details, physical location, and IP address for security and fraud check purposes.
+
+## AWS S3 Data Storage:
+- All observed data should be stored under Virginia - Private bucket.
+- Web application data specific to Virginia and Ireland can be stored in Public buckets.
+- All other data must strictly be stored in Private buckets only.
+
+## AWS Region Usage:
+- Team members should access AWS using only the North Virginia or Ireland regions/views.
+- Any other AWS region instances must be identified and removed by the Dec-SecOps team.
+
+## Project Tracker Monitoring:
+- All Leads and Managers are requested to closely monitor and close issues in the Kanban Project Tracker.
+- Ensure active tracking of volunteers as part of ongoing project management.
+
+**Note:**
+"If something is free, there's usually no limitation on its usage. However, since the above activities incur costs, it is important to enforce limitations and best practices."
+
+---
+
+<details>
 <summary>Scrum Meeting - 4/10/2025</summary>
 
 ### Attendees:  
