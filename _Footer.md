@@ -1,3 +1,7 @@
+<details>
+<summary>Scrum Meeting - 4/22/2025</summary>
+
+
 ***Minutes:  10 AM - 11:19
 0.5 MVP Static Pages  - identify mistakes in pages & receive feedback 
 [sayaamforall.org](http://sayaamforall.org/) (developing home page)
