@@ -63,7 +63,38 @@ This documentation supports better team collaboration, alignment, and continuous
 "If something is free, there's usually no limitation on its usage. However, since the above activities incur costs, it is important to enforce limitations and best practices."
 
 ---
+<summary>Scrum Meeting - 4/10/2025</summary>
+.5 MVP Static Pages  - identify mistakes in pages & receive feedback 
+[sayaamforall.org](http://sayaamforall.org/) (developing home page)
 
+Architecture:
+Moving javascript bundle to s3
+
+How are you developing application at sayaam for all ?
+GitHub devsecops
+2 regions - North Virginia & Ireland 
+
+In webapp javascript stays in one place
+
+2 Goals for test-salaam.netflify.app
+- [ ] Impress users who visit the page (Inform users about the organization- what we are good at & what we do)
+- [ ] Receive donations & join the organization
+
+Tasks to do:
+0.5 MVP Markups 
+The YouTube video playing at the home page - https://www.youtube.com/watch?v=9CBLVoSSuwM&ab_channel=AlgoWorld
+
+Marketing required at home page:
+- [ ] A good logo 
+- [ ] Convert into a more interactive page
+
+
+Toolbar is not clearly visible at the contact page:
+
+
+
+
+###
 <details>
 <summary>Scrum Meeting - 4/10/2025</summary>
 
