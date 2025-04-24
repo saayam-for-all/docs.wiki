@@ -68,6 +68,7 @@ This documentation supports better team collaboration, alignment, and continuous
 <details>
 <summary>Scrum Meeting - 4/17/2025</summary>
 
+
 ## Attendees: 
 
 - Rao Bhethanabotla
