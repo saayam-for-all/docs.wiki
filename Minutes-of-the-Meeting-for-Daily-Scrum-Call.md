@@ -50,9 +50,9 @@ This documentation supports better team collaboration, alignment, and continuous
 
 **Suggested options include:**
 
-- Join Our Journey to Create Impact
-- Ready to Make a Difference?
-- Become a Part of Our Mission
+1) Join Our Journey to Create Impact
+2) Ready to Make a Difference?
+3) Become a Part of Our Mission
 
 
 - In the About Us Section Enhancement, the existing real estate image is too large and should be replaced with a smaller image and can add some informative content in this section to enhance user understanding and engagement.
