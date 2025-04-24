@@ -63,7 +63,11 @@ This documentation supports better team collaboration, alignment, and continuous
 "If something is free, there's usually no limitation on its usage. However, since the above activities incur costs, it is important to enforce limitations and best practices."
 
 ---
+
+<details>
 <summary>Scrum Meeting - 4/10/2025</summary>
+
+
 .5 MVP Static Pages  - identify mistakes in pages & receive feedback 
 [sayaamforall.org](http://sayaamforall.org/) (developing home page)
 
