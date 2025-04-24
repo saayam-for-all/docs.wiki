@@ -40,7 +40,7 @@ This documentation supports better team collaboration, alignment, and continuous
 - Aryan Wagh
 - Rashmi Bilaskar
 
-##Discussion Points & Action Items:
+## Discussion Points & Action Items:
 
 - It was emphasized that the website needs to be tested on at least three different browsers: Chrome, Firefox, Safari, and Internet Explorer.
 
