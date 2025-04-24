@@ -40,8 +40,28 @@ This documentation supports better team collaboration, alignment, and continuous
 - Aryan Wagh
 - Rashmi Bilaskar
 
+##Discussion Points & Action Items:
+
+- It was emphasized that the website needs to be tested on at least three different browsers: Chrome, Firefox, Safari, and Internet Explorer.
+
+- in Executive Team Section Names should be displayed with first and last names, with the middle name as an initial (if available). Each name should be linked to the individual’s LinkedIn profile.
+
+- In the main page the 'Join Us' Section, the current phrase “Looking to Join US?” is to be rephrased with more refined and engaging alternatives.
+
+**Suggested options include:**
+
+- Join Our Journey to Create Impact
+- Ready to Make a Difference?
+- Become a Part of Our Mission
 
 
+- In the About Us Section Enhancement, the existing real estate image is too large and should be replaced with a smaller image and can add some informative content in this section to enhance user understanding and engagement.
+
+- The controls for the 5-minute introductory video on the homepage are currently hidden. Unhide the video controls to improve user interaction and usability.
+
+- We can refer the Website of [River Islands Homepage] (https://www.riverislands.com/?utm_source=GoogleRiverIslandsWebsite&utm_medium=SearchAd&utm_campaign=SocialMediaRiverIslands&gad_source=1&gbraid=0AAAAAoZu_EUENFbObUKd61PnAo1gI5shC&gclid=Cj0KCQjw_JzABhC2ARIsAPe3ynp861M7iBOMopC7W-6KdCQbuFkQSpmTPZaTqrxJWOEdjZkR0g04NvQaAtuvEALw_wcB) as a design reference for our own main page layout and aesthetics.
+
+- Everyone from Saayam are requested to review the Saayam Onboarding Video ([Google Drive Link](https://drive.google.com/)) and provide feedback or suggestions for improvement.
 
 --- 
 
