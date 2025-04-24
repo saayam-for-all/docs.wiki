@@ -1,4 +1,4 @@
-In Saayam applications - web app and mobile app - all messages - whether it is a positive or negative/error message, should have this format:
+In Saayam For All applications - web app and mobile app - all messages - whether it is a positive or negative/error message, should have this format:
 SAAYAM-<error code>:<error message>. E.g. SAAYAM-1: New help request creation is successful. Request with ID has been created.
 
 Error message: 1. Error code 2. Error message 3. How the end user can resolve this error if this is an end user error 4. If this is a server side error, who to contact to get this error fixed. E.g. SAAYAM-251: New help request creation failed. Request subject contains foul language. Please fix the language and resubmit the request.
