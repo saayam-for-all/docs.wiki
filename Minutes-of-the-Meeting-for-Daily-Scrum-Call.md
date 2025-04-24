@@ -59,7 +59,7 @@ This documentation supports better team collaboration, alignment, and continuous
 
 - The controls for the 5-minute introductory video on the homepage are currently hidden. Unhide the video controls to improve user interaction and usability.
 
-- We can refer the Website of [River Islands Homepage] (https://www.riverislands.com/?utm_source=GoogleRiverIslandsWebsite&utm_medium=SearchAd&utm_campaign=SocialMediaRiverIslands&gad_source=1&gbraid=0AAAAAoZu_EUENFbObUKd61PnAo1gI5shC&gclid=Cj0KCQjw_JzABhC2ARIsAPe3ynp861M7iBOMopC7W-6KdCQbuFkQSpmTPZaTqrxJWOEdjZkR0g04NvQaAtuvEALw_wcB) as a design reference for our own main page layout and aesthetics.
+- We can refer the Website of [River Islands Homepage](https://www.riverislands.com/)as a design reference for our own main page layout and aesthetics.
 
 - Everyone from Saayam are requested to review the Saayam Onboarding Video ([Google Drive Link](https://drive.google.com/)) and provide feedback or suggestions for improvement.
 
