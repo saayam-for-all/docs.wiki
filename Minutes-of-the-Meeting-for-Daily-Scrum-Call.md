@@ -16,6 +16,38 @@ This documentation supports better team collaboration, alignment, and continuous
 <details>
 <summary>Scrum Meeting - 4/17/2025</summary>
 
+## Attendees:
+
+Rao K   Bhethanabotla
+Dmitrii
+Manoj Mullapudi
+Sai Srinivasa Murthy   Ammanabrolu
+Praneetha   dr ms
+Vennela
+Deeraj Thakkilapati
+Keerthi
+Shreeda Trivedi
+Ria Shah
+Ramya Reddy
+Swathi Ramesh
+Suprajareddy Anagandula
+Meghana Mendu
+Vighnesh Sridhar
+Suraj Sureshkumar
+Sugandha Agrawal
+Abhinav Nehra
+Uday Sujith
+Aryan Wagh
+Rashmi Bilaskar
+
+
+
+
+--- 
+
+<details>
+<summary>Scrum Meeting - 4/17/2025</summary>
+
 ## Attendees: 
 
 - Rao Bhethanabotla
