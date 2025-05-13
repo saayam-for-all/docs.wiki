@@ -14,6 +14,42 @@ This documentation supports better team collaboration, alignment, and continuous
 --- 
 
 <details>
+<summary>Scrum Meeting - 5/13/2025</summary>
+
+## Attendees:
+Rao Bhethanabotla
+Manoj Mullapudi
+Yugesh Nakkala
+Shehban Patel
+Sair Ram
+Lokesh Vedullapalli
+Irhum Arif
+Juveriya F
+Uzair Pachhapure
+Sparsha
+Lalit Sharma
+Ishita Rastogi
+Keerthi Mandadapu
+Sugandha Agrawal
+Ramya Reddy
+Pranav Sasidharan
+Maharshi
+Advita Ingale
+Sreeja Tudhigeni
+Meghana Karri
+Vishnu Vardhan
+
+## Discussion Points & Action Items:
+
+- Uzair Pachhapure,   Ishita Rastogi, Pranav Sasidharan are the new Product Managers
+- Business Analysts & Product Managers   are working on Writing the Use Cases
+
+
+
+
+---
+
+<details>
 <summary>Scrum Meeting - 4/24/2025</summary>
 
 ## Attendees:
