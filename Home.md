@@ -3,7 +3,10 @@
 
 Welcome to the Saayam for All wiki!
 
-Saayam org is based on two very simple mottos – "Manava Sevaye Madhava Seva" (Service to mankind is Service to God) and "Sarve jana sukhino bhavantu" (May all live happily).
+Saayam org is based on three very simple mottos:
+* "jñānam vardhati sanchayāt" (Sharing knowledge expands one's own understanding and the knowledge of others)
+* "Manava Sevaye Madhava Seva" (Service to mankind is Service to God) and 
+* "Sarve jana sukhino bhavantu" (May all live happily). 
 
 When we are able to request for a car on Uber/Lyft app and order food on a Doordash app, why can't we request for help on an application? This is the main driver for this Saayam project. 
 
