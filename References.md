@@ -113,7 +113,7 @@ https://www.youtube.com/watch?v=H4vb7BiytDE
 * MSK and Lambda integration - https://www.youtube.com/watch?v=l5ypWBHMsNY
 * MSK - https://www.youtube.com/watch?v=HtU9pb18g5Q&t=10s
 * Service Mesh/App Mesh - https://www.youtube.com/watch?v=7_zYDbFhEkg&t=88s, https://www.youtube.com/watch?v=I6aIp0AmIC0
-* Communication between micro services - https://www.youtube.com/watch?v=QhfuzEkN3Ck
+* Communication between micro services - https://www.youtube.com/watch?v=QhfuzEkN3Ck, From REST to gRPC to Messaging: SCALING Microservices the Right Way! - https://www.youtube.com/watch?v=q7K20k6rV9E
 * Istio with EKS (instead of using AppMesh) - https://www.youtube.com/watch?v=wCJEfqKpUf4
 * Terraform - 
 https://www.youtube.com/watch?v=YXCuqueNQHk&list=PLTyWtrsGknYcFBpNMcaRL9riUZSfkEON_
