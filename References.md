@@ -79,7 +79,7 @@ Introduction to NoSQL databases - https://www.youtube.com/watch?v=xQnIN9bW0og&t=
 * Uber/Ola system design - https://www.youtube.com/watch?v=Tp8kpMe-ZKw, https://www.youtube.com/watch?v=umWABit-wbk
 * OWASP security - https://www.youtube.com/watch?v=j5PuYFCS0Iw
 * Java Spring Boot - https://www.youtube.com/watch?v=-mwpoE0x0JQ
-* Event Driven Architecture - https://www.youtube.com/watch?v=UCt7GlGsLTQ
+* Event Driven Architecture - https://www.youtube.com/watch?v=UCt7GlGsLTQ, https://www.youtube.com/watch?v=hrvx8Nv9eQA&list=PLJq-63ZRPdBsPWE24vdpmgeRFMRQyjvvj
 * AWS basic services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
 * Tinder System Design - https://www.youtube.com/watch?v=tndzLznxq40 , https://www.youtube.com/watch?v=nBdTBDJNOh8
 * React - https://www.youtube.com/watch?v=Ke90Tje7VS0&t=7437s
