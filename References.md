@@ -71,7 +71,7 @@ Introduction to NoSQL databases - https://www.youtube.com/watch?v=xQnIN9bW0og&t=
 ### REST API Design
 * Good and Bad REST API Design - https://www.youtube.com/watch?v=_gQaygjm_hg
 
-* Basic AWS Services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
+* Basic AWS Services - https://www.youtube.com/watch?v=uaflChh3n1A
 * AWS Solution Architect course - https://www.youtube.com/watch?v=5gnoVjpfWxU
 * How to use AWS Services for FREE - https://www.youtube.com/watch?v=OpTIKnkE9Hg
 * Running a dynamic React app from S3 - https://www.youtube.com/watch?v=_pddKYARoPY
