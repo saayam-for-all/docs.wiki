@@ -76,6 +76,8 @@ Introduction to NoSQL databases - https://www.youtube.com/watch?v=xQnIN9bW0og&t=
 * How to use AWS Services for FREE - https://www.youtube.com/watch?v=OpTIKnkE9Hg
 * Running a dynamic React app from S3 - https://www.youtube.com/watch?v=_pddKYARoPY
 
+* How to Share Code Between React and React Native - https://www.youtube.com/watch?v=O8d_42Wc-po
+
 * Uber/Ola system design - https://www.youtube.com/watch?v=Tp8kpMe-ZKw, https://www.youtube.com/watch?v=umWABit-wbk
 * OWASP security - https://www.youtube.com/watch?v=j5PuYFCS0Iw
 * Java Spring Boot - https://www.youtube.com/watch?v=-mwpoE0x0JQ
