@@ -8,7 +8,7 @@ Look at our slides here - [Saayam For All Proposal](https://docs.google.com/pres
 
 Saayam New Volunteer Onboarding YouTube video - https://drive.google.com/file/d/1ihyEZsyPHKpOlZvzuUJWx1bbHrNPy9Pp/view
 
-Watch this YouTube video to understand about AWS services - https://www.youtube.com/watch?v=Z3SYDTMP3ME
+Watch this YouTube video to understand about AWS services - https://www.youtube.com/watch?v=uaflChh3n1A
 
 **Here are a few things that you need to understand before you start contributing to our organization:**
 
