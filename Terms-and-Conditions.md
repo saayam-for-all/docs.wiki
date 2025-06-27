@@ -1,16 +1,16 @@
-Welcome to Saayam for All (“Saayam”, “we”, “us”, or “our”). By accessing or using our websites (including saayam.org, saayamforall.org, and saayamforall.com), mobile applications, or services (collectively, the “Platform”), you agree to be bound by the following Terms and Conditions. These Terms are designed to inform you of your rights and responsibilities as a user, volunteer, or organization interacting with our community-driven, humanitarian platform.
+Welcome to Saayam For All (“Saayam”, “we”, “us”, or “our”). By accessing or using our websites (including saayam.org, saayamforall.org, and saayamforall.com), mobile applications, or services (collectively, the “Platform”), you agree to be bound by the following Terms and Conditions. These Terms are designed to inform you of your rights and responsibilities as a user, volunteer, or organization interacting with our community-driven, humanitarian platform.
 
 ### **Overview**
 
-Saayam is an volunteer-based organization that helps connect people in need with compassionate local volunteers. We operate through a cloud-native application that supports requests for essentials such as food, housing, education, healthcare, clothing, and general guidance. This platform is driven by values of service, inclusion, and humanity, and is free of religious, political, or commercial bias. By using Saayam, you accept and agree to abide by these Terms in full.
+Saayam For All is an volunteer-based organization that helps connect people in need with compassionate local volunteers. We operate through a cloud-native application that supports requests for essentials such as food, housing, education, healthcare, clothing, and general guidance. This platform is driven by values of service, inclusion, and humanity, and is free of religious, political, or commercial bias. By using Saayam For All, you accept and agree to abide by these Terms in full.
 
 ### **1. Our Mission**
 
-Saayam is a humanitarian platform rooted in compassion, built entirely by volunteers and experts who believe in service to others. Our mission is to bridge the gap between people in need and those who are willing to help. The platform is inspired by the principles of selfless service, inclusivity, and technological empowerment. We aim to be a global hub where anyone can request essential assistance, and volunteers can offer their support without the expectation of compensation. Our model is not just charitable; it's transformative, as it fosters global solidarity through local action.
+Saayam For All is a humanitarian platform rooted in compassion, built entirely by volunteers and experts who believe in service to others. Our mission is to bridge the gap between people in need and those who are willing to help. The platform is inspired by the principles of selfless service, inclusivity, and technological empowerment. We aim to be a global hub where anyone can request essential assistance, and volunteers can offer their support without the expectation of compensation. Our model is not just charitable; it's transformative, as it fosters global solidarity through local action.
 
 ### **2. Eligibility**
 
-To use Saayam, individuals must be at least 18 years of age or must use the Platform under the supervision and consent of a legal guardian. This ensures that all users can engage responsibly within our system. Eligibility criteria may also apply to volunteers and organizations depending on their location, field of service, and capacity to help. By registering, you affirm that the information you provide is accurate and that you are legally permitted to use our services under your local jurisdiction.
+To use Saayam For All, individuals must be at least 18 years of age or must use the Platform under the supervision and consent of a legal guardian. This ensures that all users can engage responsibly within our system. Eligibility criteria may also apply to volunteers and organizations depending on their location, field of service, and capacity to help. By registering, you affirm that the information you provide is accurate and that you are legally permitted to use our services under your local jurisdiction.
 
 ### **3. User Roles**
 
@@ -18,7 +18,7 @@ The Platform is composed of different user roles: Requestors, Volunteers, Organi
 
 ### **4. Services Provided**
 
-Saayam acts as a connector and facilitator. We do not directly provide emergency services, professional advice, or regulated aid. Our services are delivered through a network of compassionate volunteers and charitable entities. Users should understand that while we strive to match every request with appropriate support, we cannot guarantee successful outcomes or timely responses. We are not responsible for any delays or failures caused by the availability of volunteers, local conditions, or technological limitations.
+Saayam For All acts as a connector and facilitator. We do not directly provide emergency services, professional advice, or regulated aid. Our services are delivered through a network of compassionate volunteers and charitable entities. Users should understand that while we strive to match every request with appropriate support, we cannot guarantee successful outcomes or timely responses. We are not responsible for any delays or failures caused by the availability of volunteers, local conditions, or technological limitations.
 
 ### **5. Limitations of Services**
 
@@ -34,15 +34,15 @@ We are committed to protecting your privacy. Our data policies are governed by g
 
 ### **8. Non-Discrimination**
 
-Saayam serves all individuals regardless of race, color, religion, gender, sexual orientation, age, disability, nationality, or political belief. We ask our users and volunteers to uphold these same principles. Any behavior violating this standard may lead to immediate removal from the Platform.
+Saayam For All serves all individuals regardless of race, color, religion, gender, sexual orientation, age, disability, nationality, or political belief. We ask our users and volunteers to uphold these same principles. Any behavior violating this standard may lead to immediate removal from the Platform.
 
 ### **9. Disclaimers**
 
-Saayam does not verify the professional qualifications or backgrounds of volunteers unless explicitly mentioned. Interactions between users and volunteers are based on mutual trust and good faith. While we strive for safety, we cannot ensure complete risk elimination. We disclaim liability for any physical, emotional, or material consequences arising from interactions initiated through our Platform. You are advised to exercise due diligence and take personal safety precautions during any in-person engagements.
+Saayam For All does not verify the professional qualifications or backgrounds of volunteers unless explicitly mentioned. Interactions between users and volunteers are based on mutual trust and good faith. While we strive for safety, we cannot ensure complete risk elimination. We disclaim liability for any physical, emotional, or material consequences arising from interactions initiated through our Platform. You are advised to exercise due diligence and take personal safety precautions during any in-person engagements.
 
 ### **10. Intellectual Property**
 
-All content on the Saayam Platform, including logos, icons, documents, software, and interfaces, are either owned by us or licensed for use. You may not copy, reproduce, modify, distribute, or display our content without prior written permission. User-generated content remains the property of the user, but by uploading it, you grant Saayam a license to use it to operate and promote the Platform, including across different media formats and geographic locations.
+All content on the Saayam For All Platform, including logos, icons, documents, software, and interfaces, are either owned by us or licensed for use. You may not copy, reproduce, modify, distribute, or display our content without prior written permission. User-generated content remains the property of the user, but by uploading it, you grant Saayam For All a license to use it to operate and promote the Platform, including across different media formats and geographic locations.
 
 ### **11. Indemnification**
 
@@ -50,11 +50,11 @@ By using the Platform, you agree to indemnify, defend, and hold harmless Saayam,
 
 ### **12. Modifications**
 
-Saayam may update these Terms at any time to reflect changes in our service offerings, user expectations, or legal obligations. When we make changes, we will update the "Effective Date" at the top of this page. Major updates may also be communicated via email or announcements on the Platform. Continued use of the Platform after changes are published constitutes your acceptance of the revised Terms.
+Saayam For All may update these Terms at any time to reflect changes in our service offerings, user expectations, or legal obligations. When we make changes, we will update the "Effective Date" at the top of this page. Major updates may also be communicated via email or announcements on the Platform. Continued use of the Platform after changes are published constitutes your acceptance of the revised Terms.
 
 ### **13. Termination**
 
-We reserve the right to suspend or terminate access to the Platform for any user who breaches these Terms or engages in conduct harmful to the Saayam community. Termination may occur with or without notice, and access to any user data may be revoked unless required by law. Users can also voluntarily deactivate their accounts by contacting our support team.
+We reserve the right to suspend or terminate access to the Platform for any user who breaches these Terms or engages in conduct harmful to the Saayam For All community. Termination may occur with or without notice, and access to any user data may be revoked unless required by law. Users can also voluntarily deactivate their accounts by contacting our support team.
 
 ### **14. Limitation of Liability**
 
@@ -62,7 +62,7 @@ To the fullest extent permitted by law, Saayam shall not be liable for any indir
 
 ### **15. Governing Law**
 
-These Terms are governed by the laws of the jurisdiction in which Saayam is legally registered. Users accessing the Platform from outside this jurisdiction agree to comply with all local laws. Any disputes arising from the use of our services will be resolved through arbitration or legal proceedings as appropriate, with preference for amicable resolution.
+These Terms are governed by the laws of the jurisdiction in which Saayam For All is legally registered. Users accessing the Platform from outside this jurisdiction agree to comply with all local laws. Any disputes arising from the use of our services will be resolved through arbitration or legal proceedings as appropriate, with preference for amicable resolution.
 
 ### **16. Waiver and Severability**
 
