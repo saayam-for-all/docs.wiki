@@ -79,25 +79,19 @@ We use cookies and similar technologies to enhance user experience, analyze usag
 
 Some cookies are essential for platform operation, while others help us understand how users interact with the site. We use analytics tools (like Google Analytics) for this purpose. You may opt out of non-essential cookies through your browser or third-party plugins.
 
-### **8. International Data Transfers**
-
-As an international platform, your data may be transferred and processed in countries outside your own. We ensure all international transfers comply with applicable data protection laws and safeguards.
-
-We strive to maintain the same level of data protection regardless of where your information is processed. When transferring data to countries without strong privacy protections, we implement standard contractual clauses or other legal mechanisms approved by global data protection authorities.
-
-### **9. Third-Party Links**
+### **8. Third-Party Links**
 
 Our Platform may contain links to external websites or services. We are not responsible for the privacy practices or content of those third parties. We encourage users to read the privacy policies of any linked services.
 
 We do not endorse or guarantee the safety or practices of these third-party websites. Clicking on external links is at your own discretion, and we recommend caution when sharing personal information outside of Saayam.
 
-### **10. Changes to This Privacy Policy**
+### **9. Changes to This Privacy Policy**
 
 We may update this Privacy Policy periodically. Changes will be posted with an updated "Effective Date." We encourage you to review this policy regularly to stay informed.
 
 In the case of significant changes, we may also notify users via email or in-app announcements. Continued use of the Platform following updates signifies your acceptance of the revised policy.
 
-### **11. Contact Us**
+### **10. Contact Us**
 
 If you have any questions about this Privacy Policy or our data practices, please contact us:
 📧info@SaayamForAll.org📍 Saayam for All, 3046 Rosato Ct., San Jose, California 95135.
