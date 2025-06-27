@@ -16,7 +16,7 @@ We collect personal information to connect those in need with volunteers and sup
 
 * Request and Response Records: Logs of requests made, matched volunteers, communications, and fulfillment status.
 
-We do not knowingly collect data from minors under 18 without verified parental consent. If we become aware that we have collected personal data from a child under 18 without proper authorization, we will take steps to delete that information as soon as possible.
+Saayam For All is designed primarily for adult users; however, individuals under 18 may use the Platform under the supervision and consent of a parent or legal guardian. We do not intentionally collect personal data from unsupervised minors, and we rely on users to provide truthful and accurate information regarding their age and consent status.
 
 ### **2. How We Use Your Information**
 
