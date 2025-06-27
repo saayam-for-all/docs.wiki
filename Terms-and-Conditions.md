@@ -14,7 +14,7 @@ To use Saayam For All, individuals must be at least 18 years of age or must use 
 
 ### **3. User Roles**
 
-The Platform is composed of different user roles: Beneficiaries, Volunteers, Organizations, and Admins. Each role has specific permissions and responsibilities. Beneficiaries are those who seek help in categories like food, shelter, education, and healthcare. Volunteers provide assistance based on their expertise and availability. Organizations can register to amplify their charitable reach by working through Saayam. Admins are approved personnel who maintain the platform’s safety and efficiency. Role-switching and multiple-role accounts may be allowed, provided they comply with our internal policies.
+The Platform is composed of different user roles: Beneficiaries, Volunteers, Organizations, and Admins. Each role has specific permissions and responsibilities. Beneficiaries are those who seek help in categories like food, shelter, education, and healthcare. Volunteers provide assistance based on their expertise and availability. Organizations can register to amplify their charitable reach by working through Saayam For All. Admins are approved personnel who maintain the platform’s safety and efficiency. Role-switching and multiple-role accounts may be allowed, provided they comply with our internal policies.
 
 ### **4. Services Provided**
 
@@ -22,7 +22,7 @@ Saayam For All acts as a connector and facilitator. We do not directly provide e
 
 ### **5. Limitations of Services**
 
-We are not a replacement for emergency services (e.g., police, fire, medical) and do not provide any form of licensed medical, legal, or financial advice. While we facilitate help, we do not conduct criminal background checks on volunteers or requestors unless required by law or implemented through local partner organizations. Use of our platform is at your own discretion and risk.
+We are not a replacement for emergency services (e.g., police, fire, medical) and do not provide any form of licensed medical, legal, or financial advice. While we facilitate help, we perform a basic verification process during the volunteer promotion stage to evaluate user suitability. However, this process does not constitute a formal criminal background check, and we cannot guarantee the complete accuracy or comprehensiveness of any user’s background. Users should exercise discretion and personal judgment when interacting through the platform. Use of our platform is at your own discretion and risk.
 
 ### **6. Acceptable Use**
 
