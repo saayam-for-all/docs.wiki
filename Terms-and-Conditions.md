@@ -14,7 +14,7 @@ To use Saayam For All, individuals must be at least 18 years of age or must use 
 
 ### **3. User Roles**
 
-The Platform is composed of different user roles: Requestors, Volunteers, Organizations, and Admins. Each role has specific permissions and responsibilities. Requestors are those who seek help in categories like food, shelter, education, and healthcare. Volunteers provide assistance based on their expertise and availability. Organizations can register to amplify their charitable reach by working through Saayam. Admins are approved personnel who maintain the platform’s safety and efficiency. Role-switching and multiple-role accounts may be allowed, provided they comply with our internal policies.
+The Platform is composed of different user roles: Beneficiaries, Volunteers, Organizations, and Admins. Each role has specific permissions and responsibilities. Beneficiaries are those who seek help in categories like food, shelter, education, and healthcare. Volunteers provide assistance based on their expertise and availability. Organizations can register to amplify their charitable reach by working through Saayam. Admins are approved personnel who maintain the platform’s safety and efficiency. Role-switching and multiple-role accounts may be allowed, provided they comply with our internal policies.
 
 ### **4. Services Provided**
 
