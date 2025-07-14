@@ -1,7 +1,6 @@
 Following is the proposed architecture. 
 
-![Saayam-flow-updated-Redis](https://github.com/user-attachments/assets/65a89a6c-dd99-4b8b-b74f-0408d94b5d4b)
-
+![Saayam-flow-updated-DynamoDB](https://github.com/user-attachments/assets/07cfd87f-f3df-4e6a-b85a-82ee439a1fd3)
 
 
 
