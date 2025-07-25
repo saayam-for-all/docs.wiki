@@ -1,3 +1,7 @@
+
+<img width="479" height="410" alt="image" src="https://github.com/user-attachments/assets/a71ab4e3-0ac5-4aa8-ab20-6937f37a6145" />
+
+
 **DevSecOps_Cloud_Engineering**
 
 This user group can manage IAM users, access billing, explore cost reports, work with EKS and Cloud services, and has near-admin privileges through PowerUserAccess. They can also open support cases and use Q Developer tools within AWS.
