@@ -28,4 +28,10 @@ Unfortunately, you will not receive email access by default. If email access is 
 6. **Consult Documentation** – Visit [Netlify Docs](https://docs.netlify.com) for troubleshooting guides.
 7. **Contact Support or Team Lead** – If the issue persists, escalate to your team lead or Netlify support with detailed error logs.
 
+**5. I am new to Saayam for All. Where should I begin?**
+
+1. Check the architecture https://github.com/saayam-for-all/docs/wiki/Architecture
+2. Refer https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding
+
+
 
