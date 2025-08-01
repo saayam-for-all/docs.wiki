@@ -59,4 +59,6 @@ If the request lacks sufficient details:
 
 How to create a user or assign a user in an organization: https://github.com/saayam-for-all/docs/wiki/Add-user-to-GitHub-organization
 
-How to create user in AWS and assign user group: https://github.com/saayam-for-all/docs/wiki/Create-AWS-IAM-User
+How to create a user in AWS and assign a user group: https://github.com/saayam-for-all/docs/wiki/Create-AWS-IAM-User
+
+How to create an email account in cPanel: https://github.com/saayam-for-all/docs/wiki/How-to-Create-an-Email-Account-in-cPanel
