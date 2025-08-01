@@ -6,7 +6,7 @@
 
 2. **Go to the Organization Settings**
 
-   * Click on your profile picture in the top right → choose Saaya, for All **Organization**.
+   * Click on your profile picture in the top right → choose Saayam for All **Organization**.
    * From the organization home page, click **“People”** from the top menu.
 
 3. **Invite a New Member**
