@@ -34,5 +34,9 @@ Unfortunately, you will not receive email access by default. If email access is 
 2. Refer https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding
 3. Check your team information https://github.com/saayam-for-all/docs/wiki/Teams-%E2%80%90-Team-Leads-%E2%80%90-Contact-Info
 
+**6. I am encountering an AWS issue that is not addressed in this FAQ.**
+
+Refer [AWS Docs](https://docs.aws.amazon.com/)
+
 
 
