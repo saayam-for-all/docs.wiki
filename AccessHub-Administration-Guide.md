@@ -54,3 +54,9 @@ If the request lacks sufficient details:
 
 * Always prioritize **security and documentation** during access provisioning.
 * Follow up with the **DevSecOps PM or Team Leads** for any high-priority or escalated cases.
+
+---
+
+How to create a user or assign a user in an organization: https://github.com/saayam-for-all/docs/wiki/Add-user-to-GitHub-organization
+
+How to create user in AWS and assign user group: https://github.com/saayam-for-all/docs/wiki/Create-AWS-IAM-User
