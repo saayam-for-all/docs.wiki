@@ -32,6 +32,7 @@ Unfortunately, you will not receive email access by default. If email access is 
 
 1. Check the architecture https://github.com/saayam-for-all/docs/wiki/Architecture
 2. Refer https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding
+3. Check your team information https://github.com/saayam-for-all/docs/wiki/Teams-%E2%80%90-Team-Leads-%E2%80%90-Contact-Info
 
 
 
