@@ -20,5 +20,5 @@ A requestor requests for help (similar to requesting for a car), this request wi
 
 We have the following domains: [Saayam.org](https://saayamforall.org/), [SaayamForAll.org](https://saayamforall.org/) and [SaayamForAll.com](https://saayamforall.org/). We want to go international with these well know popular words that mean "help".
 
-Our executive committee - [Rao K Bhethanabotla (Founder/President/CEO/CTO)](https://www.linkedin.com/in/raobhethanabotla/); [Ramesh Maturu, Director](https://www.linkedin.com/in/rameshmaturu/); [Naveen Sharma, Director](https://www.linkedin.com/in/nsharma2/); [Rao Panuganti, Director and Secretary](https://www.linkedin.com/in/rao-panuganti-654443/) and [Rajeshwary Jaldu, Director and Treasurer](https://www.linkedin.com/in/rajeshwary-jaldu/).
+
 
