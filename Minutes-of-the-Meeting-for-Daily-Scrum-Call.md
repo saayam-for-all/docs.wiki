@@ -15,91 +15,49 @@ This documentation supports better team collaboration, alignment, and continuous
 <details>
 <summary>Scrum Meeting - 8/13/2025</summary>
 
-1. Build & Deployment Actions
+##1. Build & Deployment Actions
 Owner: Arjun Pati
-
-Action:
-
-Configure the build action to trigger on any branch push.
-
+Action: Configure the build action to trigger on any branch push.
 Steps to execute automatically:
+-Build
+-Test
+-Run
 
-Build
-
-Test
-
-Run
-
-2. DevSecOps – Repository Access Check
+##2. DevSecOps – Repository Access Check
 Owner: DevSecOps Team
+Action: If contributors face issues while making GitHub changes, verify that they have been added to the appropriate Teams. Ensure Teams are linked to the correct repository.
 
-Action:
-
-If contributors face issues while making GitHub changes, verify that they have been added to the appropriate Teams.
-
-Ensure Teams are linked to the correct repository.
-
-3. Static Pages – Browser Language Testing
+##3. Static Pages – Browser Language Testing
 Owner: Meghana / UX Engineers
+Action: Test static pages for correct functionality when the browser language is changed.
 
-Action:
-
-Test static pages for correct functionality when the browser language is changed.
-
-4. Dashboard Mockups
+##4. Dashboard Mockups
 Owner: UX Team
+Action: Work on all 5 dashboards &Prepare mockups and present them for review.
 
-Action:
-
-Work on all 5 dashboards.
-
-Prepare mockups and present them for review.
-
-5. Product Roadmap Updates
+##5. Product Roadmap Updates
 Owner: Product Manager / Business Analyst
+Action: Update roadmap slide based on release plans and updates.
 
-Action:
+##6. MVP Participation Check
+Action: Confirm with Exes if they wish to be part of 0.8 MVP.
 
-Update roadmap slide based on release plans and updates.
+##7. Unique Error Codes
+Action: Every message in WebApp and Mobile App must have a unique error code. Mandatory for both front-end and back-end teams.
 
-6. MVP Participation Check
-Action:
+##8. Rotary Collaboration
+Owner: Samrudh Uchil $ Rishitha
+Action 1: Explore opportunities to collaborate with Rotary.
+Action 2: Contact Expansion & Work on acquiring more contacts.
 
-Confirm with Exes if they wish to be part of 0.8 MVP.
-
-7. Unique Error Codes
-Action:
-
-Every message in WebApp and Mobile App must have a unique error code.
-
-Mandatory for both front-end and back-end teams.
-
-8. Rotary Collaboration
-Owner: Samrudh Uchil
-
-Action:
-
-Explore opportunities to collaborate with Rotary.
-
-9. Contact Expansion
-Owner: Rishitha & Samruth
-
-Action:
-
-Work on acquiring more contacts.
-
-10. Static Demo for Conferences
+##9. Static Demo for Conferences
 Owner: UX Team / Rashmi / Sugandha
-
-Action:
-
-Prepare a static demo of the entire Saayam application.
-
-Use one category as an example.
-
+Action: Prepare a static demo of the entire Saayam application. Use one category as an example.
 Purpose: Presentation in conferences and upload on YouTube channel.
 
-Important Links for New Volunteers
+
+##Important Links for New Volunteers
+
 Access Hub – [Service Access Request Guidelines](https://github.com/saayam-for-all/docs/wiki/Service-Access-Request-Guidelines):
 Service Access Request Guidelines
 
