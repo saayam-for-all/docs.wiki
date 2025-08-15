@@ -14,7 +14,7 @@ This documentation supports better team collaboration, alignment, and continuous
 --- 
 <details>
 
-<summary>Meeting - 08/15/2025</summary>
+<summary> Scrum Meeting - 08/15/2025</summary>
 
 **Date & Time:** 08/15/2025 | 10:00 AM PST
 
@@ -107,11 +107,10 @@ Service Access Request Guidelines
 - Teams – Team Leads – Contact Info:
 [Teams & Contact Info](https://github.com/saayam-for-all/docs/wiki/Teams-%E2%80%90-Team-Leads-%E2%80%90-Contact-Info)
 
-
-
---- 
+</details>
 
 <details>
+
 <summary>Scrum Meeting - 5/13/2025</summary>
 
 ## Attendees:
@@ -142,12 +141,10 @@ Service Access Request Guidelines
 - Uzair Pachhapure,   Ishita Rastogi, Pranav Sasidharan are the new Product Managers
 - Business Analysts & Product Managers   are working on Writing the Use Cases
 
-
-
-
----
+</details>
 
 <details>
+
 <summary>Scrum Meeting - 4/24/2025</summary>
 
 ## Attendees:
@@ -197,9 +194,10 @@ Service Access Request Guidelines
 
 - Everyone from Saayam are requested to review the Saayam Onboarding Video ([Google Drive Link](https://drive.google.com/)) and provide feedback or suggestions for improvement.
 
---- 
+</details>
 
 <details>
+
 <summary>Scrum Meeting - 4/17/2025</summary>
 
 
@@ -249,9 +247,10 @@ Service Access Request Guidelines
 **Note:**
 "If something is free, there's usually no limitation on its usage. However, since the above activities incur costs, it is important to enforce limitations and best practices."
 
----
+</details>
 
 <details>
+
 <summary>Scrum Meeting - 4/10/2025</summary>
 
 
@@ -282,11 +281,10 @@ Marketing required at home page:
 
 Toolbar is not clearly visible at the contact page:
 
+</details>
 
-
-
-###
 <details>
+
 <summary>Scrum Meeting - 4/10/2025</summary>
 
 ### Attendees:  
