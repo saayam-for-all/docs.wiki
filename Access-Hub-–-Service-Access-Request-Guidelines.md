@@ -31,4 +31,4 @@ Access will be granted based on role-based authorization and project-specific re
 For any issues or clarifications, feel free to reach out to the DevSecOps team.
 
 
-https://forms.gle/Mg8J3fSvA7AAHVxq5
+For Access Form Link, check the Saayam For All Organization WhatsApp group description
