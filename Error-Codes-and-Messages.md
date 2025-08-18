@@ -1,15 +1,16 @@
-In Saayam For All applications - web app and mobile app - all messages - whether it is a positive or negative/error message, should have this format:
+In Saayam For All applications - web app and mobile app - all messages - whether it is a positive or negative/error message or warnings, should have this format:
 SAAYAM-<error code>:<error message>. E.g. SAAYAM-1: New help request creation is successful. Request with ID has been created.
 
-Error message: 1. Error code 2. Error message 3. How the end user can resolve this error if this is an end user error 4. If this is a server side error, who to contact to get this error fixed. E.g. SAAYAM-251: New help request creation failed. Request subject contains foul language. Please fix the language and resubmit the request.
+Error message: 1. Error code 2. Error message 3. How the end user can resolve this error if this is an end user error 4. If this is a server side error, who to contact to get this error fixed. E.g. SAAYAM-200: New help request creation failed. Request subject contains foul language. Please fix the language and resubmit the request.
 
 All end user facing messages need to support I18N (Internationalization) and L10N (Localization)
 
 We divide the error/message codes into following ranges:
 - Front end client codes e.g 0-999
   - web app codes 0-499
-    - Positive messages 0-249
-    - Negative messages 250-499
+    - Positive messages 0-199
+    - Negative messages 200-399
+    - Warning messages: 400-499
   - mobile app codes - 500 - 999
 
 - Backend messages codes e.g 1000-5000
