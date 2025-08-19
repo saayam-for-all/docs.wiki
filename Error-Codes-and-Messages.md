@@ -1,4 +1,4 @@
-In Saayam For All applications - web app and mobile app - all messages - information, warning and error messages, should have this format:
+In Saayam For All applications - web app and mobile app - all messages - informational, warning and error messages, should have this format:
 SAAYAM-<error code>:<error message>. E.g. SAAYAM-1: New help request creation is successful. Request with ID has been created.
 
 Color codes: Information messages have to be in ****GREEN****, warning messages have to be in **YELLOW/ORANGE** and error messages have to be in **RED** color
@@ -10,8 +10,8 @@ All end user facing messages need to support I18N (Internationalization) and L10
 We divide the error/message codes into following ranges:
 - Front end client codes e.g 0-999
   - web app codes 0-499
-    - Positive messages 0-199
-    - Negative messages 200-399
+    - Informational messages 0-199
+    - Error messages 200-399
     - Warning messages: 400-499
   - mobile app codes - 500 - 999
 
