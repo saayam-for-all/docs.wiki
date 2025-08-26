@@ -14,6 +14,31 @@ This documentation supports better team collaboration, alignment, and continuous
 --- 
 <details>
 
+<summary> Scrum Meeting - 08/26/2025</summary>
+
+**Date & Time:** 08/26/2025 | 10:00 AM EST  
+
+**Attendees:** Rao Bhethanabotla, Niharthi Muddada, Akshay Bhagwat, Prachi Rajesh Khopkar, Shreenithi Sivakumar, Pratik Darade, Saket Thorat  
+
+**Topics Discussed:**  
+* MVP Progress: 0.5 and 0.8 releases completed (AdSense integration).  
+* 1.0 MVP to include help categories: food, clothing, housing, education, elderly support.  
+* Product Managers/Business Analysts to finalize use cases and define additional fields (e.g., tutoring subject, dietary needs).  
+* Marketing & Outreach: Marketing repo linked to MVP board. Collaborator organizations (nonprofit/for-profit) must be identified; written permission required to display logos. Partner logos to be featured on site, including ticker format.  
+* Social Media: Wiki page to track official accounts (YouTube, LinkedIn, TikTok, Instagram, etc.). Credentials to remain with exec members. Official name: **Saayam For All**.  
+
+**Action Items:**  
+* Product Managers: Review and finalize help category use cases.  
+* Marketing Team:  
+  * Set up project board in repo.  
+  * Coordinate outreach to organizations and obtain logo permissions.  
+  * Update wiki with social media accounts.  
+* All Volunteers: Test development site features and provide feedback.  
+
+</details>
+
+<details>
+
 <summary> Scrum Meeting - 08/15/2025</summary>
 
 **Date & Time:** 08/15/2025 | 10:00 AM PST
