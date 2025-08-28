@@ -58,7 +58,7 @@ This documentation supports better team collaboration, alignment, and continuous
 - Owner: Rashmi
 - Action 1: Add a distinct box when user selects “No” in For Self field.
 Action 2: Define what fields/data from Create Request should display on dashboard.
-Action 3: Finalize notification look and feel with Volunteer Micro Services team.
+Action 3: Finalize notification look and feel, with Volunteer Micro Services team.
 
 ## 10. Create Help Request – Address Flow
 - Owner: Rashmi
