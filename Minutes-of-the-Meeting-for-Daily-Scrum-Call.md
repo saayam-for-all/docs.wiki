@@ -21,7 +21,7 @@ This documentation supports better team collaboration, alignment, and continuous
 
 **Action Items**
 
-*1. Mobile Application – Advertisements
+#1. Mobile Application – Advertisements
 - Owner: Rashmi & Mobile App Team
 - Action: Add AdMap on all pages of the mobile app. Include one ad at the bottom and one as a screen blocker, similar to the website.
 - Next Step: Check with Google for the required process related to advertisements before the release of the smartphone application (AdMob integration).
