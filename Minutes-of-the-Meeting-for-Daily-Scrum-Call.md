@@ -21,61 +21,61 @@ This documentation supports better team collaboration, alignment, and continuous
 
 **Action Items**
 
-1. Mobile Application – Advertisements
-Owner: Rashmi & Mobile App Team
-Action: Add AdMap on all pages of the mobile app. Include one ad at the bottom and one as a screen blocker, similar to the website.
-Next Step: Check with Google for the required process related to advertisements before the release of the smartphone application (AdMob integration).
+*1. Mobile Application – Advertisements
+- Owner: Rashmi & Mobile App Team
+- Action: Add AdMap on all pages of the mobile app. Include one ad at the bottom and one as a screen blocker, similar to the website.
+- Next Step: Check with Google for the required process related to advertisements before the release of the smartphone application (AdMob integration).
 
-2. Website – About the Team Page
-Owner: Rashmi
-Action: Update the About the Team page. Add new executives and clean up existing pictures for 1.0 MVP.
+*2. Website – About the Team Page
+- Owner: Rashmi
+- Action: Update the About the Team page. Add new executives and clean up existing pictures for 1.0 MVP.
 
-3. Error Codes & Messages
-Owner: Rashmi
-Action: Change the error code range to reassign more codes for both Mobile App and Web App. Ensure every message has a unique error code.
+*3. Error Codes & Messages
+- Owner: Rashmi
+- Action: Change the error code range to reassign more codes for both Mobile App and Web App. Ensure every message has a unique error code.
 
-4. Resource Bundle – Language Support
-Owner: Rashmi
-Action: Implement a resource bundle to show translated error messages to end users.
+*4. Resource Bundle – Language Support
+- Owner: Rashmi
+- Action: Implement a resource bundle to show translated error messages to end users.
 
-5. Repeatable Scripts
-Owner: Anmol & Rashmi
-Action: Pull scripts for repeatable tasks to ensure consistency across environments.
+* 5. Repeatable Scripts
+- Owner: Anmol & Rashmi
+- Action: Pull scripts for repeatable tasks to ensure consistency across environments.
 
-6. Security for Sign-In/Sign-Up
-Owner: Anmol & Rashmi
-Action: Research and validate security aspects during sign-in/sign-up, including checking location and timing correlations.
+*6. Security for Sign-In/Sign-Up
+- Owner: Anmol & Rashmi
+- Action: Research and validate security aspects during sign-in/sign-up, including checking location and timing correlations.
 
-7. Login Flow Improvement
-Owner: Rashmi
-Action: Fix login delay issue. Remove the 3-second wait and immediately show the spinning wheel during login.
+*7. Login Flow Improvement
+- Owner: Rashmi
+- Action: Fix login delay issue. Remove the 3-second wait and immediately show the spinning wheel during login.
 
-8. Requests Page – Table Format
-Owner: Koushi (with UX Engineers)
-Action: Tweak columns in the requests page (post-login). Finalize look and feel with UX team before implementation by the Web App team.
+*8. Requests Page – Table Format
+- Owner: Koushi (with UX Engineers)
+- Action: Tweak columns in the requests page (post-login). Finalize look and feel with UX team before implementation by the Web App team.
 
-9. Requests/Dashboard Enhancements
-Owner: Rashmi
-Action 1: Add a distinct box when user selects “No” in For Self field.
+*9. Requests/Dashboard Enhancements
+- Owner: Rashmi
+- Action 1: Add a distinct box when user selects “No” in For Self field.
 Action 2: Define what fields/data from Create Request should display on dashboard.
 Action 3: Finalize notification look and feel with Volunteer Micro Services team.
 
-10. Create Help Request – Address Flow
-Owner: Rashmi
-Action:
+*10. Create Help Request – Address Flow
+- Owner: Rashmi
+- Action:
 	• Ensure user’s address is saved in profile before creating new request.
 	• If address missing, navigate user to personal information page.
 	• Read-only page → no asterisk. Editable page → asterisk shown.
 	• Users can only move forward if required fields are completed; otherwise, remain on page with warning.
 	• Remove asterisk from disabled Country field in profile page.
 
-11. Profile Page – Image Upload
-Owner: Koushi
-Action: Enable new users to upload profile image. Store image in S3 and display it on login/usage of website.
+*11. Profile Page – Image Upload
+- Owner: Koushi
+- Action: Enable new users to upload profile image. Store image in S3 and display it on login/usage of website.
 
-12. Logging & Debugging Guidelines
-Owner: Dev Team, QA Team & Rashmi
-Action:
+*12. Logging & Debugging Guidelines
+- Owner: Dev Team, QA Team & Rashmi
+- Action:
 	• Do not log sensitive information (visible in browser inspect).
 	• QA to confirm via logging levels.
 	• Research dynamic debugging and debugger tools.
