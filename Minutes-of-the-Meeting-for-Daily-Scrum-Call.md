@@ -34,7 +34,7 @@ This documentation supports better team collaboration, alignment, and continuous
 
 - Before creating a help request, the system should validate if the user’s profile contains a complete address (Street, State, ZIP, etc.).
 
-If the address is missing/invalid, redirect the user to the Personal Information (Edit Mode) page with an indication that the address needs to be updated.
+- If the address is missing/invalid, redirect the user to the Personal Information (Edit Mode) page with an indication that the address needs to be updated.
 
 --- 
 
