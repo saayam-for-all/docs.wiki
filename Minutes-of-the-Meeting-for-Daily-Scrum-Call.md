@@ -11,6 +11,31 @@ This page serves as a centralized repository for key points, updates, and action
 
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
+<details>
+
+<summary> Scrum Meeting - 09/03/2025</summary>
+
+**Date & Time:** 09/03/2025 | 10:00 AM EST  
+
+**Action Items**
+
+
+**Discussion Points & Action Items**
+
+## 1. Frontend / Volunteer Microservice – Notifications
+
+- When a user logs in, the system should highlight pending notifications that the user has not read yet.
+
+## 2. Frontend / Volunteer Microservice – Profile Picture
+
+- Implement end-to-end encryption for profile picture handling including path check and storage.
+
+## 3. Volunteer Microservice & Frontend – Address Validation before Help Request
+
+- Before creating a help request, the system should validate if the user’s profile contains a complete address (Street, State, ZIP, etc.).
+
+If the address is missing/invalid, redirect the user to the Personal Information (Edit Mode) page with an indication that the address needs to be updated.
+
 --- 
 
 <details>
