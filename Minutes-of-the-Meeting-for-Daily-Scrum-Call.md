@@ -28,7 +28,7 @@ This documentation supports better team collaboration, alignment, and continuous
 
 ## 2. Frontend / Volunteer Microservice – Profile Picture
 
-- Implement end-to-end encryption for profile picture handling including path check and storage.
+- Implement end-to-end integration for profile picture handling including path check and storage.
 
 ## 3. Volunteer Microservice & Frontend – Address Validation before Help Request
 
