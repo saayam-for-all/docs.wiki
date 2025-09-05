@@ -40,7 +40,7 @@ Watch this YouTube video to understand about AWS services - https://www.youtube.
 ### Github
 * Each volunteer is responsible for setting up their own GitHub account. We do not create GitHub IDs for you. If you're unfamiliar with the process, 
 please refer to GitHub’s guide on signing up. It provides step-by-step instructions.
-* We need your Github id so that you will be added to our Github project - https://github.com/saayam-for-all. Please contact Anuraag Nathan for getting access to our Github project.
+* We need your Github id so that you will be added to our Github project - https://github.com/saayam-for-all. Please contact fill out Access Hub form for getting access to our Github project.
 * Please make sure that your github id is intuitive, your profile details are complete with your first name, last name and also a profile picture. These are important for assigning github tasks with out any mistakes.
 * Please make sure that your github id is intuitive i.e. either it should clearly indicate your name or your github profile should have your full name. If you can upload your image, that would be great too.
 * Though all our code is open source protected under general license, you need to be our Github member to contribute to our code.
