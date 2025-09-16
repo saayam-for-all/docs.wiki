@@ -13,6 +13,37 @@ This documentation supports better team collaboration, alignment, and continuous
 
 <details>
 
+<summary> Scrum Meeting - 09/16/2025 </summary>
+
+**Date & Time:** 09/16/2025 | 1:30 PM PST  
+
+**Attendees:** Rao Bhethanabotla, Akshay Bhagwat, Niharthi Muddada, Likhith Kumar Vuchooru, Nikhil Rajavarthanan, Saket Thorat, Shreya (Business Analyst).
+
+**Topics Discussed:**  
+* Importance of documenting in GitHub wiki pages over Google Docs for accessibility and security.  
+* Roles clarified between Product Managers and Business Analysts; product managers represent end-users, while BAs ensure feature completion internally.  
+* Detailed walkthrough of login page requirements: Product Managers to define requirements, UX team to design mockups, frontend to implement, backend with AWS Cognito for authentication.  
+* Identified missing features (cancel button, consistency in UI across pages, breadcrumb navigation, submit/cancel order uniformity).  
+* Discussion on user experience consistency: importance of uniform UI elements across the app.  
+* Review of *Food & Essentials* use case: hierarchical categories, need for clear subcategories (up to 5–6 levels).  
+* Emphasis on clear, unambiguous requirement writing to avoid confusion (example: food assistance should specify cooked/uncooked, in-person/remote).  
+* Importance of product managers stepping into the end-user’s shoes, ensuring clarity and usability in requirements.  
+* Collaboration strategy: Marketing and Data Engineering to jointly work on *Food Assistance* use case.  
+* Marketing concern on outreach: difficulty finding direct email contacts vs. phone calls; suggestion to use official Saayam email IDs for credibility.  
+* Action to leverage MetaEA tool for quick identification of potential collaborators (e.g., Second Harvest, Martha’s Kitchen).  
+
+**Action Items:**  
+* Akshay & Niharthi to update and align use case documentation format and template by Thursday’s Product Managers meeting.  
+* Product Managers to define additional fields (e.g., dietary restrictions) using lists/dropdowns in wiki pages.  
+* Saket to continue outreach to collaborators using lists (received from Aryan & Manoj) and document in tracker.  
+* DevSecOps team to provide Saayam official email IDs for outreach.  
+* Marketing & Data Engineering teams to coordinate on *Food Assistance* collaborator outreach.  
+* Product Managers and Business Analysts to review and standardize requirement formats across all categories.  
+
+</details>
+
+<details>
+
 <summary> Scrum Meeting - 09/03/2025</summary>
 
 **Date & Time:** 09/03/2025 | 10:00 AM EST  
@@ -36,7 +67,7 @@ This documentation supports better team collaboration, alignment, and continuous
 
 - If the address is missing/invalid, redirect the user to the Personal Information (Edit Mode) page with an indication that the address needs to be updated.
 
---- 
+</details>
 
 <details>
 
@@ -106,7 +137,7 @@ Action 3: Finalize notification look and feel, with Volunteer Micro Services tea
 	• Research dynamic debugging and debugger tools.
 	• Follow OWASP Top 10 guidelines. - https://owasp.org/www-project-top-ten/
 
-----
+</details>
 
 <details>
 
