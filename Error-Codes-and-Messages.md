@@ -11,8 +11,8 @@ We divide the error/message codes into following ranges:
 - Front end client codes e.g 0-5999
   - web app codes 0-2999
     - Informational messages 0-999
-    - Error messages 1000-1999
-    - Warning messages: 2000-2999
+    - Warning messages 1000-1999
+    - Error messages: 2000-2999
   - mobile app codes - 3000 - 5999
 
 - Backend messages codes e.g 6000-9999
