@@ -30,6 +30,11 @@ This user group has access to Amazon Q development tools, full and read-only per
 
 This user group has permissions to manage EKS clusters, compute, and storage, access Amazon Q developer tools, perform security audits, handle support cases, and manage network resources. All permissions are confined to us-east-1 and eu-west-1 regions.
 
+
+**Temporary IAM Group**
+
+This user group can manage IAM users and needs to be assigned to people who can help with Access provisioning.
+
 **Dev_Cognito_Engineering**
 
 This user group has read-only access to Amazon Cognito, allowing them to view user pool and identity details. All actions are restricted to us-east-1 and eu-west-1 regions only.
