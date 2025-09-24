@@ -12,6 +12,35 @@ This page serves as a centralized repository for key points, updates, and action
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
 <details>
+<summary> Scrum Meeting - 09/23/2025 </summary>
+
+**Date & Time:** 09/23/2025 | 01:00 PM EST  
+
+**Attendees:** Rao Bhethanabotla, Akshay Bhagwat, Divyaraj Singh Nirwan, Likhith Kumar Vuchooru, Nikhil Rajavarthanan, Raj (iPhone), S Nikita, Subhash, Sudhisha Palle, Saket Thorat  
+
+**Topics Discussed:**  
+* **Social Media & Credentials:** Need to maintain official account URLs in the wiki; credentials to be managed securely by designated leads. Usernames/passwords must not be posted in shared docs.  
+* **Digital ID Cards:** Reviewed Pranitha’s draft. Suggestions: include organization mottos, ensure company name is visible, and keep design one-sided for digital use. Cards to be distributed in PDF format, with future option to explore QR/NFC sharing at conferences. Meghana may need one for IIT conference.  
+* **Volunteer Promotion Flow:** Four-step wizard (terms acceptance, ID upload, skills, availability). Need for a volunteer table to track step-by-step progress and allow users to resume. Verification required before final promotion; HR team or third-party service to validate IDs.  
+* **Database Design:** Separate volunteer table preferred for efficiency. Option to use triggers for location updates and to track journey status. Volunteers promoted only after HR verification.  
+* **Location Tracking:** Volunteers’ locations to be updated every 5 minutes to match with in-person requests. User login locations may also be tracked for fraud detection (e.g., multiple logins from different countries/devices).  
+* **Generative AI:** Team applying LLMs to classify help requests and enrich dashboards. Example: predicting “food assistance” when user writes “vegetarian food.” Also integrating with Grok for request detail enrichment.  
+* **UI/UX Consistency:** Inconsistencies identified (e.g., signup collects phone + email, but login allows email only). Need consistent error/warning/information formats and icons across all pages.  
+
+**Action Items:**  
+* Marketing/Design: Finalize digital ID card template with mottos, company name, and QR option.  
+* Product Managers/BAs:  
+  * Review and document volunteer wizard requirements clearly.  
+  * Standardize field usage and error/warning message formats across pages.  
+* Dev/DB Team:  
+  * Implement volunteer table to track promotion journey.  
+  * Configure location tracking for volunteers (5-minute frequency).  
+* HR Team: Verify uploaded IDs before promoting volunteers.  
+* Generative AI Team: Refine categorization model and integrate external data enrichment.  
+
+</details>
+
+<details>
 
 <summary> Scrum Meeting - 09/16/2025 </summary>
 
@@ -35,7 +64,7 @@ This documentation supports better team collaboration, alignment, and continuous
 **Action Items:**  
 * Akshay & Niharthi to update and align use case documentation format and template by Thursday’s Product Managers meeting.  
 * Product Managers to define additional fields (e.g., dietary restrictions) using lists/dropdowns in wiki pages.  
-* Saket to continue outreach to collaborators using lists (received from Aryan & Manoj) and document in tracker.  
+* Marketing to continue outreach to collaborators using lists (received from Aryan & Manoj) and document in tracker.  
 * DevSecOps team to provide Saayam official email IDs for outreach.  
 * Marketing & Data Engineering teams to coordinate on *Food Assistance* collaborator outreach.  
 * Product Managers and Business Analysts to review and standardize requirement formats across all categories.  
