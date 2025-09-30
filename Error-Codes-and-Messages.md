@@ -10,7 +10,7 @@ All end user facing messages need to support I18N (Internationalization) and L10
 We divide the error/message codes into following ranges:
 - Front end client codes e.g 0-5999
   - web app codes 0-2999
-    - Informational messages 0-999
+    - Informational messages 1-999
     - Warning messages 1000-1999
     - Error messages: 2000-2999
   - mobile app codes - 3000 - 5999
