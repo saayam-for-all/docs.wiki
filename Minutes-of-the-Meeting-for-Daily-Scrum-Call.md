@@ -12,6 +12,31 @@ This page serves as a centralized repository for key points, updates, and action
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
 <details>
+<summary> Scrum Meeting - 09/30/2025 </summary>
+
+**Date & Time:** 09/30/2025 | 01:00 PM EST  
+
+**Attendees:** Rao Bhethanabotla, Pradumna Patki, Abhay Suresh Patil, Allen Mathews, Ashirwad Srivastava, Divyaraj Singh Nirwan, Gopal Raj Suresh Dummugudupu, Nikhil Rajavarthanan, Panth Patel, Prashanna Prasai, Pruthvish Reddy, Rishab Muzhangathu, Rithvik M N, Sparsha, Subhash, Sylvester Rodrigues, Saket Thorat  
+
+**Topics Discussed:**  
+* **MVP Planning:** PMs to document key pages and responsible owners for 1.0 and 1.2 releases.  
+* **Page Ownership Table:** Each page must list PM, BA, QA, UX, and Dev contacts; reference layout from DevSecOps Dashboard.  
+* **UI/UX Consistency:** Uniform error, warning, and info message formats required; add “All fields mandatory” note on signup.  
+* **Mobile & QA:** Majority of users on mobile; QA to test Android/iOS across major browsers.  
+* **Localization:** MVP supports 10 languages; identify native speakers per language for UI validation. Explore adding Arabic and Urdu later.  
+* **GDPR Compliance:** Ensure PII handling meets EU standards; data hosted in AWS Ireland (EU) and Virginia (US).  
+* **AI Tools:** Encouraged use of Gemini and Meta AI for drafting, communication, and documentation.  
+
+**Action Items:**  
+* PMs/BAs: Build MVP Page Ownership Table; finalize message formats per page.  
+* QA: Create mobile test matrix and multilingual checks.  
+* UX: Add mandatory field note and align message display.  
+* Localization Leads: Assign native speakers for each supported language.  
+* DevSecOps: Align wiki dashboard visuals with DevSecOps template.  
+
+</details>
+
+<details>
 <summary> Scrum Meeting - 09/23/2025 </summary>
 
 **Date & Time:** 09/23/2025 | 01:00 PM EST  
