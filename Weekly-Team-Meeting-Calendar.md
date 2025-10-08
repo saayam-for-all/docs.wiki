@@ -1,10 +1,10 @@
-# 🗓️ Team Meetings Schedule (PST)
+## Team Meetings Schedule (PST)
 
 This page provides a consolidated hourly view of all team-level meetings from **9 AM PST onward**.  
 Rows represent days of the week, and columns represent hourly slots.  
 Each cell can include the meeting name, responsible team, and (optionally) the Zoom link from the **Org / Org1** groups.
 
-> 💡 Tip: If you’re free in any hour slot, feel free to join other teams’ meetings to stay aligned!
+> Tip: If you’re free in any hour slot, feel free to join other teams’ meetings to stay aligned!
 
 ---
 
