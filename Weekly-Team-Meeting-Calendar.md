@@ -15,7 +15,7 @@
 | Day / Time (PST) | 9 AM | 10 AM | 11 AM | 12 PM | 1 PM | 2 PM | 3 PM | 4 PM | 5 PM |
 |------------------:|:-----|:------|:------|:------|:-----|:-----|:-----|:-----|:-----|
 | **Monday**    | Dev Team Sync<br>[Zoom Link](#) | QA Stand-up<br>[Zoom Link](#) | – | - | – | – | – | Project Management Weekly Meeting<br>[Zoom Link](https://us05web.zoom.us/j/83949963924?pwd=zErc8ausJFqWLlysECmb3uQCWMQ5Ua.1)| – |
-| **Tuesday**   | AI/ML Review<br>[Zoom Link](#) | UX Handoff<br>[Zoom Link](#) | – | – | – | – | – | – | – |
+| **Tuesday**   | AI/ML Review<br>[Zoom Link](#) | UX Handoff<br>[Zoom Link](#) | – | – | – | – | – | Geo Spatial Team<br>[https://us04web.zoom.us/j/77335591117?pwd=X4sUW2sLRterRdWEFkwTt54DwCd1On.1] (#) | – |
 | **Wednesday** | – | Engineering Huddle<br>[Zoom Link](#) | Data/Analytics Sync<br>[Zoom Link](#) | – | – | – | – | – | – |
 | **Thursday**  | Infra/Cloud Meeting<br>[Zoom Link](#) | Product Council<br>[Zoom Link](#) | – | – | – | – | – | – | – |
 | **Friday**    | PM Retrospective<br>[Zoom Link](#) | Volunteer Coordination<br>[Zoom Link](#) | – | – | – | – | – | – | – |
