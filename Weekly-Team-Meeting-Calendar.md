@@ -8,10 +8,10 @@
 
 | Day / Time (PST) | 9 AM | 10 AM | 11 AM | 12 PM | 1 PM | 2 PM | 3 PM | 4 PM | 5 PM |
 |------------------:|:-----|:------|:------|:------|:-----|:-----|:-----|:-----|:-----|
-| **Monday**    | Dev Team Sync<br>(#) | Rao's Daily Scrum Meeting | – | - | – | – | – | Project Management Weekly Meeting | – |
-| **Tuesday**   | AI/ML Review<br>(#) | Rao's Daily Scrum Meeting | – | – | – | – | – | Geo Spatial Team<br> | – |
-| **Wednesday** | – | Rao's Daily Scrum Meeting | Data/Analytics Sync<br>(#) | – | – | – | – | – | – |
+| **Monday**    | Dev Team Sync<br> | Rao's Daily Scrum Meeting | – | - | – | – | – | Project Management Weekly Meeting | – |
+| **Tuesday**   | AI/ML Review<br> | Rao's Daily Scrum Meeting | – | – | – | – | – | Geo Spatial Team<br> | – |
+| **Wednesday** | – | Rao's Daily Scrum Meeting | Data/Analytics Sync<br> | – | – | – | – | – | – |
 | **Thursday**  | Infra/Cloud Meeting<br>(#) | Rao's Daily Scrum Meeting | – | – | – | – | – |DevSecOps weekly meeting| – |
-| **Friday**    | PM Retrospective<br>(#) | Rao's Daily Scrum Meeting | – | – | – | – | – | – | – |
+| **Friday**    | PM Retrospective<br> | Rao's Daily Scrum Meeting | – | – | – | – | – | – | – |
 
 ---
