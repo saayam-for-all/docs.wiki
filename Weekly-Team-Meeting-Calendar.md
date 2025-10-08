@@ -10,7 +10,7 @@
 |------------------:|:-----|:------|:------|:------|:-----|:-----|:-----|:-----|:-----|
 | **Monday**    | Dev Team Sync<br> | Rao's Daily Scrum Meeting | – | - | – | – | – | Project Management Weekly Meeting | – |
 | **Tuesday**   | AI/ML Review<br> | Rao's Daily Scrum Meeting | – | – | – | – | – | Geo Spatial Team<br> | – |
-| **Wednesday** | – | Rao's Daily Scrum Meeting | Data/Analytics Sync<br> | – | – | – | – | – | – |
+| **Wednesday** | – | Rao's Daily Scrum Meeting | Data/Analytics Sync<br> | – | – | Generative-AI/ML Weekly Meeting | – | – | – |
 | **Thursday**  | Infra/Cloud Meeting<br> | Rao's Daily Scrum Meeting | – | – | – | – | – |DevSecOps weekly meeting| – |
 | **Friday**    | PM Retrospective<br> | Rao's Daily Scrum Meeting | – | – | – | – | – | – | – |
 
