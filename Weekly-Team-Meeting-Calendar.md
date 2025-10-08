@@ -11,7 +11,7 @@
 | **Monday**    | Dev Team Sync<br>[Zoom Link](#) | Rao's Daily Scrum Meeting | – | - | – | – | – | Project Management Weekly Meeting | – |
 | **Tuesday**   | AI/ML Review<br>[Zoom Link](#) | Rao's Daily Scrum Meeting | – | – | – | – | – | Geo Spatial Team<br>[Zoom Link](https://us04web.zoom.us/j/77335591117?pwd=X4sUW2sLRterRdWEFkwTt54DwCd1On.1) | – |
 | **Wednesday** | – | Rao's Daily Scrum Meeting | Data/Analytics Sync<br>[Zoom Link](#) | – | – | – | – | – | – |
-| **Thursday**  | Infra/Cloud Meeting<br>[Zoom Link](#) | Rao's Daily Scrum Meeting | – | – | – | – | – | – | – |
+| **Thursday**  | Infra/Cloud Meeting<br>[Zoom Link](#) | Rao's Daily Scrum Meeting | – | – | – | – | – |DevSecOps weekly meeting| – |
 | **Friday**    | PM Retrospective<br>[Zoom Link](#) | Rao's Daily Scrum Meeting | – | – | – | – | – | – | – |
 
 ---
