@@ -2,6 +2,7 @@
 
 ## This page provides a consolidated hourly view of all team-level meetings from **9 AM PST onward**.  
 
+> The meeting links will be available in respective team WhatsApp Group Description.
 
 ---
 
