@@ -14,7 +14,7 @@
 
 | Day / Time (PST) | 9 AM | 10 AM | 11 AM | 12 PM | 1 PM | 2 PM | 3 PM | 4 PM | 5 PM |
 |------------------:|:-----|:------|:------|:------|:-----|:-----|:-----|:-----|:-----|
-| **Monday**    | Dev Team Sync<br>[Zoom Link](#) | QA Stand-up<br>[Zoom Link](#) | – | PMO Weekly<br>[Zoom Link](https://us05web.zoom.us/j/83949963924?pwd=zErc8ausJFqWLlysECmb3uQCWMQ5Ua.1) | – | – | – | – | – |
+| **Monday**    | Dev Team Sync<br>[Zoom Link](#) | QA Stand-up<br>[Zoom Link](#) | – | - | – | – | – | PMO Weekly<br>[Zoom Link](https://us05web.zoom.us/j/83949963924?pwd=zErc8ausJFqWLlysECmb3uQCWMQ5Ua.1)| – |
 | **Tuesday**   | AI/ML Review<br>[Zoom Link](#) | UX Handoff<br>[Zoom Link](#) | – | – | – | – | – | – | – |
 | **Wednesday** | – | Engineering Huddle<br>[Zoom Link](#) | Data/Analytics Sync<br>[Zoom Link](#) | – | – | – | – | – | – |
 | **Thursday**  | Infra/Cloud Meeting<br>[Zoom Link](#) | Product Council<br>[Zoom Link](#) | – | – | – | – | – | – | – |
