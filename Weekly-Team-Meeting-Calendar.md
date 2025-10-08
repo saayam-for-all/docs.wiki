@@ -1,3 +1,13 @@
+## 🔁 Daily Scrum Call (10 AM PST)
+
+**Topic:** Saayam Daily Scrum Meeting  
+**Organizer:** Rao  
+**Time:** Daily at **10:00 AM PST**  
+**Zoom Link:** [Join Meeting](https://us05web.zoom.us/j/86024589229?pwd=DYbZocuPwHyq5voy7Lbheo0Hg4qWyE.1)
+
+> 📅 Please make sure to join the daily scrum call on time.  
+> This meeting helps synchronize updates across all teams before the day begins.
+
 ## Team Meetings Schedule (PST)
 
 ## This page provides a consolidated hourly view of all team-level meetings from **9 AM PST onward**.  
