@@ -11,7 +11,7 @@
 | **Monday**    | Dev Team Sync<br> | Rao's Daily Scrum Meeting | – | - | WebApp Weekly Meeting | – | Project Management Weekly Meeting| - | RDBMS Weekly Meeting| - |
 | **Tuesday**   | AI/ML Review<br> | Rao's Daily Scrum Meeting | – | – | – | - | UX Weekly Meeting| - | Geo Spatial Weekly Meeting | - |
 | **Wednesday** | – | Rao's Daily Scrum Meeting | Data/Analytics Sync<br> | – | – | - | Generative-AI/ML Weekly Meeting | - | – | - |
-| **Thursday**  | Infra/Cloud Meeting<br> | Rao's Daily Scrum Meeting | – | – | – | – | – | - | DevSecOps Weekly Meeting| - |
+| **Thursday**  | Infra/Cloud Meeting<br> | Rao's Daily Scrum Meeting | – | – | – | – | Product Management Weekly Meeting | - | DevSecOps Weekly Meeting| - |
 | **Friday**    | PM Retrospective<br> | Rao's Daily Scrum Meeting | – | QA Weekly Meeting| – | – | – | – | – | - |
 
 ---
