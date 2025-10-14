@@ -39,17 +39,17 @@ For choosing supported languages we used a table, shown in the [List of language
 
 Note, that in this step we don't support right to left languages like Arabic and Hebrew. The reason is that supporting right to left languages will require CSS changing in all our pages. We will need to implement the CSS property called [direction](https://developer.mozilla.org/en-US/docs/Web/CSS/direction).
 
-| Language                                            | Locale | Total speakers |
-| --------------------------------------------------- | ------ | -------------- |
-| English                                             | en_US  | 1.515 billion  |
-| Mandarin Chinese                                    | zh-CN  | 1.140 billion  |
-| Hindi                                               | hi_IN  |   609 million  |
-| Spanish                                             | es-ES  |   560 million  |
-| French                                              | fr-FR  |   312 million  |
-| Arabic                                              | ar_SA  |   280 million  |
-| Bengali                                             | bn-BD  |   278 million  |
-| Portuguese                                          | pt-PT  |   264 million  |
-| Russian                                             | ru-RU  |   255 million  |
-| Urdu                                                | ur_PK  |   230 million  |
-| German                                              | de-DE  |   134 million  |
-| Telugu                                              | te-IN  |    96 million  |
+|S. No. | Language                                            | Locale | Total speakers |
+| ----- | --------------------------------------------------- | ------ | -------------- |
+|   1.  | English                                             | en_US  | 1.515 billion  |
+|   2.  | Mandarin Chinese                                    | zh-CN  | 1.140 billion  |
+|   3.  | Hindi                                               | hi_IN  |   609 million  |
+|   4.  | Spanish                                             | es-ES  |   560 million  |
+|   5.  | French                                              | fr-FR  |   312 million  |
+|   6.  | Arabic                                              | ar_SA  |   280 million  |
+|   7.  | Bengali                                             | bn-BD  |   278 million  |
+|   8.  | Portuguese                                          | pt-PT  |   264 million  |
+|   9.  | Russian                                             | ru-RU  |   255 million  |
+|  10.  | Urdu                                                | ur_PK  |   230 million  |
+|  11.  | German                                              | de-DE  |   134 million  |
+|  12.  | Telugu                                              | te-IN  |    96 million  |
