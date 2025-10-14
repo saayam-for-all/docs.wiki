@@ -32,7 +32,7 @@ As an exception, only the Web app code will go to the public buckets of the Virg
 - Remove trailing spaces
 - Spaces within ES6 import braces
 
-### Languages Supported
+### Languages Supported in 1.0 MVP
 Our application is multilingual.
 We are supporting the ten most popular languages.
 For choosing supported languages we used a table, shown in the [List of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers) page on Wikipedia.
