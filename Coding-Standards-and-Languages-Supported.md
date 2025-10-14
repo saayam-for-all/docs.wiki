@@ -46,8 +46,10 @@ Note, that in this step we don't support right to left languages like Arabic and
 | Hindi                                               | hi_IN  |   609 million  |
 | Spanish                                             | es-ES  |   560 million  |
 | French                                              | fr-FR  |   312 million  |
+| Arabic                                              | ar_SA  |   280 million  |
 | Bengali                                             | bn-BD  |   278 million  |
 | Portuguese                                          | pt-PT  |   264 million  |
 | Russian                                             | ru-RU  |   255 million  |
+| Urdu                                                | ur_PK  |   230 million  |
 | German                                              | de-DE  |   134 million  |
 | Telugu                                              | te-IN  |    96 million  |
