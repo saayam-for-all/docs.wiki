@@ -12,6 +12,40 @@ This page serves as a centralized repository for key points, updates, and action
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
 <details>
+<summary> Scrum Meeting - 10/14/2025 </summary>
+
+**Date & Time:** 10/14/2025 | 01:00 PM EST  
+
+**Attendees:** Rao Bhethanabotla, Aakash Bhanushali, Abhay Patil, Abhiroop Somisetty, Akshay Bhagwat, Bharghav Mylavarapu, Divyaraj Singh Nirwan, Foram Raiyani, Hari Bolla, Kulnal Gulati, Lalith Kumar Dabilpuram, Monika Dhukia, Nikhil Rajavarthanan, Priyanka Tiwari, Parth Deshmukh, Pavani, Pranai,  Rithvik Mysore Narasimhamurthy, Shyami Govind, Snidhi Reddy Gudoor, Veda Sahaja Bandi, Virat Sharma, and Saket Thorat  
+
+**Topics Discussed:**  
+* **Volunteer Introductions:** New volunteers from data analytics, HR, and marketing shared brief intros; orientation on GitHub wiki structure and project expectations.  
+* **Naming & Professional Identity:** Discussion on owning full legal names professionally; Rao advised keeping proper Zoom/LinkedIn display names and avoiding abbreviations.  
+* **Resume & ATS Awareness:** Explained how Applicant Tracking Systems (ATS) scan resumes using conditional logic; importance of clear formatting, keyword optimization, and truthful visa information.  
+* **Open Source Orientation:** Walkthrough of GitHub repositories (`docs`, `architecture`, `webapp`, `volunteer-service`); all contributors must understand wiki navigation and documentation editing.  
+* **Programmatic Roles:**  
+  * Frontend – React & React Native.  
+  * Backend – Java (requests/volunteer) and Python (communications, data, ML).  
+  * Database – Aurora PostgreSQL.  
+  * Cloud Services – AWS Cognito, API Gateway, S3, and DevSecOps setup.  
+  * Goal: MVP 1.0 release by **Dec 31, 2025**.  
+* **Non-Programmatic Roles:** Overview of Product Managers, Business Analysts, Project Managers, and Marketing/Finance teams. Each BA/PM acts as an end-user representative responsible for usability and requirement clarity.  
+* **UI/UX Alignment:** Example shared on *Sign In → Login* mismatch; PMs/BAs to verify page headers and link names for user consistency.  
+* **Language & Accessibility:** Application now supports **12 languages**, including Arabic and Urdu. Introduced accessibility standards — **Material Design**, **WCAG compliance**, and acronyms **I18N**, **L10N**, **A11Y**.  
+* **Agile Frameworks:** Explained Agile as *“iterative development”*; difference between Scrum (sprint-based) and Kanban (continuous flow). Saayam currently follows the **Kanban approach**.  
+* **Marketing & Outreach:** Volunteers encouraged to join marketing team for social media presence, donor outreach, and fundraising efforts.  
+* **Career Advice:** Rao emphasized practical learning, certifications (AWS/Azure/GCP), and resume improvements for employability.  
+
+**Action Items:**  
+* Product Managers/BAs: Verify UI labels, create/update page ownership table, and maintain consistency in link-to-page mapping.  
+* Dev/Backend: Finalize volunteer and request microservices; maintain AWS configurations.  
+* QA/UX: Ensure accessibility compliance (color contrast, ARIA labels, mandatory fields).  
+* Localization Leads: Add Arabic and Urdu entries, assign native language reviewers.  
+* All Volunteers: Register on the dev app, test features, and update respective wiki pages.  
+
+</details>
+
+<details>
 <summary> Scrum Meeting - 09/30/2025 </summary>
 
 **Date & Time:** 09/30/2025 | 01:00 PM EST  
