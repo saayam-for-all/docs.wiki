@@ -8,7 +8,7 @@
 
 | Day / Time (PST) | 9 AM | 10 AM | 11 AM |11.30 AM | 12 PM | 1 PM | 2 PM | 3 PM | 4 PM | 5 PM |
 |-----------------:|:-----|:------|:------|:--------|:------|:-----|:-----|:-----|:-----|:-----|
-| **Monday**    | - | Rao's Daily Scrum Meeting | – | - | WebApp Weekly Meeting | – | Project Management Weekly Meeting| - | RDBMS Weekly Meeting| - |
+| **Monday**    | - | Rao's Daily Scrum Meeting | – | - | - | WebApp/FronEnd Weekly Meeting (1:30 p.m.) | Project Management Weekly Meeting| - | RDBMS Weekly Meeting| - |
 | **Tuesday**   | - | Rao's Daily Scrum Meeting | – | – | – | - | UX Weekly Meeting| - | Geo Spatial Weekly Meeting | - |
 | **Wednesday** | – | Rao's Daily Scrum Meeting | - | – | – | Bkend-Request Weekly Meeting | Generative-AI/ML Weekly Meeting | Security Team Weekly Meeting | Bkend-Volunteer Volunteer Micro Weekly Meeting | - |
 | **Thursday**  | - | Rao's Daily Scrum Meeting | – | – | Mobile App Team meeting | - | Product Management Weekly Meeting | - | DevSecOps Weekly Meeting| - |
