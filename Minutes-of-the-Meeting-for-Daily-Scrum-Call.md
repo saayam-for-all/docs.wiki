@@ -30,7 +30,32 @@ This documentation supports better team collaboration, alignment, and continuous
 * **Rao’s LinkedIn/analytics visibility:** project will be watched by industry peers — quality matters.  
 
 **Action Items:**  
-* 
+* **Replace the term “voluntary organization” with “organization” everywhere in the UI, documentation, and presentations.
+* **Rename AWS AppConfig to a more suitable name such as parameters form or equivalent configuration method.
+* **Create a central error code table in the web app wiki, including code, message type, English message, and example usage.
+* **Display error numbers/codes in the UI for all information, warning, and error messages.
+* **Maintain consistent sign-in/login terminology across all navigation links and page headers.
+* **Add Razorpay logo and ensure it is properly aligned and visually consistent with PayPal and Stripe options.
+* **Center-align the Razorpay button when it’s the only payment option on the page.
+* **Correct text casing on payment-related headings (e.g., “Make a Donation”).
+* **Conduct a UI visual audit to ensure proper alignment, spacing, capitalization, and consistency across all pages.
+* **Create a translators group and list translator names on product pages and resource bundles for all supported languages.
+* **Recruit native speakers for translations to ensure colloquial, user-friendly language.
+* **Add translator ownership and supported languages to the product wiki.
+* **Use ElastiCache for caching enumerations to reduce database read load.
+* **Ensure each microservice uses separate database credentials to monitor read/write capacity.
+* **Implement monitoring for database read and write usage across microservices.
+* **Ensure enumerations and status values are exposed correctly via the API Gateway and mapped to localized UI text.
+* **Standardize six request statuses (Created, Matching Volunteer, Managed, Resolved, Cancelled, Deleted) and localize them.
+* **Assign category leads (e.g., Food & Essentials, Clothing Assistance, etc.) and document ownership.
+* **Track all project tasks and deliverables through GitHub issues with assigned owners and due dates.
+* **Include translator details, error code reference, and supported language list in the project wiki.
+* **Document naming conventions for all code identifiers (e.g., SAAYAM-200 format).
+* **Add a note in the wiki clarifying that organizations can be both for-profit and non-profit.
+* **Ensure UX consistency for icons and message display (info, warning, error).
+* **Conduct a full product demo walkthrough before next review session.
+* **Maintain high-quality standards for UI and resilience, emphasizing production-readiness and recovery planning.
+* **Ensure analytics and external visibility are properly tracked (LinkedIn, corporate observers).
 
 </details>
 
