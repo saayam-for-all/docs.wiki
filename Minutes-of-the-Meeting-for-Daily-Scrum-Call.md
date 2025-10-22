@@ -19,11 +19,8 @@ This documentation supports better team collaboration, alignment, and continuous
 **Attendees:** Rao Bhethanabotla, Aaryan Wagh, Vidhi Upadhyay, Harsh, Pallavi Chitrada, Anmol Bhatta, Mary Ritika, Sharanya Gowda, Priyanka Tiwari, Prathamesh  , LikithKumar, Bhargav Mylavarapu
 
 **Topics Discussed:**  
-* **Business model & actors
-
-Monetization via ads and commissions.
-
-Defined actors: Beneficiaries (requesters), Organizations (explicitly includes for-profit and non-profit — replace “voluntary organization” everywhere), Volunteers, Donors.
+* **Business model & actors:** Monetization via ads and commissions.
+  ** Defined actors: Beneficiaries (requesters), Organizations (explicitly includes for-profit and non-profit — replace “voluntary organization” everywhere), Volunteers, Donors.
 
 Razorpay / Payments UI
 
