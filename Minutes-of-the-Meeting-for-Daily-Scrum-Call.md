@@ -12,6 +12,75 @@ This page serves as a centralized repository for key points, updates, and action
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
 <details>
+<summary> Scrum Meeting - 10/22/2025 </summary>
+
+**Date & Time:** 10/22/2025 | 01:00 PM EST  
+
+**Attendees:** Rao Bhethanabotla, Aaryan Wagh, Vidhi Upadhyay, Harsh, Pallavi Chitrada, Anmol Bhatta, Mary Ritika, Sharanya Gowda, Priyanka Tiwari, Prathamesh  , LikithKumar, Bhargav Mylavarapu
+
+**Topics Discussed:**  
+* **Business model & actors
+
+Monetization via ads and commissions.
+
+Defined actors: Beneficiaries (requesters), Organizations (explicitly includes for-profit and non-profit — replace “voluntary organization” everywhere), Volunteers, Donors.
+
+Razorpay / Payments UI
+
+Razorpay demo was simulated. Logo missing; alignment problems vs PayPal/Stripe.
+
+Recommendation: center-align single-row payment options and ensure consistent logos and text casing (e.g., “Make a Donation”).
+
+Error message / code framework
+
+Standardize information/warning/error codes (goal: globally recognizable codes like “SAAYAM-200”).
+
+Codes must be constant across 12 supported languages; messages localized.
+
+Maintain a wiki table of codes so search engines and users can find them.
+
+Localization / Translators
+
+Need native speakers to produce colloquial, user-friendly translations rather than literal Google Translate results.
+
+Create and surface a translators group (Swayam Translators) in product pages and resource bundles.
+
+Authentication & Security
+
+Cognito used for auth; educate users about weak passwords and dark web risks.
+
+Emphasize security hygiene and monitoring.
+
+Architecture & Performance
+
+Dashboard data rendered from API Gateway → microservices (request, volunteer, etc.).
+
+Use ElastiCache for enumerations/caching to avoid hitting DB for reads.
+
+Microservices must have separate DB credentials to monitor read/write capacity per service.
+
+Delegation & Task Management
+
+Assign leads for categories (Food & Essentials, Clothing Assistance, etc.). Use GitHub for task tracking and assignees.
+
+Rao emphasized delegation as a leadership skill.
+
+Quality & Reliability
+
+Maintain high UX standards and disaster-recovery readiness (Amazon outage example).
+
+Rao’s LinkedIn/analytics visibility: project will be watched by industry peers — quality matters.  
+
+**Action Items:**  
+* Product Managers/BAs: Verify UI labels, create/update page ownership table, and maintain consistency in link-to-page mapping.  
+* Dev/Backend: Finalize volunteer and request microservices; maintain AWS configurations.  
+* QA/UX: Ensure accessibility compliance (color contrast, ARIA labels, mandatory fields).  
+* Localization Leads: Add Arabic and Urdu entries, assign native language reviewers.  
+* All Volunteers: Register on the dev app, test features, and update respective wiki pages.  
+
+</details>
+
+<details>
 <summary> Scrum Meeting - 10/14/2025 </summary>
 
 **Date & Time:** 10/14/2025 | 01:00 PM EST  
