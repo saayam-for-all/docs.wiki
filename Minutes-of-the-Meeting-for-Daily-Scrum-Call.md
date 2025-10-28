@@ -12,6 +12,51 @@ This page serves as a centralized repository for key points, updates, and action
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
 <details>
+<summary> Scrum Meeting - 10/28/2025 </summary>
+
+**Date & Time:** 10/28/2025 | 01:00 PM EST  
+
+**Attendees:** Rao Bhethanabotla, Priyanka Tiwari, Sudhisha Palle, Achyuth Kumar Miryala, Anuhya Mandava, Arjun Rai, Astha Sharma, Bhargav Mylavarapu, Divyaraj Singh Nirwan, Jemin Miyani, Kaki Bhavana Shree, Likhith Kumar Vuchooru, Pradumna Patki, Priyanka M, Rithika Mary, Shambhavi Satish Patil, Sriya Avirneni, Teja Vadapalli, Ushasree Perakalapudi, Vedant Brahmbhatt, Saket Thorat  
+
+**Topics Discussed:**  
+* **Marketing Collaboration:**  
+  * Need to identify top 5–6 collaborator organizations per help category and assign volunteers accordingly.  
+  * Marketing efforts to follow a structured CRM approach — tracking contact attempts, responses, and follow-ups in GitHub issues or internal trackers.  
+  * Example organizations shared: *Calm, Healthy, Happy Org* and *Shankara Eye Foundation (Gift of Vision)* to be added as collaborators.  
+  * Marketing volunteers to work jointly with product managers when reaching out externally.  
+
+* **Official Email Access:**  
+  * Team reminded to use `@saayamforall.org` emails for outreach.  
+  * Rao to share Nettigritty webmail access details with the exec team.  
+  * Volunteers can request official IDs through the executive group for verified communication.  
+
+* **Finance & Cross-Team Collaboration:**  
+  * Finance members to be invited to PM/BA meetings since every use case involves cost implications.  
+  * Non-technical volunteers (e.g., from finance, robotics) encouraged to create new help categories or extend existing ones aligned with their expertise.  
+
+* **Product Documentation:**  
+  * Healthcare and well-being use case reviewed as a model example; other categories to follow similar structure.  
+  * Product managers must ensure numbering consistency (main category → subcategory → additional fields).  
+  * Labels in UI and wiki to match exactly (e.g., “Medical Consultation” = 5.1).  
+  * English labels finalized first; front-end will translate dynamically per locale.  
+  * Drop-down options must follow uniform grammar — all nouns or all verbs.  
+
+* **Architecture Clarification:**  
+  * System relies on numeric constants (e.g., 5.1, 5.1A) for backend mapping; labels vary by language.  
+  * Additional fields (A, B, C) denote dynamic UI prompts triggered during form completion.  
+  * Changes to numbering must stop once values are committed to the database (“frozen” constants).  
+
+* **Follow-Up Actions:**  
+  * Product Management & BA Teams:  
+    * Review all six use cases for numbering and field consistency.  
+    * Remove unused “Step” columns and finalize additional fields (A, B, C format).  
+  * Priyanka & Likhith: Host follow-up meeting at **3:00 PM EST** for cross-team correction session.  
+  * Marketing: Begin collaborator outreach with confirmed organizations; use official emails.  
+  * Rao: Provide webmail access link to executive group.  
+
+</details>
+
+<details>
 <summary> Scrum Meeting - 10/22/2025 </summary>
 
 **Date & Time:** 10/22/2025 | 01:00 PM EST  
@@ -56,6 +101,29 @@ This documentation supports better team collaboration, alignment, and continuous
 * Conduct a full product demo walkthrough before next review session.
 * Maintain high-quality standards for UI and resilience, emphasizing production-readiness and recovery planning.
 * Ensure analytics and external visibility are properly tracked (LinkedIn, corporate observers).
+
+</details>
+
+<details>
+<summary> Scrum Meeting - 10/21/2025 </summary>
+
+**Date & Time:** 10/21/2025 | 01:00 PM EST  
+
+**Attendees:** Rao Bhethanabotla, Saket Thorat, Bhargav Mylavarapu, Poulomi Dey, Mary Rithika Reddy Gade, Parth Deshmukh, Nikhil Rajavarthanan, Divyaraj Singh Nirwan, Akash Chatla, Vaishnavi Mallagundla, Ameena Khan, Astha Sharma, Priyanka Tiwari, Shubham Gajendra Raut, Harsh (Web Dev), Pranai, Patiolla Akhila, and Charles Revanth 
+
+**Topics Discussed:**  
+* Importance of maintaining weekly timesheets for documenting active work and compliance purposes.  
+* Razorpay integration update — progress on backend setup; API key access requires verified business account. Rashmi and Srija identified as prior contributors for reference.  
+* Volunteers advised to complete one task at a time before switching between projects or teams.  
+* Rao explained DevSecOps setup — AWS services (Parameter Store, Elastic Cache) and use of Pulumi for infrastructure automation.  
+* Discussion on GitHub Actions for CI/CD in place of Jenkins for open-source pipelines.  
+* Overview of Generative AI usage — system currently consumes LLM responses (e.g., Grok) for “More Info” requests; no in-house model hosting.  
+
+**Action Items:**  
+* Volunteers: Update and submit weekly timesheets.  
+* Bhargav: Continue Razorpay integration; coordinate with Rashmi for API setup.  
+* DevSecOps Team: Maintain CI/CD via GitHub Actions and Pulumi setup.  
+* Interested volunteers (Poulomi, Rithika): Align with Gen-AI or DevSecOps teams as per assigned tasks.  
 
 </details>
 
