@@ -11,7 +11,7 @@
 | **Monday**    | - | Rao's Daily Scrum Meeting | – | - | - | WebApp/FronEnd Weekly Meeting (1:30 p.m.) | Project Management Weekly Meeting| - | RDBMS Weekly Meeting| - |
 | **Tuesday**   | - | Rao's Daily Scrum Meeting | – | – | – | - | UX Weekly Meeting| - | Geo Spatial Weekly Meeting | - |
 | **Wednesday** | – | Rao's Daily Scrum Meeting | - | – | – | Bkend-Request Weekly Meeting | Generative-AI/ML Weekly Meeting | Security Team Weekly Meeting | Bkend-Volunteer Volunteer Micro Weekly Meeting | - |
-| **Thursday**  | - | Rao's Daily Scrum Meeting | – | – | Mobile App Team meeting | - | Product Management Weekly Meeting | - | DevSecOps Weekly Meeting| - |
+| **Thursday**  | - | Rao's Daily Scrum Meeting | – | – | Mobile App Team meeting | Data Engineering/Analytics Team Meeting | Product Management Weekly Meeting | - | DevSecOps Weekly Meeting| - |
 | **Friday**    | - | Rao's Daily Scrum Meeting | – | QA Weekly Meeting| – | – | Business Analysts Weekly Meeting | – | – | - |
 
 ---
