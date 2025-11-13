@@ -107,4 +107,4 @@ This structured GitHub workflow ensures effective collaboration, version control
 ### Saayam Community Groups
 * There are many sub groups under Saayam Community. Some are software development specific and others are non-software specific. 
 * You can join in any of these by sending a joining request. 
-* If you want to start a new group based on your interest, conact Rao Bhethanabotla.
+* If you want to start a new group based on your interest, contact Rao Bhethanabotla.
