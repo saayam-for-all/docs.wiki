@@ -14,6 +14,59 @@ This documentation supports better team collaboration, alignment, and continuous
 <details>
 <summary> Scrum Meeting - 10/28/2025 </summary>
 
+**Date & Time:** 18/11/2025 | 01:00 PM EST 
+**Attendees: Rao Bhethanabotla, Priyanka Tiwari, Sudhisha Palle, Achyuth Kumar Miryala, Anuhya Mandava, Arjun Rai, Astha Sharma, Bhargav Mylavarapu, Divyaraj Singh Nirwan, Jemin Miyani, Kaki Bhavana Shree, Likhith Kumar Vuchooru, Pradumna Patki, Priyanka M, Rithika Mary, Shambhavi Satish Patil, Sriya Avirneni, Teja Vadapalli, Ushasree Perakalapudi, Vedant Brahmbhatt, Saket Thorat
+
+**Topics Discussed:** 
+
+**System Architecture & User Roles**
+
+* The platform connects four main actors: beneficiaries (people who need help), volunteers (who provide help), organizations (for-profit/non-profit that can assist with larger tasks), and donors (who provide funding).
+* The system has five different dashboards corresponding to different user roles within the application.
+* The platform currently supports six help categories including education support, food and essentials, with plans to expand in future releases.
+
+**Application Features & Workflow**
+
+* Beneficiaries can create help requests in specific categories through the beneficiary dashboard.
+* When a help request is submitted, the system tries to find matching volunteers.
+* If volunteers determine they can't handle a request, they can connect beneficiaries with appropriate organizations.
+* Emergency contact information is provided for urgent situations where beneficiaries can't wait for volunteer matching.
+* The platform includes LLM-based support (generative AI) to provide automated assistance.
+
+**Technical Architecture**
+
+* The system uses a cloud-native architecture with microservices.
+* Data engineering teams crawl the web to collect organization information and categorize it to match help categories.
+* Python-based APIs return organization information to the frontend when requested.
+* The platform has separate development and production sites, with internal team members using the development site.
+* Authentication is handled through signup, OTP verification, and login processes.
+* A mobile application is planned for the next release after the current web application.
+
+**Dashboard Development**
+
+* Admin and Super Admin dashboards provide analytics capabilities to monitor:
+    - Organization performance
+    - Infrastructure issues in AWS cloud
+    - Google Analytics data
+* The analytics tab should be prioritized to immediately highlight critical issues (like database failures) that need urgent attention.
+* Super Admin dashboard and Admin dashboard currently have similar content but may be differentiated.
+
+**Project Management Process**
+
+* Business Analysts are responsible for getting features implemented end-to-end, coordinating with frontend, backend, database, and QA teams.
+* Product Managers represent end users and provide feedback on features and functionality.
+* Teams use GitHub for task management with Kanban boards to track progress.
+* New team members can either pick up tasks from the "To Do" column or join existing team members to learn.
+* Documentation is maintained in wiki pages, though team member information is sometimes outdated due to turnover.
+
+**Follow-Up Actions:** 
+
+* Virat to work on the next set of help categories for future releases.
+* Product managers to fix filters on the analytics tab (should only appear under "all requests").
+* Bhavna to create a GitHub task for the super admin dashboard work, identify all team members involved, and establish ETAs.
+* Team to complete analytics tabs for admin dashboards with infrastructure metrics as the first priority.
+* Business analyst team to provide final ETA for release (potentially mid-January instead of December 19th).
+
 **Date & Time:** 10/28/2025 | 01:00 PM EST  
 
 **Attendees:** Rao Bhethanabotla, Priyanka Tiwari, Sudhisha Palle, Achyuth Kumar Miryala, Anuhya Mandava, Arjun Rai, Astha Sharma, Bhargav Mylavarapu, Divyaraj Singh Nirwan, Jemin Miyani, Kaki Bhavana Shree, Likhith Kumar Vuchooru, Pradumna Patki, Priyanka M, Rithika Mary, Shambhavi Satish Patil, Sriya Avirneni, Teja Vadapalli, Ushasree Perakalapudi, Vedant Brahmbhatt, Saket Thorat  
