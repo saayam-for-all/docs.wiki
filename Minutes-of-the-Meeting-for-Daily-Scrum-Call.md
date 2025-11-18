@@ -72,6 +72,7 @@ This documentation supports better team collaboration, alignment, and continuous
 </details>
 
 <details>
+<summary> Scrum Meeting - 10/28/2025 </summary>
 
 **Date & Time:** 10/28/2025 | 01:00 PM EST  
 
