@@ -71,6 +71,8 @@ This documentation supports better team collaboration, alignment, and continuous
 
 </details>
 
+<details>
+
 **Date & Time:** 10/28/2025 | 01:00 PM EST  
 
 **Attendees:** Rao Bhethanabotla, Priyanka Tiwari, Sudhisha Palle, Achyuth Kumar Miryala, Anuhya Mandava, Arjun Rai, Astha Sharma, Bhargav Mylavarapu, Divyaraj Singh Nirwan, Jemin Miyani, Kaki Bhavana Shree, Likhith Kumar Vuchooru, Pradumna Patki, Priyanka M, Rithika Mary, Shambhavi Satish Patil, Sriya Avirneni, Teja Vadapalli, Ushasree Perakalapudi, Vedant Brahmbhatt, Saket Thorat  
