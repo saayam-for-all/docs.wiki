@@ -1,7 +1,7 @@
 Following is the proposed architecture. 
 
 
-<img width="1081" height="621" alt="Architecture drawio (1)" src="https://github.com/user-attachments/assets/fa462da6-73b9-4ae2-860d-a0fc5d3ddab5" />
+<img width="1700" height="1100" alt="Architecture drawio (2)" src="https://github.com/user-attachments/assets/c83ccf06-7a2d-4f43-9682-60d421650b76" />
 
 
 We need to support 4 different clients: 
