@@ -1,7 +1,7 @@
 Following is the proposed architecture. 
 
-![Saayam-flow-updated-DynamoDB](https://github.com/user-attachments/assets/07cfd87f-f3df-4e6a-b85a-82ee439a1fd3)
-
+![Saayam-flow-updated-DynamoDB]
+<img width="1081" height="621" alt="Architecture drawio (1)" src="https://github.com/user-attachments/assets/fa462da6-73b9-4ae2-860d-a0fc5d3ddab5" />
 
 
 We need to support 4 different clients: 
