@@ -1,6 +1,6 @@
 Following is the proposed architecture. 
 
-![Saayam-flow-updated-DynamoDB]
+
 <img width="1081" height="621" alt="Architecture drawio (1)" src="https://github.com/user-attachments/assets/fa462da6-73b9-4ae2-860d-a0fc5d3ddab5" />
 
 
