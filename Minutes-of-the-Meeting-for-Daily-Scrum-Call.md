@@ -13,6 +13,36 @@ This documentation supports better team collaboration, alignment, and continuous
 
 <details>
 
+<summary> Scrum Meeting - 11/19/2025 </summary>
+
+**Date & Time:** 19/11/2025 | 01:00 PM EST 
+
+## Topics Discussed:
+
+## Create Help Request Page
+
+- Add a Mic Icon  
+- Add a Language Icon  
+- When attached file button is clicked, the file needs to be downloaded  
+- The first tab to show on the page is titled as “Description” and it should contain:  
+  - Subject  
+  - Description  
+  - Request Category  
+- The rest comes under a second tab that’s named “Attributes” (a different appropriate name can be suggested)  
+- The “Request Category” has to be renamed to just “Category”  
+
+
+## Dashboards
+
+- There was a confusion between the Delete and Cancelled statuses  
+- It was suggested that:  
+  - Delete can be used when the end user deletes a request  
+  - Cancelled Status can be used by the Admin  
+
+</details>
+
+<details>
+
 <summary> Scrum Meeting - 11/18/2025 </summary>
 
 **Date & Time:** 18/11/2025 | 01:00 PM EST 
