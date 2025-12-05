@@ -2,7 +2,8 @@ Following is the proposed architecture.
 
 
 
-<img width="1081" height="621" alt="Architecture12 drawio" src="https://github.com/user-attachments/assets/54942b57-8bd3-4b41-affe-510417b01a19" />
+<img width="1081" height="621" alt="Architecture5Dec drawio" src="https://github.com/user-attachments/assets/92b52792-dcaa-47c6-9ac4-d5eda197d4a5" />
+
 
 
 
