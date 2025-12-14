@@ -2,7 +2,7 @@ Following is the proposed architecture.
 
 
 
-![Architecture5Dec](https://github.com/user-attachments/assets/da25b1b3-5a40-4170-9d3c-67dc875952a4)
+![a14dec](https://github.com/user-attachments/assets/44c3603b-4af9-4c69-8c3e-ba62305865f2)
 
 
 
