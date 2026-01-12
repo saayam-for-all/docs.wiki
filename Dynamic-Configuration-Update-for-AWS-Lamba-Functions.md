@@ -1,6 +1,6 @@
 All our backend implementations are deployed as Lambda functions in our 1.0 MVP. Later on, if needed, we can deploy them as Docker containers in EKS(K8S). We store all our config parameters and secrets in AWS Parameter Store. All our Lambda functions register listeners for listening to any change in these config parameters or secrets. When any config parameter or secret is changed, we follow this process:
 
-* Event-Driven Configuration Refresh (Advanced)
+** Event-Driven Configuration Refresh (Advanced)
 You can combine services to actively notify running Lambda instances of configuration changes without waiting for a cold start. 
 EventBridge + SNS + SSM:
  - An EventBridge rule detects a change in a Parameter Store parameter.
