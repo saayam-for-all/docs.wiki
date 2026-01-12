@@ -3,10 +3,10 @@ All our backend implementations are deployed as Lambda functions in our 1.0 MVP.
 * Event-Driven Configuration Refresh (Advanced)
 You can combine services to actively notify running Lambda instances of configuration changes without waiting for a cold start. 
 EventBridge + SNS + SSM:
-- An EventBridge rule detects a change in a Parameter Store parameter.
-- This rule triggers an SNS topic.
-- The SNS topic is subscribed to by the Lambda function(s), which then receive a notification event.
-- The function's handler logic is designed to use this event to reload the configuration from the SSM Parameter Store, ensuring all warm instances have the latest data. 
+ - An EventBridge rule detects a change in a Parameter Store parameter.
+ - This rule triggers an SNS topic.
+ - The SNS topic is subscribed to by the Lambda function(s), which then receive a notification event.
+ - The function's handler logic is designed to use this event to reload the configuration from the SSM Parameter Store, ensuring all warm instances have the latest data. 
 
 There are other ways to update these Lambda configurations which we are NOT following in our implementation:
 
