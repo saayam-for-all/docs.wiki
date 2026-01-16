@@ -9,7 +9,7 @@
 <p data-start="336" data-end="355"><strong data-start="336" data-end="347">Author:</strong> Varshini</p>
 </li>
 <li data-start="356" data-end="431">
-<p data-start="358" data-end="431"><strong data-start="358" data-end="375">Stakeholders:</strong> Product, Engineering (Backend, Frontend, Geospatial/Data/GenAI),QA/Tester, UX</p>
+<p data-start="358" data-end="431"><strong data-start="358" data-end="375">Stakeholders:</strong> Product, Engineering (Backend, Frontend, Geospatial/Data/GenAI), QA/Tester, UX</p>
 </li>
 <li data-start="432" data-end="478">
 <p data-start="434" data-end="478"><strong data-start="434" data-end="445">Status:</strong> Proposal / Initial Specification</p>
