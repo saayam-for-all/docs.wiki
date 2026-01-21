@@ -13,6 +13,192 @@ This documentation supports better team collaboration, alignment, and continuous
 
 <details>
 
+
+<summary> Scrum Meeting - 01/20/2026 </summary>
+
+**Date & Time:** 19/11/2025 | 01:00 PM EST 
+## Topics Discussed
+
+### Sign-Up Page & Login Flow
+
+* The login page provides a single option for new users: **Sign Up**.
+* Sign-up flow requires users to:
+
+  * Enter personal details
+  * Agree to Terms and Conditions
+  * Submit the form
+* Required fields:
+
+  * First Name
+  * Last Name
+  * Email
+  * Phone Number
+  * Country
+* Privacy and security concerns were highlighted, especially among younger users who are reluctant to manage multiple passwords.
+* Social login options were strongly recommended to improve adoption and security:
+
+  * Google
+  * LinkedIn
+  * Amazon
+  * Facebook
+* Robust error handling is mandatory:
+
+  * Every error, warning, or success message must have a **unique Saayam code**
+
+    * Example:
+
+      * “First Name is required” → Saayam 2001
+      * “First Name must contain only alphabets and spaces” → Saayam 2002
+  * Saayam codes remain constant across all language translations.
+* Product Managers must define **input examples** for each field to guide users on expected formats.
+
+
+### Analytics & Dashboard Pages
+
+* Dashboards should avoid long, scroll-heavy layouts.
+* Content should be split into **sub-tabs** for readability.
+* Graph placement and layout guidelines:
+
+  * Key graphs (e.g., Request Volume Trend, Request by Category) should be left-aligned.
+  * Font size, spacing, and labels must be consistent.
+  * Two graphs per row are acceptable to improve density without clutter.
+* AWS CloudWatch integration:
+
+  * Clicking analytics metrics should open the correct CloudWatch view.
+  * One-click workflows are required for faster investigation.
+* Product Managers are responsible for reviewing and approving final UX/UI layouts.
+
+
+### Request Tables & Filters
+
+* Standardized column order for request tables:
+
+  1. Request ID (leftmost, most actionable)
+  2. Subject
+  3. Category
+  4. Updated Date (default sort, descending)
+  5. Creation Date
+* All columns should be sortable.
+* Filtering requirements:
+
+  * Filters must correctly reflect displayed rows vs total entries.
+  * Filters should update accurately when applied or removed.
+  * Height, spacing, and alignment must be consistent.
+* A known issue was highlighted where removing a filter reduced visible rows incorrectly.
+* Product Managers must ensure **consistent table behavior across all dashboards**.
+
+
+### Volunteer Promotion & Volunteer Dashboard
+
+* Admins and Stewards require a new tab listing users applying to become volunteers.
+* Admin functionality:
+
+  * Review volunteer applications
+  * Promote users via a single action
+* Volunteers may assist multiple beneficiaries.
+* Volunteer dashboard must include a **Beneficiary ID** column.
+* Standard column order:
+
+  * Request ID
+  * Beneficiary ID
+  * Subject
+  * Category
+  * Updated Date
+  * Creation Date
+* Clicking a Beneficiary ID navigates to the user profile for direct communication.
+
+### Time Handling & Display
+
+* Backend timestamps are stored in **GMT**.
+* Front-end converts time automatically to the user’s local time.
+* Correct local time display is critical for accurate sorting when users submit multiple requests per day.
+* Time zones (PST, EST, etc.) do not need to be explicitly displayed.
+
+
+
+### UX/UI Improvements
+
+#### Page Layout & Length
+
+* Long pages should be broken into 2–4 sub-tabs.
+* Shorter pages reduce scrolling and improve usability, especially for younger users.
+
+#### Graphs & Analytics
+
+* Graph labels should be left-aligned.
+* Consistent font size and spacing across all graphs.
+* Related graphs can be grouped in the same row to save space.
+
+#### Tables & Columns
+
+* Important columns (e.g., Request ID) must remain leftmost.
+* Default sorting should always show the most recent updates first.
+* Filters and sorting must be thoroughly tested.
+
+#### Spacing & Consistency
+
+* Fix inconsistencies in:
+
+  * Column heights
+  * Tab spacing
+  * Label sizes
+* UI should appear visually cohesive across all pages.
+
+#### User-Friendly Design Principles
+
+* Less clutter
+* Clear visual hierarchy
+* Fast comprehension of key information
+
+
+
+### Error Handling & Saayam Codes
+
+* Every message (error, warning, success) must include:
+
+  * **Saayam Code**
+  * **User-facing message**
+  * **Remedy / corrective action**
+* Benefits:
+
+  * Easier debugging
+  * Platform-wide consistency (web, mobile)
+  * Searchable documentation
+* Code ranges:
+
+  * Frontend: 0–3000
+  * Mobile: 3000–6000
+* Codes must be sequential and never reset.
+* Saayam codes are mandatory across **all application flows**, not just sign-up.
+
+
+## Action Items
+
+### Product Managers
+
+* Define examples for all sign-up and login fields.
+* Review and approve dashboard layouts, graphs, tables, and filters.
+* Ensure volunteer dashboards include Beneficiary ID routing.
+* Validate UX/UI consistency across the platform.
+
+### Development Team
+
+* Implement sign-up and login flows with social login options.
+* Implement Saayam codes across all messages.
+* Ensure tables, filters, and sorting function correctly.
+* Convert all timestamps to local user time.
+* Replace placeholder data with real database records.
+
+### QA / Testing
+
+* Test dashboards, volunteer flows, and time conversions.
+* Verify sorting, filtering, and column consistency across all dashboards.
+
+
+
+
+
+
 <summary> Scrum Meeting - 11/19/2025 </summary>
 
 **Date & Time:** 19/11/2025 | 01:00 PM EST 
