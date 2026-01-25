@@ -20,3 +20,16 @@ If modifying your build process for GraalVM is too complex, a simpler, infrastru
 How it works: When you publish a new version of your function, Lambda initializes the function and takes an encrypted snapshot of the memory and disk state. On subsequent cold starts, Lambda restores the execution environment from this cached snapshot instead of starting from scratch, drastically reducing latency.
 Enabling: You can enable it with a single setting in the AWS Management Console by navigating to your function's Configuration tab, selecting Edit, and changing the SnapStart attribute to PublishedVersions.
 Compatibility: SnapStart is currently available for Java runtimes (Java 11 and later) and requires no code changes. It is a very effective way to reduce cold starts without implementing custom runtimes or native image compilation. 
+
+For Pyhon based code:
+Yes, you can create a GraalVM runtime for Python-based code using GraalPy, which is the high-performance implementation of Python for the JVM built on GraalVM. 
+GraalPy allows you to:
+Run pure Python code with performance that is often faster than CPython after JIT compilation.
+Embed Python code and libraries within Java applications seamlessly using the GraalVM polyglot API.
+Generate a standalone native executable of your Python application (or a polyglot Java/Python application), which results in a single, compact binary with fast startup times and reduced resource usage.
+Use many popular Python data science and machine learning packages like NumPy and PyTorch (with experimental support for native extensions). 
+Getting Started
+You can install GraalPy as a standalone interpreter or integrate it into a Java project: 
+As a standalone interpreter: Use a version manager like pyenv or download the distribution from the GitHub releases and run your scripts with the graalpython launcher.
+Embedded in a Java application: Add GraalPy as a Maven or Gradle dependency to your Java project. You can then use the [GraalVM Maven plugin](https://www.graalvm.org/jdk24/reference-manual/python/) to build a native executable that includes all Python dependencies. 
+For more details and documentation, you can visit the official [GraalPy page](https://www.graalvm.org/python/) on the [GraalVM website](https://www.graalvm.org/latest/graalvm-as-a-platform/language-implementation-framework/).
