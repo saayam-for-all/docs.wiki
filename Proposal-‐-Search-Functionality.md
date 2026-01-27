@@ -123,6 +123,34 @@
     </li>
     <li>Super Admins may search across all entities</li>
 </ul>
+<h3>8.1 Authorization-Aware Search Enforcement</h3>
+<ul>
+The universal search functionality must strictly enforce authorization at query time.
+
+  <li>Search must be performed only on the subset of data the user is authorized to access</li>
+  <li>The system must not search across the entire database and filter results afterward</li>
+  <li>Authorization constraints must be applied before executing any search query</li>
+
+For every search request, the backend must determine the user’s authorization context (role, organization, ownership, assignments, visibility rules) and scope the searchable dataset accordingly.
+</ul>
+<h3>Help Request Search Authorization</h3>
+<ul>
+When searching Help Requests, results must be restricted based on the user’s role and access permissions:
+  <li>Beneficiaries may search only their own help requests</li>
+  <li>Volunteers may search help requests assigned to them or marked as publicly visible</li>
+  <li>Organizations may search help requests created by or associated with their organization</li>
+  <li>Admin users may search help requests within their administrative scope</li>
+  <li>Super Admin users may search all help requests</li>
+At no point should a user be able to view, infer, or discover help requests they are not authorized to access.
+</ul>
+
+<h3>Security Guarantees</h3>
+<ul>
+The search system must ensure that:
+  <li>Unauthorized entities are never included in search queries
+  <li>Unauthorized entities are never returned in search results
+  <li>Search responses do not leak restricted data through IDs, titles, counts, or metadata
+</ul>
 <hr>
 <h2>9. Backend & Technical Considerations</h2>
 <h3>9.1 Architecture (Phase 1)</h3>
@@ -132,6 +160,7 @@
     <li>Keyword-based query processing</li>
     <li>Retrieval from internal data sources only</li>
     <li>Database-native search capabilities preferred for performance and cost efficiency</li>
+    <li>Authorization filters must be enforced at the database query level, not via post-processing in application logic<li>
 </ul>
 <h3>9.2 Future Enhancements (Out of Scope for Phase 1)</h3>
 <ul>
