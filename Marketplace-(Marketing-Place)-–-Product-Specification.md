@@ -13,6 +13,7 @@
 - This feature is **NOT an e-commerce store**.
 - **Saayam For All is NOT responsible for transactions** between users.
 - The Marketplace is intended to **complement**, not replace, existing **Help Request workflows**.
+- Privacy and safety are prioritized by default, with limited profile visibility, in-platform messaging, and clear reporting and moderation workflows to reduce risk and misuse.
 
 **Target Release:** Post-1.0 MVP (Planned for Release 1)   
 **Ownership:** Separate specification & separate team  
