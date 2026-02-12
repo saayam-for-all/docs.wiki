@@ -2,284 +2,407 @@
 
 
 ```json
-[
-    {
-        "catId": "0.0.0.0.0",
-        "catName": "GENERAL_CATEGORY",
-        "catDesc": "GENERAL_CATEGORY_DESC",
-        "subCategories": []
-    },
-    {
-        "catId": "1",
-        "catName": "FOOD_AND_ESSENTIALS",
-        "catDesc": "FOOD_AND_ESSENTIALS_DESC",
-        "subCategories": [
-            {
-                "catId": "1.1",
-                "catName": "FOOD_ASSISTANCE",
-                "catDesc": "FOOD_ASSISTANCE_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "1.2",
-                "catName": "GROCERY_SHOPPING_AND_DELIVERY",
-                "catDesc": "GROCERY_SHOPPING_AND_DELIVERY_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "1.3",
-                "catName": "COOKING_HELP",
-                "catDesc": "COOKING_HELP_DESC",
-                "subCategories": []
-            }
-        ]
-    },
-    {
-        "catId": "2",
-        "catName": "CLOTHING_ASSISTANCE",
-        "catDesc": "CLOTHING_ASSISTANCE_DESC",
-        "subCategories": [
-            {
-                "catId": "2.1",
-                "catName": "DONATE_CLOTHES",
-                "catDesc": "DONATE_CLOTHES_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "2.2",
-                "catName": "BORROW_CLOTHES",
-                "catDesc": "BORROW_CLOTHES_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "2.3",
-                "catName": "EMERGENCY_CLOTHING_ASSISTANCE",
-                "catDesc": "EMERGENCY_CLOTHING_ASSISTANCE_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "2.4",
-                "catName": "TAILORING",
-                "catDesc": "TAILORING_DESC",
-                "subCategories": []
-            }
-        ]
-    },
-    {
-        "catId": "3",
-        "catName": "HOUSING_ASSISTANCE",
-        "catDesc": "HOUSING_ASSISTANCE_DESC",
-        "subCategories": [
-            {
-                "catId": "3.1",
-                "catName": "LEASE_SUPPORT",
-                "catDesc": "LEASE_SUPPORT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.2",
-                "catName": "TENANT_RENT_SUPPORT",
-                "catDesc": "TENANT_RENT_SUPPORT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.3",
-                "catName": "REPAIR_MAINTENANCE_SUPPORT",
-                "catDesc": "REPAIR_MAINTENANCE_SUPPORT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.4",
-                "catName": "UTILITIES_SETUP_SUPPORT",
-                "catDesc": "UTILITIES_SETUP_SUPPORT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.5",
-                "catName": "LOOKING_FOR_RENTAL",
-                "catDesc": "LOOKING_FOR_RENTAL_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.6",
-                "catName": "FIND_ROOMATE",
-                "catDesc": "FIND_ROOMATE_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.7",
-                "catName": "MOVE_IN_HELP",
-                "catDesc": "MOVE_IN_HELP_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.8",
-                "catName": "BOOKING_PACKERS_MOVERS_SUPPORT",
-                "catDesc": "BOOKING_PACKERS_MOVERS_SUPPORT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.9",
-                "catName": "BUY_THINGS",
-                "catDesc": "BUY_THINGS_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "3.10",
-                "catName": "SELL_THINGS",
-                "catDesc": "SELL_THINGS_DESC",
-                "subCategories": []
-            }
-        ]
-    },
-    {
-        "catId": "4",
-        "catName": "EDUCATION_CAREER_SUPPORT",
-        "catDesc": "EDUCATION_CAREER_SUPPORT_DESC",
-        "subCategories": [
-            {
-                "catId": "4.1",
-                "catName": "COLLEGE_APPLICATION_HELP",
-                "catDesc": "COLLEGE_APPLICATION_HELP_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "4.2",
-                "catName": "SOP_ESSAY_REVIEW",
-                "catDesc": "SOP_ESSAY_REVIEW_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "4.3",
-                "catName": "TUTORING",
-                "catDesc": "TUTORING_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "4.4",
-                "catName": "SCHOLARSHIP_KNOWLEDGE",
-                "catDesc": "SCHOLARSHIP_KNOWLEDGE_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "4.5",
-                "catName": "STUDY_GROUP_FORMATION",
-                "catDesc": "STUDY_GROUP_FORMATION_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "4.6",
-                "catName": "CAREER_GUIDANCE",
-                "catDesc": "CAREER_GUIDANCE_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "4.7",
-                "catName": "EDUCATION_RESOURCE_SHARING",
-                "catDesc": "EDUCATION_RESOURCE_SHARING_DESC",
-                "subCategories": []
-            }
-        ]
-    },
-    {
-        "catId": "5",
-        "catName": "HEALTHCARE_AND_WELLNESS",
-        "catDesc": "HEALTHCARE_AND_WELLNESS_DESC",
-        "subCategories": [
-            {
-                "catId": "5.1",
-                "catName": "MEDICAL_CONSULTATION",
-                "catDesc": "MEDICAL_CONSULTATION_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "5.2",
-                "catName": "MEDICINE_DELIVERY",
-                "catDesc": "MEDICINE_DELIVERY_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "5.3",
-                "catName": "MENTAL_WELLBEING_SUPPORT",
-                "catDesc": "MENTAL_WELLBEING_SUPPORT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "5.4",
-                "catName": "MEDICATION_REMINDERS",
-                "catDesc": "MEDICATION_REMINDERS_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "5.5",
-                "catName": "HEALTH_EDUCATION_GUIDANCE",
-                "catDesc": "HEALTH_EDUCATION_GUIDANCE_DESC",
-                "subCategories": []
-            }
-        ]
-    },
-    {
-        "catId": "6",
-        "catName": "ELDERLY_COMMUNITY_ASSISTANCE",
-        "catDesc": "ELDERLY_COMMUNITY_ASSISTANCE_DESC",
-        "subCategories": [
-            {
-                "catId": "6.1",
-                "catName": "SENIOR_RELOCATION_SUPPORT",
-                "catDesc": "SENIOR_RELOCATION_SUPPORT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.2",
-                "catName": "DIGITAL_SUPPORT_FOR_SENIORS",
-                "catDesc": "DIGITAL_SUPPORT_FOR_SENIORS_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.3",
-                "catName": "MEDICATION_MANAGEMENT",
-                "catDesc": "MEDICATION_MANAGEMENT_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.4",
-                "catName": "MEDICAL_DEVICES_SETUP",
-                "catDesc": "MEDICAL_DEVICES_SETUP_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.5",
-                "catName": "ERRANDS_EVENTS_TRANSPORTATION",
-                "catDesc": "ERRANDS_EVENTS_TRANSPORTATION_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.6",
-                "catName": "TRANSPORTATION_APPOINTMENTS_EVENTS",
-                "catDesc": "TRANSPORTATION_APPOINTMENTS_EVENTS_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.7",
-                "catName": "SCHEDULING_APPOINTMENTS_OR_TASKS",
-                "catDesc": "SCHEDULINGG_APPOINTMENTS_OR_TASKS_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.8",
-                "catName": "SOCIAL_CONNECTION",
-                "catDesc": "SOCIAL_CONNECTION_DESC",
-                "subCategories": []
-            },
-            {
-                "catId": "6.9",
-                "catName": "MEAL_SUPPORT",
-                "catDesc": "MEAL_SUPPORT_DESC",
-                "subCategories": []
-            }
-        ]
-    }
-]
+[ {
+  "catId" : "0.0.0.0.0",
+  "catName" : "GENERAL_CATEGORY",
+  "catDesc" : "GENERAL_CATEGORY_DESC",
+  "subCategories" : [ ]
+}, {
+  "catId" : "1",
+  "catName" : "FOOD_AND_ESSENTIALS",
+  "catDesc" : "FOOD_AND_ESSENTIALS_DESC",
+  "subCategories" : [ {
+    "catId" : "1.1",
+    "catName" : "FOOD_ASSISTANCE",
+    "catDesc" : "FOOD_ASSISTANCE_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "1.2",
+    "catName" : "GROCERY_SHOPPING_AND_DELIVERY",
+    "catDesc" : "GROCERY_SHOPPING_AND_DELIVERY_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "1.3",
+    "catName" : "COOKING_HELP",
+    "catDesc" : "COOKING_HELP_DESC",
+    "subCategories" : [ {
+      "catId" : "1.3.1",
+      "catName" : "MEAL_PREP_BASIC",
+      "catDesc" : "MEAL_PREP_BASIC_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "1.3.2",
+      "catName" : "FESTIVE_OR_BULK_COOKING",
+      "catDesc" : "FESTIVE_OR_BULK_COOKING_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "1.3.3",
+      "catName" : "NUTRITIONAL_MEAL_PLANNING",
+      "catDesc" : "NUTRITIONAL_MEAL_PLANNING_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "1.3.4",
+      "catName" : "CULTURAL_CUISINE_GUIDANCE",
+      "catDesc" : "CULTURAL_CUISINE_GUIDANCE_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "1.3.5",
+      "catName" : "OTHER_COOKING_HELP",
+      "catDesc" : "OTHER_COOKING_HELP_DESC",
+      "subCategories" : [ ]
+    } ]
+  } ]
+}, {
+  "catId" : "2",
+  "catName" : "CLOTHING_ASSISTANCE",
+  "catDesc" : "CLOTHING_ASSISTANCE_DESC",
+  "subCategories" : [ {
+    "catId" : "2.1",
+    "catName" : "DONATE_CLOTHES",
+    "catDesc" : "DONATE_CLOTHES_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "2.2",
+    "catName" : "BORROW_CLOTHES",
+    "catDesc" : "BORROW_CLOTHES_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "2.3",
+    "catName" : "EMERGENCY_CLOTHING_ASSISTANCE",
+    "catDesc" : "EMERGENCY_CLOTHING_ASSISTANCE_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "2.4",
+    "catName" : "TAILORING",
+    "catDesc" : "TAILORING_DESC",
+    "subCategories" : [ ]
+  } ]
+}, {
+  "catId" : "3",
+  "catName" : "HOUSING_ASSISTANCE",
+  "catDesc" : "HOUSING_ASSISTANCE_DESC",
+  "subCategories" : [ {
+    "catId" : "3.1",
+    "catName" : "LEASE_SUPPORT",
+    "catDesc" : "LEASE_SUPPORT_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.2",
+    "catName" : "TENANT_RENT_SUPPORT",
+    "catDesc" : "TENANT_RENT_SUPPORT_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.3",
+    "catName" : "REPAIR_MAINTENANCE_SUPPORT",
+    "catDesc" : "REPAIR_MAINTENANCE_SUPPORT_DESC",
+    "subCategories" : [ {
+      "catId" : "3.3.1",
+      "catName" : "PLUMBING",
+      "catDesc" : "PLUMBING_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.2",
+      "catName" : "HANDYMAN",
+      "catDesc" : "HANDYMAN_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.3",
+      "catName" : "ELECTRICIAN",
+      "catDesc" : "ELECTRICIAN_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.4",
+      "catName" : "CARPENTRY",
+      "catDesc" : "CARPENTRY_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.5",
+      "catName" : "GARDEN",
+      "catDesc" : "GARDEN_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.6",
+      "catName" : "HVAC_AIR_CONDITIONING",
+      "catDesc" : "HVAC_AIR_CONDITIONING_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.7",
+      "catName" : "ROOFING",
+      "catDesc" : "ROOFING_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.8",
+      "catName" : "LOCKSMITH",
+      "catDesc" : "LOCKSMITH_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.9",
+      "catName" : "PAINTING",
+      "catDesc" : "PAINTING_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.10",
+      "catName" : "MASONRY_OR_CONCRETE",
+      "catDesc" : "MASONRY_OR_CONCRETE_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.11",
+      "catName" : "METALWORK_OR_WELDING",
+      "catDesc" : "METALWORK_OR_WELDING_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.12",
+      "catName" : "POOL_AND_SPA_MAINTENANCE",
+      "catDesc" : "POOL_AND_SPA_MAINTENANCE_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "3.3.13",
+      "catName" : "OTHER_RAPAIR_MAINTENANCE_SUPPORT",
+      "catDesc" : "OTHER_RAPAIR_MAINTENANCE_SUPPORT_DESC",
+      "subCategories" : [ ]
+    } ]
+  }, {
+    "catId" : "3.4",
+    "catName" : "UTILITIES_SETUP_SUPPORT",
+    "catDesc" : "UTILITIES_SETUP_SUPPORT_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.5",
+    "catName" : "LOOKING_FOR_RENTAL",
+    "catDesc" : "LOOKING_FOR_RENTAL_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.6",
+    "catName" : "FIND_ROOMATE",
+    "catDesc" : "FIND_ROOMATE_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.7",
+    "catName" : "MOVE_IN_HELP",
+    "catDesc" : "MOVE_IN_HELP_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.8",
+    "catName" : "BOOKING_PACKERS_MOVERS_SUPPORT",
+    "catDesc" : "BOOKING_PACKERS_MOVERS_SUPPORT_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.9",
+    "catName" : "BUY_THINGS",
+    "catDesc" : "BUY_THINGS_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "3.10",
+    "catName" : "SELL_THINGS",
+    "catDesc" : "SELL_THINGS_DESC",
+    "subCategories" : [ ]
+  } ]
+}, {
+  "catId" : "4",
+  "catName" : "EDUCATION_CAREER_SUPPORT",
+  "catDesc" : "EDUCATION_CAREER_SUPPORT_DESC",
+  "subCategories" : [ {
+    "catId" : "4.1",
+    "catName" : "COLLEGE_APPLICATION_HELP",
+    "catDesc" : "COLLEGE_APPLICATION_HELP_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "4.2",
+    "catName" : "SOP_ESSAY_REVIEW",
+    "catDesc" : "SOP_ESSAY_REVIEW_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "4.3",
+    "catName" : "TUTORING",
+    "catDesc" : "TUTORING_DESC",
+    "subCategories" : [ {
+      "catId" : "4.3.1",
+      "catName" : "MATH",
+      "catDesc" : "MATH_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "4.3.2",
+      "catName" : "ENGLISH",
+      "catDesc" : "ENGLISH_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "4.3.3",
+      "catName" : "SCIENCE",
+      "catDesc" : "SCIENCE_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "4.3.4",
+      "catName" : "COMPUTER_SCIENCE",
+      "catDesc" : "COMPUTER_SCIENCE_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "4.3.5",
+      "catName" : "TEST_PREP",
+      "catDesc" : "TEST_PREP_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "4.3.6",
+      "catName" : "OTHER_SUBJECTS",
+      "catDesc" : "OTHER_SUBJECTS_DESC",
+      "subCategories" : [ ]
+    } ]
+  }, {
+    "catId" : "4.4",
+    "catName" : "SCHOLARSHIP_KNOWLEDGE",
+    "catDesc" : "SCHOLARSHIP_KNOWLEDGE_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "4.5",
+    "catName" : "STUDY_GROUP_FORMATION",
+    "catDesc" : "STUDY_GROUP_FORMATION_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "4.6",
+    "catName" : "CAREER_GUIDANCE",
+    "catDesc" : "CAREER_GUIDANCE_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "4.7",
+    "catName" : "EDUCATION_RESOURCE_SHARING",
+    "catDesc" : "EDUCATION_RESOURCE_SHARING_DESC",
+    "subCategories" : [ ]
+  } ]
+}, {
+  "catId" : "5",
+  "catName" : "HEALTHCARE_AND_WELLNESS",
+  "catDesc" : "HEALTHCARE_AND_WELLNESS_DESC",
+  "subCategories" : [ {
+    "catId" : "5.1",
+    "catName" : "MEDICAL_CONSULTATION",
+    "catDesc" : "MEDICAL_CONSULTATION_DESC",
+    "subCategories" : [ {
+      "catId" : "5.1.1",
+      "catName" : "GENERAL_CONSULTATION",
+      "catDesc" : "GENERAL_CONSULTATION_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.2",
+      "catName" : "ENT(EAR_NOSE_AND_THROAT)",
+      "catDesc" : "ENT(EAR_NOSE_AND_THROAT)_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.3",
+      "catName" : "DENTAL_OR_ORAL_HEALTH",
+      "catDesc" : "DENTAL_OR_ORAL_HEALTH_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.4",
+      "catName" : "EYE_OR_VISION_CARE",
+      "catDesc" : "EYE_OR_VISION_CARE_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.5",
+      "catName" : "CARDIAC_OR_BLOOD_PRESSURE",
+      "catDesc" : "CARDIAC_OR_BLOOD_PRESSURE_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.6",
+      "catName" : "ORTHOPEDIC_OR_PHYSIOTHERAPY",
+      "catDesc" : "ORTHOPEDIC_OR_PHYSIOTHERAPY_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.7",
+      "catName" : "SKIN_OR_DERMATOLOGY",
+      "catDesc" : "SKIN_OR_DERMATOLOGY_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.8",
+      "catName" : "WOMENS_OR_REPRODUCTIVE_HEALTH",
+      "catDesc" : "WOMENS_OR_REPRODUCTIVE_HEALTH_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.9",
+      "catName" : "VACCINATIONS_AND_PREVENTIVE_SCREENINGS",
+      "catDesc" : "VACCINATIONS_AND_PREVENTIVE_SCREENINGS_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.10",
+      "catName" : "PEDIATRICS_OR_CHILD_HEALTH",
+      "catDesc" : "PEDIATRICS_OR_CHILD_HEALTH_DESC",
+      "subCategories" : [ ]
+    }, {
+      "catId" : "5.1.11",
+      "catName" : "OTHER_MEDICAL_CONCERN",
+      "catDesc" : "OTHER_MEDICAL_CONCERN_DESC",
+      "subCategories" : [ ]
+    } ]
+  }, {
+    "catId" : "5.2",
+    "catName" : "MEDICINE_DELIVERY",
+    "catDesc" : "MEDICINE_DELIVERY_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "5.3",
+    "catName" : "MENTAL_WELLBEING_SUPPORT",
+    "catDesc" : "MENTAL_WELLBEING_SUPPORT_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "5.4",
+    "catName" : "MEDICATION_REMINDERS",
+    "catDesc" : "MEDICATION_REMINDERS_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "5.5",
+    "catName" : "HEALTH_EDUCATION_GUIDANCE",
+    "catDesc" : "HEALTH_EDUCATION_GUIDANCE_DESC",
+    "subCategories" : [ ]
+  } ]
+}, {
+  "catId" : "6",
+  "catName" : "ELDERLY_COMMUNITY_ASSISTANCE",
+  "catDesc" : "ELDERLY_COMMUNITY_ASSISTANCE_DESC",
+  "subCategories" : [ {
+    "catId" : "6.1",
+    "catName" : "SENIOR_RELOCATION_SUPPORT",
+    "catDesc" : "SENIOR_RELOCATION_SUPPORT_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.2",
+    "catName" : "DIGITAL_SUPPORT_FOR_SENIORS",
+    "catDesc" : "DIGITAL_SUPPORT_FOR_SENIORS_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.3",
+    "catName" : "MEDICATION_MANAGEMENT",
+    "catDesc" : "MEDICATION_MANAGEMENT_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.4",
+    "catName" : "MEDICAL_DEVICES_SETUP",
+    "catDesc" : "MEDICAL_DEVICES_SETUP_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.5",
+    "catName" : "ERRANDS_EVENTS_TRANSPORTATION",
+    "catDesc" : "ERRANDS_EVENTS_TRANSPORTATION_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.6",
+    "catName" : "TRANSPORTATION_APPOINTMENTS_EVENTS",
+    "catDesc" : "TRANSPORTATION_APPOINTMENTS_EVENTS_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.7",
+    "catName" : "SCHEDULING_APPOINTMENTS_OR_TASKS",
+    "catDesc" : "SCHEDULINGG_APPOINTMENTS_OR_TASKS_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.8",
+    "catName" : "SOCIAL_CONNECTION",
+    "catDesc" : "SOCIAL_CONNECTION_DESC",
+    "subCategories" : [ ]
+  }, {
+    "catId" : "6.9",
+    "catName" : "MEAL_SUPPORT",
+    "catDesc" : "MEAL_SUPPORT_DESC",
+    "subCategories" : [ ]
+  } ]
+} ]
 ```
 ##  Metadata JSON
 
