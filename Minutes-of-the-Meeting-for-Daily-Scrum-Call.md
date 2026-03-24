@@ -13,6 +13,209 @@ This documentation supports better team collaboration, alignment, and continuous
 
 <details>
 
+<summary> Scrum Meeting - 03/18/2026 </summary>
+
+**Date & Time:** 03/18/2026 | 01:00 PM EST 
+## Topics Discussed
+
+### Search Functionality
+A global search feature will be implemented across the application.
+
+**Search should:**
+- Accept free-text input
+- Work across:
+  - Users (First Name, Last Name)
+  - Request ID
+  - User ID
+  - Subject / Description
+  - Category
+  - Volunteers
+- Return 10–15 ranked, clickable results
+
+**Approach:**
+- Use **fuzzy search** (preferred over text-based)
+- Rank results using match scores
+- Exact matches = highest confidence
+
+**Considerations:**
+- Apply role-based access control
+- Interpret user intent (ID vs name vs text)
+- Start simple → iterate based on feedback
+
+---
+
+### Search Scope & Behavior
+- Search must be **application-wide**
+- Not limited to a single page/table
+- Display results in popup or results page
+- Support partial matches (wildcards/fuzzy logic)
+
+---
+
+### Collaborators & Organization Data
+- Use **Organization table** (no separate table)
+
+**Requirements:**
+- Marketing team to provide:
+  - Organization details
+  - Category mapping
+  - Profit/Non-profit type
+
+**Notes:**
+- Duplicate entries allowed for different locations
+- All collaborators treated as organizations
+
+---
+
+### Location-Based Recommendations
+**Future enhancement:**
+- Enable **“near me” search**
+
+**Requirements:**
+- Show results within a radius (e.g., 10 miles)
+- Improve relevance using user location
+
+---
+
+### AI & Database Integration
+- Combine:
+  - LLM-generated data
+  - Internal database data
+
+**Responsibilities:**
+- Data Engineering to merge results
+- Remove duplicates before frontend response
+
+---
+
+### Help Request Creation (Critical Blocker)
+**Status:** Blocked (High Priority)
+
+**Expected Flow:**
+1. Create request (store main data)
+2. Generate Request ID
+3. Store additional fields
+4. Upload attachments (S3)
+5. Return success + Request ID
+
+---
+
+### Dashboard & Data Handling
+- Replace mock data with real APIs
+
+**Role-based data:**
+- Beneficiary → own requests
+- Volunteer → assigned requests
+- Admin → all requests
+
+**Pagination:**
+- Mandatory
+- Fetch only required records
+- Avoid large payloads
+
+---
+
+### UI / UX Improvements
+
+#### Navigation & Breadcrumbs
+- Must reflect actual navigation path  
+- Current issue: Hardcoded breadcrumbs  
+
+---
+
+#### Collaborator Ticker
+- Scrolling ticker for logos + names
+
+**Enhancements:**
+- Make clickable
+- Redirect to collaborators page
+- Scroll to selected organization
+
+**Goal:**
+- Improve engagement
+
+---
+
+### AI Chat & Context Handling
+**Current:**
+- Pass conversation history in API
+
+**Future:**
+- Move to vector DB / RAG
+
+**Considerations:**
+- Handle multiple users
+- Maintain context consistency
+
+---
+
+### Workflow Automation (Step Functions)
+- Automate request lifecycle
+
+**Requirements:**
+- Use Lambda functions
+- Ensure output-input mapping across steps
+
+**Next Steps:**
+- Assign ownership per team
+- Convert workflow into state machine
+
+---
+
+### Volunteer Assignment Enhancement
+**New Feature:**
+- Search and manually assign volunteers
+
+**Functionality:**
+- Search by name
+- Select and assign
+
+---
+
+### File Upload Handling
+- Reuse existing S3 upload logic
+
+**Applies to:**
+- Volunteer identity uploads
+- Help request attachments
+
+---
+
+## Action Items
+
+### Product / PM Team
+- Define search scope and behavior
+- Validate access control rules
+- Review UI improvements
+
+---
+
+### Development Team
+- Implement fuzzy search
+- Integrate search with DB
+- Complete Help Request API (High Priority)
+- Implement role-based dashboard APIs
+- Add pagination
+- Fix breadcrumbs
+- Enable clickable ticker
+
+---
+
+### Data Engineering
+- Merge AI + DB results
+- Remove duplicates
+- Support location-based queries (future)
+
+---
+
+### AI / GenAI Team
+- Improve prompt quality
+- Support search interpretation
+- Maintain context handling
+
+---
+
+
 
 <summary> Scrum Meeting - 01/20/2026 </summary>
 
