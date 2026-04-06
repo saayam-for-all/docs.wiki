@@ -12,8 +12,335 @@ This page serves as a centralized repository for key points, updates, and action
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
 <details>
+<summary> Scrum Meeting - 04/01/2026 </summary>
+
+# Minutes of Meeting (MoM)
+
+**Date:** April 1, 2026 
+
+---
+
+## Topics Discussed
+
+### MVP Progress & Release Planning
+- MVP 1.1 is marked complete (Green).
+- MVP 1.2 is the next release focus (Orange).
+- Delay acknowledged (planned March 26 → completed March 31).
+- Teams aligned to prioritize pending items for upcoming release.
+
+---
+
+### Collaborator Feature & Data Flow
+- Collaborator page ready to be pushed to production.
+- Marketing team to use production site for outreach and onboarding collaborators.
+- Two collaborator onboarding paths:
+  - **Manual onboarding** via Google Form (with user consent for logo & details).
+  - **Self-registration** via organization profile page.
+- All collaborator data stored in the **Organization Table**.
+- Database team to:
+  - Structure data for easy ingestion
+  - Ensure consistency across both onboarding flows
+
+---
+
+### Business Model Clarification
+- **For-profit organizations:** May be charged based on benefits received.
+- **Non-profits:** Free collaboration and integration.
+- Goal: Expand collaborator network globally to improve beneficiary support.
+
+---
+
+### Breadcrumbs & Navigation (UX Fixes)
+- Breadcrumb implementation is incorrect in multiple flows.
+- Required fixes:
+  - Maintain navigation context (Dashboard → Request → Organization → Profile).
+  - Avoid reliance on browser back button.
+  - Implement breadcrumb logic using stack-based navigation.
+- Action required from Frontend team.
+
+---
+
+### Organization Recommendation Logic
+- Organization suggestions based on:
+  - **Request ID + Beneficiary ID**
+  - **User location (city / radius-based filtering)**
+- Data sources:
+  - Internal database (Data Engineering)
+  - External intelligence (LLMs)
+- Final output:
+  - Combined, filtered organization list for frontend display
+
+---
+
+### Organization Attributes & Decision Factors
+- Organization details to include:
+  - Size (Small/Medium/Large – definitions TBD)
+  - Rating (internal + external sources)
+- Ratings:
+  - Internal ratings built over time via feedback loops
+  - External ratings retrieved via LLMs
+- Used by Lead Volunteers for decision-making.
+
+---
+
+### Data Accuracy & Dashboard Alignment
+- Current dashboards contain **fake/mock data**.
+- Key issues:
+  - Mismatch between homepage and dashboard metrics
+  - Inconsistent analytics data
+- Required actions:
+  - Replace mock data with real database-driven values
+  - Ensure consistency across:
+    - Homepage
+    - Dashboards
+    - Analytics views
+
+---
+
+### Analytics Integration (High Priority)
+- Each dashboard widget requires a dedicated API.
+- Data Engineering team to:
+  - Build APIs for all analytics components
+  - Support dynamic filters (e.g., 30 days, 1 year)
+- Frontend to render charts using API responses.
+
+---
+
+### Authentication & Social Login
+- Social login integration (Google, LinkedIn, etc.) is critical.
+- Impacts:
+  - User authentication flow
+  - Database structure
+  - Identity mapping
+- Current status:
+  - Partial/local implementation exists
+- Action:
+  - Complete integration with Cognito/User Pool replacement.
+
+---
+
+### Create Request Flow (Critical Blocker)
+- Most critical pending feature.
+- Issues:
+  - Additional fields not fully integrated
+  - Currency handling issues
+  - Submission flow incomplete
+- Requirements:
+  - Persist all request data (including dynamic fields & attachments)
+  - Validate across all categories and subcategories
+- Target: Completion within next few days.
+
+---
+
+### UI/UX Feedback & Improvements
+- Issues identified:
+  - Inconsistent labels and formatting (uppercase/lowercase issues)
+  - Incorrect color usage:
+    - Cancelled requests shown in green
+    - Low priority shown with red alert icon
+  - Underscore-based labels exposed in UI (should be user-friendly)
+- Actions:
+  - Standardize UI components
+  - Improve readability and consistency
+  - Replace system labels with user-friendly text via i18n
+
+---
+
+### Privacy & Access Control
+- Sensitive data (e.g., phone numbers) should not be exposed to unauthorized users.
+- Role-based access control required:
+  - Volunteer data visible only to relevant roles (e.g., Lead Volunteer)
+- Ensure privacy compliance across dashboards.
+
+---
+
+### Language & Internationalization (i18n)
+- Multi-language support implemented but needs refinement.
+- Issues:
+  - Grammar and translation inaccuracies
+- Actions:
+  - Validate resource files with native speakers
+  - QA team to test all supported languages
+  - Improve clarity and usability of translated text
+
+---
+
+## Action Items
+
+### Product Managers
+- Finalize organization size definitions.
+- Validate collaborator onboarding flows.
+- Ensure UX consistency across all pages.
+- Prioritize MVP 1.2 features.
+
+### Frontend Team
+- Fix breadcrumb navigation logic.
+- Replace mock data with API-driven data.
+- Implement UI/UX improvements (labels, colors, formatting).
+- Integrate analytics APIs for dashboards.
+
+### Backend / Data Engineering
+- Build APIs for analytics dashboards.
+- Support organization recommendation logic (location-based + LLM).
+- Ensure request creation flow persists complete data.
+- Enable collaborator data ingestion into organization table.
+
+### Security / Auth Team
+- Complete social login integration.
+- Align authentication flow with database and user roles.
+
+### QA Team
+- Validate:
+  - Data consistency across dashboards
+  - Request creation flow across categories
+  - UI/UX fixes
+  - Multi-language support accuracy
+
+</details>
+
+<details>
+<summary> Scrum Meeting - 03/25/2026 </summary>
+
+# Minutes of Meeting (MoM)
+
+**Date:** March 25, 2026  
+**Topic:** Collaborators Data, API Integration, Development Status  
+
+---
+
+## Topics Discussed
+
+### Collaborators Data & Database Integration
+Discussion focused on collecting and structuring collaborator data.
+
+**Key points:**
+- Existing Google Form for collaborators is **inconsistent and incomplete**
+- A **new form is being created** to standardize data collection
+- Form fields must **align with Organization table schema** in the database
+- This will ensure **seamless data integration and merging**
+
+**Dependencies:**
+- Waiting for database support to:
+  - Finalize schema alignment
+  - Assist with data integration
+
+**Challenges:**
+- Delay due to limited availability of database team resources
+- Need for a **dedicated representative from DB team**
+
+---
+
+### API Integration (Analytics Dashboard)
+Transition from mock data to real APIs.
+
+**Current Status:**
+- Analytics dashboard built using mock data
+- Moving towards **actual API integration**
+
+**Requirements:**
+- Need support from:
+  - Database team
+  - Backend team
+- Request for **one representative from each team** to collaborate
+
+---
+
+### Development Status (Sprint Progress)
+General update on development progress.
+
+**Highlights:**
+- Work ongoing on:
+  - Collaborators module
+  - Translations
+  - Operations-related tasks
+- Some contributors recently onboarded and ramping up
+
+**Concerns:**
+- Lack of clarity on overall sprint (MVP) progress
+- Need better visibility into blockers and task completion
+
+---
+
+### Frontend & Backend Dependencies
+Several frontend features are blocked due to backend dependencies.
+
+**Key blockers:**
+- Approval flows cannot be tested due to missing backend APIs
+- Integration work pending for multiple features
+
+**Example:**
+- Volunteer-related flows completed on frontend but waiting for backend APIs
+
+---
+
+### Invitation / Request Flow (Additional Fields)
+Discussion on handling additional fields in request flow.
+
+**Current Implementation:**
+- User ID and Request ID integrated
+- Additional fields logic unclear
+
+**Challenges:**
+- Confusion around:
+  - Concatenated category ID structure (e.g., 3.1.8.1.2…)
+  - Parsing and applying logic
+
+**Dependencies:**
+- Requires clarification from:
+  - Frontend team (request structure)
+  - Product/Tech lead (logic definition)
+
+---
+
+### AI / GenAI Endpoint Work
+Work ongoing on GenAI-related endpoints.
+
+**Status:**
+- Development in progress
+- Team has a dedicated sync meeting planned
+
+**Challenges:**
+- Pending clarifications due to absence of key stakeholder
+- Some decisions blocked until alignment
+
+---
+
+## Action Items
+
+### Database Team
+- Provide representative for collaboration
+- Support schema alignment for collaborators data
+- Assist in API integration
+
+---
+
+### Frontend Team
+- Share request structure for additional fields
+- Coordinate with backend for integration
+- Continue collaborators UI implementation
+
+---
+
+### Backend Team
+- Provide APIs required for:
+  - Approval flows
+  - Dashboard integration
+- Support API integration with frontend
+
+---
+
+### Product / Leadership
+- Clarify logic for additional fields (category ID structure)
+- Provide guidance on request flow implementation
+- Ensure team alignment despite availability gaps
+
+</details>
+
+<details>
 
 <summary> Scrum Meeting - 03/18/2026 </summary>
+
+<details>
 
 **Date & Time:** 03/18/2026 | 01:00 PM EST 
 ## Topics Discussed
@@ -213,7 +540,7 @@ A global search feature will be implemented across the application.
 - Support search interpretation
 - Maintain context handling
 
----
+</details>
 
 
 
