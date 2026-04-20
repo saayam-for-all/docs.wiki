@@ -1,4 +1,4 @@
-## If miss your team meeting twice continuously, you will be removed from our Saayam For All community/organization. If you miss submitting timesheets twice continuously without prior approval, you will be removed from our community.
+## **If miss your team meeting twice continuously, you will be removed from our Saayam For All community/organization. If you miss submitting timesheets twice continuously without prior approval, you will be removed from our community.**
 
 # Welcome to Saayam For All!
 
