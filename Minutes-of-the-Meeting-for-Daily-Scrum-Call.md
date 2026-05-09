@@ -11,6 +11,313 @@ This page serves as a centralized repository for key points, updates, and action
 
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
+
+<details>
+<summary> Scrum Meeting - 04/22/2026 </summary>
+
+# Minutes of Meeting (MoM)
+
+**Date:** April 22, 2026  
+**Attendees:** Engineering Team (Frontend, Backend, Microservices, PMs)
+
+---
+
+## Key Discussion Points
+
+### Login and Profile Integration
+- API will be triggered immediately upon user login to fetch profile and identity data.
+- System should support external identity providers such as Facebook.
+- A database field is required to identify the authentication provider.
+- Implementation team to ensure data consistency across systems.
+
+---
+
+### Profile Data Requirements
+- Mandatory fields before creating any request:
+  - First Name
+  - Last Name
+  - Email
+  - Phone Number
+  - Country
+- Country dropdown needs to be enabled and expanded.
+- Phone number to be made mandatory.
+
+---
+
+### API and Microservices Dependencies
+- Current setup uses GET and POST APIs but lacks microservice consistency.
+- Required APIs:
+  - GET API to fetch uploaded documents
+  - PUT API to update documents
+- Missing APIs are blocking progress and need escalation.
+- Business Analysts to coordinate and resolve API gaps.
+
+---
+
+### Document Upload and Management
+- Current issue: Documents uploaded during onboarding cannot be modified later.
+- Required enhancements:
+  - Display previously uploaded document with view or download option
+  - Allow uploading a new document
+  - Retain old document until new document is verified
+  - Replace old document only after validation
+
+---
+
+### Validation and Verification Flow
+- Manual verification required for document updates.
+- New document to be stored alongside the old document temporarily.
+- Old document replaced only after successful verification.
+- Success message to inform user that the new document will replace the old one after verification.
+
+---
+
+### Future Enhancements (Post MVP 1.2)
+- Track document expiration date in the database.
+- Notify users before document expiry.
+- Add UI prompts for expiring documents.
+- These are low priority and not part of MVP 1.2.
+
+---
+
+### UI Updates
+- Identity Document Page should:
+  - Display existing document details
+  - Allow document download or viewing
+  - Provide option to upload a replacement document
+- UI changes required for clarity and usability.
+
+---
+
+### Volunteer Dashboard Enhancements
+- Add a new tab: Volunteers
+- Purpose:
+  - Display users pending verification or promotion
+  - Show cases where document updates require review
+- Admin flow:
+  - Review old and new documents
+  - Approve replacement after validation
+
+---
+
+### File Storage and System Design
+- All documents to be stored in AWS S3.
+- Retrieval through APIs similar to profile picture flow.
+- Reuse existing file upload logic for document uploads.
+- Support multiple file uploads where required.
+
+---
+
+### Implementation Approach
+- Follow existing patterns such as profile picture upload.
+- Reuse logic across modules for efficiency.
+- Standardize file upload and retrieval across all use cases.
+
+---
+
+## Action Items
+
+| Owner | Task |
+|------|------|
+| Rashmi | Track UI changes and missing APIs; coordinate with teams |
+| Virat Sharma | Update requirement document with document handling flow |
+| P. Krishna | Ensure Business Analysts respond to blockers |
+| Pavithra Mohankumar | Follow up on API and microservice gaps |
+| Soraj Alluri and Team | Implement file upload, storage, and retrieval via S3 |
+| BA Team | Coordinate implementation across file-related use cases |
+| Development Team | Ensure consistency in authentication and data handling |
+
+---
+
+## Risks and Blockers
+- Missing APIs from microservices team
+- Delayed responses from API owners
+- Inconsistent implementation across modules
+
+---
+
+Advanced features such as notifications and expiry tracking will be handled in future releases.
+
+</details>
+
+
+<details>
+<summary> Scrum Meeting - 04/08/2026 </summary>
+
+# Minutes of Meeting (MoM)
+
+**Date:** April 8, 2026  
+
+---
+
+## 1. Objective
+- Enhance help request creation flow and overall system functionality  
+- Improve category mapping accuracy and UI hierarchy  
+- Align frontend, backend, and workflow engine integration  
+- Prioritize real data integration and system stability  
+
+---
+
+## 2. Key Discussion Points
+
+### A. Category Mapping & Accuracy
+- **Issue:**
+  - System fails to correctly map user input (e.g., “math tutoring”) to leaf-level category  
+- **Expectation:**
+  - Backend should identify correct hierarchy (Education → Tutoring → Math)  
+- **Discussion:**
+  - Current logic (LLM + fuzzy matching) is not fully reliable  
+- **Direction:**
+  - Improve LLM prompts or introduce rule-based fallback logic  
+  - Optimize token usage and explore alternative search approaches  
+
+---
+
+### B. Category Hierarchy in UI
+- **Requirement:**
+  - Display structured hierarchy (parent → child → leaf)  
+  - Allow selection only at leaf level  
+- **Decision:**
+  - Frontend to construct hierarchy if backend does not provide it  
+  - Use structured UI elements (e.g., radio buttons)  
+- **Note:**
+  - Maintain hierarchy for fuzzy matching fallback logic  
+
+---
+
+### C. Help Request Creation Flow
+- **Current:**
+  - Request creation is functional  
+- **Improvements:**
+  - Remove duplicate success messages  
+  - Show success confirmation only on dashboard  
+  - Display unique request ID dynamically  
+  - Newly created request should appear at top (sorted by updated time)  
+
+---
+
+### D. Dashboard Integration
+- **Issue:**
+  - Dashboard displays static/mock data  
+- **Priority:**
+  - Integrate real data via backend APIs  
+- **Impact:**
+  - Required before enhancing Request Details page  
+
+---
+
+### E. Architecture & Microservices
+- **Clarification:**
+  - Frontend interacts via microservices (not directly with DB)  
+- **CI/CD Flow:**
+-- **Branching Strategy:**
+- Test → Dev → Main  
+- **Requirement:**
+- Maintain ~90% code coverage before merge  
+
+---
+
+### F. Workflow Engine (State Machine)
+- **Goal:**
+- Build end-to-end workflow (Start → End)  
+- **Immediate Target:**
+- Store request in DB  
+- Update status to “Matching Volunteer”  
+- **Approach:**
+- Incrementally add states  
+- Focus on achieving basic flow first  
+
+---
+
+### G. Volunteer Location Tracking
+- **Features:**
+- Browser-based location (with permission)  
+- Fallback to profile address if denied  
+- Update only if movement > 50 meters  
+- **Feedback:**
+- Add logging for:
+  - Permission denial  
+  - Fallback usage  
+- Make polling frequency configurable  
+
+---
+
+### H. Notifications System
+- **Requirement:**
+- Periodic API polling for notifications  
+- **Logic:**
+- Use timestamp (watermark)  
+- **UI:**
+- Highlight new notifications  
+- Maintain state after reload  
+
+---
+
+### I. Location Autofill Enhancement
+- **Requirement:**
+- Auto-fill location for “In-Person” requests  
+- **Constraint:**
+- Allow user override  
+
+---
+
+### J. Volunteer Matching (Geospatial Logic)
+- **Requirement:**
+- Fetch volunteers within radius  
+- Support dual-radius (donut model)  
+- **Future Scope:**
+- Map-based tracking (Uber-like visualization)  
+
+---
+
+### K. API Optimization
+- **Observation:**
+- High API/database calls increase cost  
+- **Recommendation:**
+- Fetch only required data  
+- Reduce redundant calls  
+- Optimize read/write capacity  
+
+---
+
+### L. User Data Validation
+- **Requirement:**
+- Ensure mandatory fields before actions  
+- **Fields:**
+- Name, Email, Phone, Country, Address  
+- **Flow:**
+- Redirect user if data is incomplete  
+
+---
+
+### M. Social Login Integration
+- **Priority:**
+- Enable Google login (and others)  
+- **Approach:**
+- Test in separate environment  
+- Migrate after validation  
+
+---
+
+### N. LLM-Based Q&A Feature
+- **Issue:**
+- Inconsistent responses  
+- **Action:**
+- Improve prompts  
+- Enhance reliability  
+
+---
+
+## 3. Key Priorities
+1. Replace dashboard mock data with real API integration  
+2. Improve category mapping to leaf-level accuracy  
+3. Implement workflow (request → matching state)  
+4. Integrate notifications system  
+5. Optimize API usage  
+6. Enable at least one social login
+
+</details>
+
 <details>
 <summary> Scrum Meeting - 04/01/2026 </summary>
 
