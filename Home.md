@@ -3,7 +3,7 @@
 
 Welcome to the Saayam for All wiki!
 
-Saayam org is based on three very simple mottos:
+Saayam For All organization is based on three very simple mottos:
 * "jñānam vardhati sanchayāt" (Sharing knowledge expands one's own understanding and the knowledge of others)
 * "Manava Sevaye Madhava Seva" (Service to mankind is Service to God) and 
 * "Sarve jana sukhino bhavantu" (May all live happily). 
