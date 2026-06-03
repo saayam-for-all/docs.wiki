@@ -11,6 +11,228 @@ This page serves as a centralized repository for key points, updates, and action
 
 This documentation supports better team collaboration, alignment, and continuous improvement in our daily operations.
 
+<details>
+<summary> Scrum Meeting - 05/03/2026 </summary>
+
+Minutes of Meeting (MoM)
+
+Date: May 2026 Scrum Call
+Topic: MVP 1.0 Critical Workflow Review, API Integration, and Release Planning
+
+⸻
+
+Key Discussion Points
+
+MVP 1.0 Release Planning
+
+* Discussion on improving demo quality and review process.
+* Product Managers and Business Analysts were asked to provide realistic ETAs for their assigned work.
+* Team discussed the possibility of reassessing the current MVP 1.0 target release date of July 4 based on remaining dependencies and blockers.
+
+⸻
+
+
+Rao clarified P0 priority items:
+
+P0
+
+* Features without which application usage cannot progress.
+* Must be completed before MVP release.
+
+Krishna requested identification of tasks that can realistically be completed within the next 1–2 weeks.
+
+⸻
+
+Critical User Workflow Review
+
+Rao walked through the application’s most important end-to-end beneficiary workflow.
+
+1. Sign In / Sign Up
+
+Priority: P0
+
+Status:
+
+* Working successfully.
+
+⸻
+
+2. Create Help Request
+
+Priority: P0
+
+Status:
+
+* Working successfully.
+
+⸻
+
+3. Beneficiary Dashboard - My Requests API
+
+Discussion focused on request visibility after creation.
+
+Current Status:
+
+* Rashmi confirmed that “All Requests” API integration is complete.
+* Rao clarified that this functionality currently serves Admin/Super Admin dashboards.
+
+Priority Requirement:
+
+* Beneficiary users must be able to view their own requests through the My Requests dashboard.
+* This is considered part of the critical user workflow and should be prioritized.
+
+⸻
+
+4. Dashboard Real Data Integration
+
+Rao requested all dashboard tabs be connected to real backend data.
+
+Goal:
+
+* Eliminate mock/sample data.
+* Allow full end-to-end testing and validation.
+
+⸻
+
+5. QA Readiness
+
+Once real data is available:
+
+* Team members will perform QA testing.
+* Feedback and usability improvements will be identified from real workflows.
+
+⸻
+
+6. Request Visibility Timing
+
+Krishna asked about expected delay between request submission and dashboard visibility.
+
+Requirement:
+
+* Newly created requests should appear almost immediately in the user’s dashboard.
+
+⸻
+
+Live Testing Session
+
+Request Creation Test #1
+
+Description Entered:
+“Relocation assistance”
+
+Results:
+
+* Request successfully created.
+* Beneficiary Dashboard displayed the request.
+* GenAI-generated category suggestion was reviewed.
+
+Feedback:
+
+* Rao suggested that “Move-in Help” would be a more accurate category recommendation than the category currently suggested. Mentioned that GenAI can be improved.
+
+⸻
+
+Request Creation Test #2
+
+Description Entered:
+“Need critical medicines to be delivered to my home”
+
+Purpose:
+
+* Verify category prediction.
+* Verify subject generation.
+* Verify dashboard visibility.
+
+Observed Issue:
+
+* Generated subject line did not appear correctly.
+* Request defaulted to General category.
+
+Discussion:
+
+* Issue may have occurred because multiple requests were submitted consecutively from the same page without refreshing the flow.
+* Requires investigation.
+
+
+⸻
+
+Create Request for Another Person
+
+Workflow Review
+
+Rao tested creation of a help request on behalf of another beneficiary.
+
+Backend Requirement
+
+Volunteer Microservice should:
+
+1. Check whether beneficiary already exists.
+2. If beneficiary does not exist:
+    * Create a new user.
+3. If beneficiary exists:
+    * Reuse existing beneficiary record.
+4. Retrieve Beneficiary ID.
+5. Store request against the correct beneficiary.
+
+Technical Dependency
+
+Requires:
+
+* Lambda/API lookup capability.
+* User existence validation.
+* Beneficiary creation workflow.
+
+⸻
+
+Preferred Language Requirement
+
+When creating a request for another person:
+
+* Preferred language should default to the language configured in the logged-in user’s profile.
+* If no language is configured:
+    * Default to English.
+
+⸻
+
+Backend Dependency Discussion
+
+Krishna asked whether Rao’s requested changes can be completed by next week.
+
+Response
+
+Rashmi stated that completion is possible with backend support.
+
+Dependencies include:
+
+* Beneficiary Dashboard APIs.
+* Create Request for Others workflow APIs.
+* New beneficiary creation and storage logic.
+* Beneficiary lookup functionality.
+
+⸻
+
+Backend Clarification Required
+
+Krishna requested confirmation from Backend/Microservices teams regarding:
+
+* Exact work required to support “Create Request for Others.”
+* API requirements.
+* Ownership and ETA.
+
+⸻
+
+Additional P0 Requirement
+
+Request Details Completion
+
+Rao identified completion of Request Details information as another P0 requirement.
+
+Goal:
+
+* Fully populate Request Details page using real backend data.
+* Ensure request attributes and associated information are displayed correctly.
+
+</details>
 
 <details>
 <summary> Scrum Meeting - 04/22/2026 </summary>
