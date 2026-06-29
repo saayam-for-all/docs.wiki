@@ -1,8 +1,7 @@
 For testing our web and mobile applications, please follow the steps below to create a test account on Saayam AWS:
 
 1. Request a team-specific email ID
-Submit the Access Request Form to the DevSecOps team using this link:
-https://docs.google.com/forms/d/e/1FAIpQLScHwjFT5FDD6xjobB8eOnyscdFMdiwOpVh7mAIA2U7kO4iyWw/viewform?fbzx=3897008475332968613
+Submit the Access Request Form to the DevSecOps team. 
 
 2. Start the signup process
 Go to the Saayam test website: https://test-saayam.netlify.app/login
