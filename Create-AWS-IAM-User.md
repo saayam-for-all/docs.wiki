@@ -44,5 +44,5 @@
    * Send the `.csv` file directly to the user **via WhatsApp** with a short message:
 
      ```
-     Hi [User’s Name], your AWS credentials are attached. Please do not share them and keep them secure.
+     Hi [User’s Name], your AWS credentials are attached. Please do not share them and keep them secure. Make sure the region is us-east-1.
      ```
