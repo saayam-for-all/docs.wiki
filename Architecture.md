@@ -2,13 +2,10 @@ Following is the proposed architecture.
 
 
 
-![a14dec](https://github.com/user-attachments/assets/44c3603b-4af9-4c69-8c3e-ba62305865f2)
+<!--![a14dec](https://github.com/user-attachments/assets/44c3603b-4af9-4c69-8c3e-ba62305865f2)-->
 
 
-
-
-
-
+<img width="1209" height="889" alt="Saayam_architecture" src="https://github.com/user-attachments/assets/b0b30584-b830-4097-b745-ca05ac0d866d" />
 
 
 
