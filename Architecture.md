@@ -8,7 +8,7 @@ Following is the proposed architecture.
 
 
 
-<img width="900" height="600" alt="Saayam" src="https://github.com/user-attachments/assets/e0dc74a1-928e-4795-bbd1-3bed4a4ff9ca" />
+<img width="900" height="500" alt="Saayam" src="https://github.com/user-attachments/assets/e0dc74a1-928e-4795-bbd1-3bed4a4ff9ca" />
 
 
 
