@@ -5,10 +5,10 @@ Following is the proposed architecture.
 <!--![a14dec](https://github.com/user-attachments/assets/44c3603b-4af9-4c69-8c3e-ba62305865f2)-->
 
 
+![a14dec](https://github.com/user-attachments/assets/e0dc74a1-928e-4795-bbd1-3bed4a4ff9ca)
 
 
-
-<img width="900" height="600" alt="Saayam" src="https://github.com/user-attachments/assets/e0dc74a1-928e-4795-bbd1-3bed4a4ff9ca" />
+<!--<img width="900" height="600" alt="Saayam" src="https://github.com/user-attachments/assets/e0dc74a1-928e-4795-bbd1-3bed4a4ff9ca" />-->
 
 
 
