@@ -7,8 +7,7 @@ Following is the proposed architecture.
 
 
 
-
-<img width="900" height="650" alt="Saayam" src="https://github.com/user-attachments/assets/e0dc74a1-928e-4795-bbd1-3bed4a4ff9ca" />
+<img width="1209" height="889" alt="Saayam_architecture(2) jpg" src="https://github.com/user-attachments/assets/f831ac91-8f64-40b4-a460-6ba57ef6f903" />
 
 
 
