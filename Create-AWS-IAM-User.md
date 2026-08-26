@@ -27,6 +27,7 @@
 
    * On the **Permissions** page, choose **“Add user to group”**.
    * Select the group based on their requirements (As identified here: https://github.com/saayam-for-all/docs/wiki/IAM-User-Groups). For example - webapp developers may need **`Developers_Engineering`**.
+   * Add the user to MFA Policy.
 
 
 6. **Review and Create**
