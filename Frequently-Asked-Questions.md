@@ -1,11 +1,10 @@
 # Frequently Asked Questions
 
-**1. Access denied issue - AWS**
+**1.I am new to Saayam for All. Where should I begin?**
 
-1. If you encounter an "Access Denied" error, check whether the AWS account region is set to N. Virginia or Ireland.
-2. You may not have the necessary permissions to access the service. Submit an [AccessHub](https://forms.gle/Mg8J3fSvA7AAHVxq5) request form to obtain access.
-3. Try clearing your browser's cookies and cache. If the issue persists, attempt to access the service using a different browser.
-
+1. Check the architecture https://github.com/saayam-for-all/docs/wiki/Architecture
+2. Refer to New Volunteer Onboarding doc https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding
+3. Check your team information https://github.com/saayam-for-all/docs/wiki/Teams-%E2%80%90-Team-Leads-%E2%80%90-Contact-Info 
 
 **2. Access denied issue - GitHub**
 
@@ -28,11 +27,11 @@ Unfortunately, you will not receive email access by default. If email access is 
 6. **Consult Documentation** – Visit [Netlify Docs](https://docs.netlify.com) for troubleshooting guides.
 7. **Contact Support or Team Lead** – If the issue persists, escalate to your team lead or Netlify support with detailed error logs.
 
-**5. I am new to Saayam for All. Where should I begin?**
+**5. Access denied issue - AWS**
 
-1. Check the architecture https://github.com/saayam-for-all/docs/wiki/Architecture
-2. Refer https://github.com/saayam-for-all/docs/wiki/New-Volunteer-Onboarding
-3. Check your team information https://github.com/saayam-for-all/docs/wiki/Teams-%E2%80%90-Team-Leads-%E2%80%90-Contact-Info
+1. If you encounter an "Access Denied" error, check whether the AWS account region is set to N. Virginia or Ireland.
+2. You may not have the necessary permissions to access the service. Submit an [AccessHub](https://forms.gle/Mg8J3fSvA7AAHVxq5) request form to obtain access.
+3. Try clearing your browser's cookies and cache. If the issue persists, attempt to access the service using a different browser.
 
 **6. I am encountering an AWS issue that is not addressed in this FAQ.**
 
